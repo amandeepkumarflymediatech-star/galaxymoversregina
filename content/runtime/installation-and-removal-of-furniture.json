@@ -1,0 +1,70 @@
+{
+  "route": "/installation-and-removal-of-furniture",
+  "slug": "installation-and-removal-of-furniture",
+  "pageType": "service",
+  "stylesheets": [
+    "/assets/css/style.css?v=2.5",
+    "/assets/css/header.css?v=2.5",
+    "/assets/css/footer.css?v=2.5",
+    "/assets/css/home.css?v=2.5",
+    "/assets/css/faq.css?v=2.5",
+    "/assets/css/about.css?v=2.5",
+    "/assets/css/content-pages.css?v=2.5",
+    "/assets/css/service-page.css?v=2.5",
+    "/assets/css/blog-single.css?v=2.5",
+    "/assets/css/contact.css?v=2.5",
+    "/assets/css/responsive.css?v=2.5",
+    "/assets/css/installation-and-removal-of-furniture.css"
+  ],
+  "inlineStyles": [],
+  "metadata": {
+    "title": "Furniture Removal, Moving & Installation in Regina, SK",
+    "description": "Looking for local furniture removal in Regina? We offers expert sofa and mattress removal, plus professional furniture installation. Same-day service!",
+    "alternates": {
+      "canonical": "https://galaxymoversregina.ca/installation-and-removal-of-furniture/"
+    },
+    "robots": "index, follow",
+    "openGraph": {
+      "title": "Furniture Removal, Moving & Installation in Regina, SK",
+      "description": "Looking for local furniture removal in Regina? We offers expert sofa and mattress removal, plus professional furniture installation. Same-day service!",
+      "url": "https://galaxymoversregina.ca/installation-and-removal-of-furniture/",
+      "siteName": "Galaxy Movers Regina",
+      "type": "website",
+      "images": [
+        {
+          "url": "https://galaxymoversregina.ca/assets/images/social-share.png",
+          "width": 1200,
+          "height": 630
+        }
+      ]
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Galaxy Movers Regina",
+      "description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "images": [
+        "https://galaxymoversregina.ca/assets/images/social-share.png"
+      ]
+    }
+  },
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "MovingCompany",
+      "name": "Galaxy Movers Regina",
+      "url": "https://galaxymoversregina.ca/",
+      "logo": "https://galaxymoversregina.ca/assets/images/common/galaxy-movers-regina-logo.png",
+      "telephone": "306 450 0708",
+      "email": "galaxymoversregina@outlook.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+        "addressLocality": "Regina",
+        "addressRegion": "SK",
+        "addressCountry": "CA"
+      },
+      "priceRange": "$$"
+    }
+  ],
+  "contentHtml": "<main class=\"service-page installation-page\">\n    <section class=\"faq-hero installation-hero\">\n        <div class=\"site-container faq-hero__inner\">\n            <div class=\"faq-hero__content\">\n                <p class=\"faq-eyebrow\">Furniture services in Regina</p>\n                <h1>Furniture Removal <span>&amp; Installation in Regina</span></h1>\n                <p>Dependable Installation and Removal of Furniture in Regina</p>\n            </div>\n            <div class=\"faq-hero__mark\" aria-hidden=\"true\"><span>F</span></div>\n        </div>\n    </section>\n\n    <section class=\"installation-body\">\n        <div class=\"site-container\">\n            <div class=\"installation-intro\">\n                <div class=\"installation-intro__copy\">\n                    <p class=\"faq-eyebrow\">Professional furniture support</p>\n                    <h2>Dependable Installation and Removal of Furniture in Regina</h2>\n                    <p class=\"installation-intro__lead\">We at Galaxy Movers Regina offer our customers professional installation and removal of furniture in Regina, SK. Our experienced moving professionals have the expertise and knowledge to handle all kinds of furniture, including bulky desks, office chairs and workstations.</p>\n                </div>\n                <div class=\"installation-intro__visual\">\n                    <img src=\"/assets/images/services/commercial/image_1790595352631.png\" alt=\"Professional movers handling office furniture in Regina\">\n                    <span>Handled with care</span>\n                </div>\n            </div>\n\n            <div class=\"installation-supporting-copy\">\n                <p>We understand that furniture removal as well as installation is a challenging and time-consuming task. That is why we provide customized services to make your life easier. We are backed with the necessary techniques and tools so your furniture can be installed or removed efficiently, without causing damage to the furniture or surrounding area.</p>\n                <div class=\"installation-supporting-copy__mark\" aria-hidden=\"true\">01 <span>Careful service</span></div>\n            </div>\n\n            <div class=\"installation-workspace\">\n                <section class=\"installation-benefits\">\n                    <p class=\"faq-eyebrow\">Why choose us</p>\n                    <h2>Why choose us for Installation and Removal of Furniture in Regina?</h2>\n\n                    <div class=\"installation-benefits__grid\">\n                        <article class=\"installation-benefit\">\n                            <span class=\"installation-benefit__number\">01</span>\n                            <h3>Flexible and Fast Service</h3>\n                            <p>Our company is known for providing fast and flexible furniture removal and installation service as per your scheduled timeline.</p>\n                        </article>\n                        <article class=\"installation-benefit installation-benefit--dark\">\n                            <span class=\"installation-benefit__number\">02</span>\n                            <h3>Experienced Team</h3>\n                            <p>We have a team of experts who can handle everything ranging from large office setups to delicate pieces without any kind of hassle.</p>\n                        </article>\n                        <article class=\"installation-benefit\">\n                            <span class=\"installation-benefit__number\">03</span>\n                            <h3>Wide Coverage</h3>\n                            <p>We offer wide coverage when it comes to furniture installation or removal service, giving you complete peace of mind.</p>\n                        </article>\n                    </div>\n                </section>\n\n                <aside class=\"installation-form-column\">\n                    <div class=\"service-form-card\">\n                        <p class=\"faq-eyebrow\">Plan your service</p>\n                        <h2>Request a quote</h2>\n                        <p>Tell us what needs to be removed or installed and our team will help you plan the next step.</p>\n\n                        <form class=\"service-form\" action=\"/api/quote/\" method=\"post\">\n                        <!-- Anti-Spam Security Shield -->\n\n<div class=\"website-meta-field\" style=\"display:none !important; visibility:hidden !important; position:absolute !important; left:-9999px !important; top:-9999px !important; width:0 !important; height:0 !important; opacity:0 !important; pointer-events:none !important;\" aria-hidden=\"true\" tabindex=\"-1\">\n    <label>Leave this field blank</label>\n    <input type=\"text\" name=\"form_website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n    <input type=\"text\" name=\"business_tax_id\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n    <input type=\"text\" name=\"extra_notes_empty\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n</div>                            <div class=\"service-form__field\">\n                                <label for=\"installation-full-name\">Full Name</label>\n                                <input id=\"installation-full-name\" name=\"full_name\" type=\"text\" autocomplete=\"name\" required=\"\">\n                            </div>\n                            <div class=\"service-form__field\">\n                                <label for=\"installation-email\">Email</label>\n                                <input id=\"installation-email\" name=\"email\" type=\"email\" autocomplete=\"email\" required=\"\">\n                            </div>\n                            <div class=\"service-form__field\">\n                                <label for=\"installation-mobile\">Mobile</label>\n                                <input id=\"installation-mobile\" name=\"mobile\" type=\"tel\" autocomplete=\"tel\" required=\"\">\n                            </div>\n                            <div class=\"service-form__field\">\n                                <label for=\"installation-move-type\">Service Type</label>\n                                <select id=\"installation-move-type\" name=\"move_type\" required=\"\">\n                                    <option value=\"\">Select a service</option>\n                                    <option value=\"furniture-removal\">Furniture removal</option>\n                                    <option value=\"furniture-installation\">Furniture installation</option>\n                                    <option value=\"removal-and-installation\">Removal and installation</option>\n                                </select>\n                            </div>\n                            <div class=\"service-form__field\">\n                                <label for=\"installation-pickup\">Service Address</label>\n                                <input id=\"installation-pickup\" name=\"pickup_address\" type=\"text\" autocomplete=\"street-address\" required=\"\">\n                            </div>\n                            <div class=\"service-form__field\">\n                                <label for=\"installation-dropoff\">Destination Address</label>\n                                <input id=\"installation-dropoff\" name=\"dropoff_address\" type=\"text\">\n                            </div>\n                            <div class=\"service-form__field\">\n                                <label for=\"installation-comments\">Comments</label>\n                                <textarea id=\"installation-comments\" name=\"comments\" rows=\"3\"></textarea>\n                            </div>\n                            <button class=\"faq-button faq-button--solid service-form__submit\" type=\"submit\">Contact Us <span aria-hidden=\"true\">↗</span></button>\n                        </form>\n                    </div>\n                </aside>\n            </div>\n\n            <div class=\"installation-contact\">\n                <p class=\"faq-eyebrow\">Seamless service in Regina, SK</p>\n                <h2>Seamless Installation and Removal of Furniture in Regina, SK</h2>\n                <p>At Galaxy Movers Regina, we take pride in providing complete customer satisfaction. We know that each client has unique needs, so we offer customized services. With our seamless installation and removal of furniture in Regina, SK, you can rest assured that your furniture will be handled with the utmost professionalism and care.</p>\n                <a class=\"faq-button faq-button--solid\" href=\"/contact-us/\">Contact Us <span aria-hidden=\"true\">↗</span></a>\n            </div>\n        </div>\n    </section>\n</main>"
+}

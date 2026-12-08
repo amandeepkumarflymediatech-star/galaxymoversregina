@@ -1,0 +1,365 @@
+{
+  "brandName": "Galaxy Movers Regina",
+  "origin": "https://galaxymoversregina.ca",
+  "topbar": {
+    "logo": {
+      "src": "/assets/images/common/galaxy-movers-regina-logo.png",
+      "localPublicPath": "/assets/images/common/galaxy-movers-regina-logo.png",
+      "alt": "Galaxy Movers Regina"
+    },
+    "phone": "306 450 0708",
+    "phoneHref": "tel:3064500708",
+    "email": "galaxymoversregina@outlook.com",
+    "emailHref": "mailto:galaxymoversregina@outlook.com",
+    "address": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+    "addressMapUrl": "https://share.google/i2Qs6NdDdkPJMD1BL",
+    "socialLinks": [
+      {
+        "platform": "Facebook",
+        "href": "https://www.facebook.com/galaxymoversregina/"
+      },
+      {
+        "platform": "Instagram",
+        "href": "https://www.instagram.com/galaxy_movers_regina/"
+      },
+      {
+        "platform": "YouTube",
+        "href": "https://www.youtube.com/@GALAXYMOVERSREGINA"
+      }
+    ]
+  },
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "/",
+      "className": "nav-link nav-link--home",
+      "children": []
+    },
+    {
+      "label": "About",
+      "href": "/about-us/",
+      "className": "nav-link",
+      "children": [
+        {
+          "label": "FAQ's",
+          "href": "/faqs/"
+        },
+        {
+          "label": "Blogs",
+          "href": "/blog/"
+        },
+        {
+          "label": "Licensee",
+          "href": "/licensee/"
+        },
+        {
+          "label": "Insurance & Policy Claims",
+          "href": "/insurance-and-policy-claims/"
+        }
+      ]
+    },
+    {
+      "label": "Residential",
+      "href": "/house-removal/",
+      "className": "nav-link",
+      "children": [
+        {
+          "label": "House Removal",
+          "href": "/house-removal/"
+        },
+        {
+          "label": "Storage Services",
+          "href": "/storage-services/"
+        },
+        {
+          "label": "Manpower Only",
+          "href": "/manpower-only/"
+        },
+        {
+          "label": "Appliances Moving",
+          "href": "/appliances-moving/"
+        },
+        {
+          "label": "Piano Moving",
+          "href": "/piano-moving/"
+        },
+        {
+          "label": "Seniors Moving",
+          "href": "/seniors-moving/"
+        },
+        {
+          "label": "Student Moving",
+          "href": "/student-moving/"
+        },
+        {
+          "label": "Packaging Materials",
+          "href": "/packaging-materials/"
+        },
+        {
+          "label": "Junk Removal",
+          "href": "/junk-removal/"
+        },
+        {
+          "label": "Antique and Art Moving",
+          "href": "/antique-and-art-moving/"
+        },
+        {
+          "label": "Furniture Transportation",
+          "href": "/furniture-transportation/"
+        },
+        {
+          "label": "Condo & Apartment Moving",
+          "href": "/condo-and-apartment-moving/"
+        }
+      ]
+    },
+    {
+      "label": "Business",
+      "href": "/commercial-moving/",
+      "className": "nav-link",
+      "children": [
+        {
+          "label": "Commercial Moving",
+          "href": "/commercial-moving/"
+        },
+        {
+          "label": "Business Factory Move",
+          "href": "/business-factory-move/"
+        },
+        {
+          "label": "Office Relocations",
+          "href": "/office-relocations/"
+        },
+        {
+          "label": "Office Furniture Moving",
+          "href": "/office-furniture-moving/"
+        },
+        {
+          "label": "White Gloves Service for B2B",
+          "href": "/white-gloves-service-for-b2b/"
+        },
+        {
+          "label": "Transportation of Items",
+          "href": "/transportation-of-items/"
+        },
+        {
+          "label": "IT and Computer Equipment Moving",
+          "href": "/it-and-computer-equipment-moving/"
+        },
+        {
+          "label": "School Moving and Public Areas Moving",
+          "href": "/school-moving-and-public-areas-moving/"
+        },
+        {
+          "label": "Installation and Removal of Furniture",
+          "href": "/installation-and-removal-of-furniture/"
+        }
+      ]
+    },
+    {
+      "label": "Long Distance",
+      "href": "/long-distance-moving-and-packing/",
+      "className": "nav-link",
+      "children": [
+        {
+          "label": "Employee Relocation",
+          "href": "/employee-relocation/"
+        },
+        {
+          "label": "Cross Country Moving",
+          "href": "/cross-country-moving/"
+        },
+        {
+          "label": "Interprovincial Moving",
+          "href": "/interprovincial-moving/"
+        },
+        {
+          "label": "Long Distance Moving & Packing",
+          "href": "/long-distance-moving-and-packing/"
+        }
+      ]
+    },
+    {
+      "label": "Get a Quote",
+      "href": "/get-a-quote/",
+      "className": "nav-link nav-link--quote",
+      "children": []
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact-us/",
+      "className": "nav-link nav-link--contact",
+      "children": []
+    }
+  ],
+  "footer": {
+    "columns": [
+      {
+        "title": null,
+        "className": "footer-column footer-brand",
+        "description": "Reliable moving services in Regina and surrounding areas.",
+        "links": [
+          {
+            "label": "Galaxy Movers Regina home",
+            "href": "/"
+          },
+          {
+            "label": "Facebook",
+            "href": "https://www.facebook.com/galaxymoversregina/"
+          },
+          {
+            "label": "Instagram",
+            "href": "https://www.instagram.com/galaxy_movers_regina/"
+          },
+          {
+            "label": "YouTube",
+            "href": "https://www.youtube.com/@GALAXYMOVERSREGINA"
+          }
+        ]
+      },
+      {
+        "title": "Quick Links",
+        "className": "footer-column",
+        "description": null,
+        "links": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "About Us",
+            "href": "/about-us/"
+          },
+          {
+            "label": "FAQs",
+            "href": "/faqs/"
+          },
+          {
+            "label": "Blogs",
+            "href": "/blog/"
+          },
+          {
+            "label": "Locations",
+            "href": "/locations/"
+          },
+          {
+            "label": "Get a Free Quote",
+            "href": "/get-a-quote/"
+          },
+          {
+            "label": "Contact Us",
+            "href": "/contact-us/"
+          }
+        ]
+      },
+      {
+        "title": "Popular Services",
+        "className": "footer-column",
+        "description": null,
+        "links": [
+          {
+            "label": "House Removal",
+            "href": "/house-removal/"
+          },
+          {
+            "label": "Storage Services",
+            "href": "/storage-services/"
+          },
+          {
+            "label": "Commercial Moving",
+            "href": "/commercial-moving/"
+          },
+          {
+            "label": "Office Relocations",
+            "href": "/office-relocations/"
+          },
+          {
+            "label": "Long Distance Moving",
+            "href": "/long-distance-moving-and-packing/"
+          }
+        ]
+      },
+      {
+        "title": "Contact",
+        "className": "footer-column footer-contact",
+        "description": null,
+        "links": [
+          {
+            "label": "306 450 0708",
+            "href": "tel:3064500708"
+          },
+          {
+            "label": "galaxymoversregina@outlook.com",
+            "href": "mailto:galaxymoversregina@outlook.com"
+          },
+          {
+            "label": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+            "href": "https://share.google/i2Qs6NdDdkPJMD1BL"
+          }
+        ]
+      }
+    ],
+    "copyright": "© 2026 Galaxy Movers Regina. All rights reserved."
+  },
+  "floatingWhatsapp": {
+    "href": "https://wa.me/13064500708?text=Hello%20Galaxy%20Movers%20Regina%2C%20I%20would%20like%20to%20get%20a%20quote%20for%20moving%20services.",
+    "title": "Chat on WhatsApp (+13064500708)"
+  },
+  "reviews": [
+    {
+      "author": "Bick garlic",
+      "rating": "5 out of 5 stars",
+      "text": "They were awesome . The crew arrived on time , energetic and experienced. good job guys",
+      "verified": "Verified Client"
+    },
+    {
+      "author": "spiderweb canada",
+      "rating": "5 out of 5 stars",
+      "text": "They helped us move our 5 bedroom house from an acreage near lumsden to Saskatoon move . Harry and his team were very professional, respectful and polite. They wrapped our furniture, packed our kitchen and dismantle our furniture & assembled again in Saskatoon. Everything arrived on time, safely without giving us any stress.willdefinitely recommend them for any jobs. Thankyou so much for making our move stress free",
+      "verified": "Verified Client"
+    },
+    {
+      "author": "Jaspreet Kaur",
+      "rating": "5 out of 5 stars",
+      "text": "I had a fantastic experience with Galaxy movers Regina. They were able to accommodate me on short notice, which was a huge relief. The team was incredibly efficient, professional, and careful with all my belongings. What really stood out was how accessible and easy to communicate with they were throughout the process. They showed up on time, worked quickly, and helped me save money by getting everything done in less time than I expected. If you're looking for a reliable, budget-friendly, and high-quality moving service, I highly recommend them.",
+      "verified": "Verified Client"
+    },
+    {
+      "author": "dwayne dip",
+      "rating": "5 out of 5 stars",
+      "text": "Galaxy movers Regina provided excellent service during my recent move, handling my belongings with great care. The manager was so much friendly and respectful with us . Whole team was awesome and efficient. they moved us from creeks to greens area . Will definitely recommend them .",
+      "verified": "Verified Client"
+    },
+    {
+      "author": "liam jones",
+      "rating": "5 out of 5 stars",
+      "text": "3 men were very careful,very friendly and did an exceptional job. will hire them again",
+      "verified": "Verified Client"
+    },
+    {
+      "author": "Lotus Vu",
+      "rating": "5 out of 5 stars",
+      "text": "I hired Galaxy to move from a 3-bedroom apartment to a 3-bedroom house. It's probably the absolute worst experience I had with movers. They laid the new floors in my newly bought home. They broke my furniture in the move and were more worried about getting paid than taking care of my stuff. Despite my twenty-something-year-old nephew and me helping to coordinate and carry a lot of boxes. They took a long time, and I had to pay for more time than needed while the guys moved at turtle speed. It's very unprofessional! I wouldn't hire them again even if I had to move it myself with a U-haul (which I did before with some friends and no stuff was broken).",
+      "verified": "Verified Client"
+    },
+    {
+      "author": "Harnoor Singh",
+      "rating": "5 out of 5 stars",
+      "text": "Moved with zero stress thanks to this amazing team They made a stressful move feel smooth and hassle-free. Highly recommended They turned my house move into a breeze everything arrived safe and on time No damage, no delays, just peace of mind. Incredible service",
+      "verified": "Verified Client"
+    }
+  ],
+  "integrations": {
+    "googleAnalyticsId": "G-4EYNH2W5T4",
+    "googleFonts": [
+      "Cormorant Garamond (500, 600, 700, 400 italic)",
+      "DM Sans (400, 500, 600, 700)",
+      "Manrope (500, 600, 700)"
+    ],
+    "cloudflareTurnstileSiteKey": "0x4AAAAAAGhDFeKEsUoPWhNj",
+    "formEndpoints": [
+      "/api/quote-form.php",
+      "/api/contact-form.php"
+    ]
+  }
+}

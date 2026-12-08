@@ -1,0 +1,647 @@
+{
+  "url": "https://galaxymoversregina.ca/movers-in-argyle-park-englewood/",
+  "requestedUrl": "https://galaxymoversregina.ca/movers-in-argyle-park-englewood/",
+  "route": "/movers-in-argyle-park-englewood",
+  "slug": "movers-in-argyle-park-englewood",
+  "pageType": "location",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/movers-in-argyle-park-englewood/index.html",
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://galaxymoversregina.ca/movers-in-argyle-park-englewood/",
+    "lastmod": "2026-11-30",
+    "changefreq": "monthly",
+    "priority": "0.75"
+  },
+  "seo": {
+    "title": "Movers in Argyle Park / Englewood | House, Commercial Moving",
+    "metaDescription": "Galaxy Movers delivers affordable house, commercial, and long-distance moving services with expert packing, secure transport, and reliable on-time delivery.",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/movers-in-argyle-park-englewood/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "Movers in Argyle Park / Englewood | House, Commercial Moving",
+      "og:description": "Galaxy Movers delivers affordable house, commercial, and long-distance moving services with expert packing, secure transport, and reliable on-time delivery.",
+      "og:url": "https://galaxymoversregina.ca/movers-in-argyle-park-englewood/",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers delivers affordable house, commercial, and long-distance moving services with expert packing, secure transport, and reliable on-time delivery."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Movers in Argyle Park / Englewood | House, Commercial Moving"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers delivers affordable house, commercial, and long-distance moving services with expert packing, secure transport, and reliable on-time delivery."
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/movers-in-argyle-park-englewood/"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "Simple, Organized, and Stress-Free Relocation Services Your Trusted Local Moving Partner"
+    ],
+    "h2": [
+      "Dependable Moving Solutions in Argyle Park / Englewood",
+      "Professional Residential Movers in Argyle Park / Englewood",
+      "Trusted Commercial Moving Services",
+      "Why Choose Galaxy Movers Regina & Safe Packing Standards",
+      "Local Movers Serving Argyle Park / Englewood and Beyond",
+      "Frequently Asked Questions",
+      "Ready to Move in Argyle Park / Englewood?",
+      "Our Recent Work"
+    ],
+    "h3": [
+      "Home & Apartment Relocation",
+      "Full-Service Packing & Assembly",
+      "Secure Transit & Local Expertise",
+      "How do I get started with a free quote?",
+      "Do you handle heavy furniture and fragile items?",
+      "Are your moving services available for long-distance relocations?",
+      "Are there any hidden fees in your pricing?"
+    ],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 565,
+  "faqs": [
+    {
+      "question": "How do I get started with a free quote?",
+      "answer": "Simply contact our team today for a transparent, no-obligation moving estimate tailored specifically to your residential or commercial inventory."
+    },
+    {
+      "question": "Do you handle heavy furniture and fragile items?",
+      "answer": "Yes, we carefully move fragile household goods, appliances, electronics, office equipment, and heavy furniture using quality moving supplies."
+    },
+    {
+      "question": "Are your moving services available for long-distance relocations?",
+      "answer": "We provide both local moving within Regina communities and dependable long-distance moving services across Saskatchewan."
+    },
+    {
+      "question": "Are there any hidden fees in your pricing?",
+      "answer": "We pride ourselves on transparent pricing with absolute clarity and no hidden charges, helping you plan your move with total confidence."
+    }
+  ],
+  "forms": [],
+  "media": [
+    {
+      "src": "../assets/images/locations/nighttime-delivery-truck-loading-1024x683.jpg",
+      "localPublicPath": "/assets/images/locations/nighttime-delivery-truck-loading-1024x683.jpg",
+      "alt": "Galaxy Movers Professional Services",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-argyle-park-englewood/local-movers-argyle-park-englewood-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-argyle-park-englewood/local-movers-argyle-park-englewood-galaxy-movers.jpeg",
+      "alt": "Local Movers Argyle Park Englewood",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-argyle-park-englewood/long-distance-moving-and-packing-argyle-park-englewood-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-argyle-park-englewood/long-distance-moving-and-packing-argyle-park-englewood-galaxy-movers.jpeg",
+      "alt": "Long Distance Moving And Packing Argyle Park Englewood",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-argyle-park-englewood/movers-in-argyle-park-englewood-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-argyle-park-englewood/movers-in-argyle-park-englewood-galaxy-movers.jpeg",
+      "alt": "Movers In Argyle Park Englewood",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-argyle-park-englewood/moving-company-argyle-park-englewood-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-argyle-park-englewood/moving-company-argyle-park-englewood-galaxy-movers.jpeg",
+      "alt": "Moving Company Argyle Park Englewood",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-argyle-park-englewood/packing-and-moving-services-argyle-park-englewood-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-argyle-park-englewood/packing-and-moving-services-argyle-park-englewood-galaxy-movers.jpeg",
+      "alt": "Packing And Moving Services Argyle Park Englewood",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-argyle-park-englewood/professional-moving-services-argyle-park-englewood-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-argyle-park-englewood/professional-moving-services-argyle-park-englewood-galaxy-movers.jpeg",
+      "alt": "Professional Moving Services Argyle Park Englewood",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-argyle-park-englewood/residential-movers-argyle-park-englewood-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-argyle-park-englewood/residential-movers-argyle-park-englewood-galaxy-movers.jpeg",
+      "alt": "Residential Movers Argyle Park Englewood",
+      "width": null,
+      "height": null,
+      "className": null
+    }
+  ],
+  "links": {
+    "internal": [],
+    "external": [],
+    "tel": [],
+    "mailto": [
+      "mailto:info@galaxymoversregina.ca"
+    ]
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5",
+      "../assets/css/location/argyle-park-englewood.css"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Simple, Organized, and Stress-Free Relocation Services Your Trusted Local Moving Partner"
+        }
+      ],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Movers in Argyle Park / Englewood Simple, Organized, and Stress-Free Relocation Services Your Trusted Local Moving Partner Professional moving services tailored for a smooth transition in Argyle Park / Englewood. A"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Dependable Moving Solutions in Argyle Park / Englewood"
+        }
+      ],
+      "paragraphs": [
+        "Looking for dependable and professional movers in Argyle Park / Englewood? Galaxy Movers Regina provides trusted residential and commercial moving services designed to make every relocation simple, organized, and stress-free. Whether you are moving to a new home, apartment, office, or commercial property, our experienced moving team is committed to delivering safe and efficient solutions throughout Regina and nearby areas.",
+        "We understand that moving can feel overwhelming without the right support, which is why our team focuses on careful planning, secure transportation, and customer-focused service from start to finish."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "../assets/images/locations/nighttime-delivery-truck-loading-1024x683.jpg",
+          "localPublicPath": "/assets/images/locations/nighttime-delivery-truck-loading-1024x683.jpg",
+          "alt": "Galaxy Movers Professional Services",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "Galaxy Movers Regina Dependable Moving Solutions in Argyle Park / Englewood Looking for dependable and professional movers in Argyle Park / Englewood? Galaxy Movers Regina provides trusted residential and commercial moving services designed to make every relocation simple, organized, and stress-free. Whether you are moving to a new home, apartment, office, or commercial property, our experienced moving team is committed to delivering safe and efficient solutions throughout Regina and nearby areas. We understand that moving can feel overwhelming without the right support, which is why our team focuses on careful planning, secure transportation, and customer-focused service from start to finish."
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Professional Residential Movers in Argyle Park / Englewood"
+        },
+        {
+          "level": "h3",
+          "text": "Home & Apartment Relocation"
+        },
+        {
+          "level": "h3",
+          "text": "Full-Service Packing & Assembly"
+        }
+      ],
+      "paragraphs": [
+        "Moving into a new home is an important step. At Galaxy Movers Regina, we help homeowners, renters, students, and families relocate with complete confidence and ease.",
+        "Comprehensive house moving, apartment & condo relocation, and local or long-distance transit handled by trained residential specialists.",
+        "Expert packing and unpacking services, meticulous furniture disassembly and assembly, plus secure loading and unloading assistance."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Professional Residential Movers in Argyle Park / Englewood Moving into a new home is an important step. At Galaxy Movers Regina, we help homeowners, renters, students, and families relocate with complete confidence and ease. Home & Apartment Relocation Comprehensive house moving, apartment & condo relocation, and local or long-distance transit handled by trained residential specialists. Full-Service Packing & Assembly Expert packing and unpacking services, meticulous furniture disassembly and assembly, plus secure loading and unloading assistance."
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Trusted Commercial Moving Services"
+        }
+      ],
+      "paragraphs": [
+        "Business relocations require organization, efficiency, and minimal disruption. We help offices, retail stores, and businesses relocate smoothly while maintaining day-to-day productivity.",
+        "Professional office relocations tailored to maintain seamless workflow and business continuity.",
+        "Specialized retail and warehouse moving with secure transport of furniture and equipment.",
+        "Organized packing, precise labeling, and scheduled moving plans designed around your timeline.",
+        "Fast and efficient setup support to get your new commercial space operational right away."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Trusted Commercial Moving Services Business relocations require organization, efficiency, and minimal disruption. We help offices, retail stores, and businesses relocate smoothly while maintaining day-to-day productivity. Professional office relocations tailored to maintain seamless workflow and business continuity. Specialized retail and warehouse moving with secure transport of furniture and equipment. Organized packing, precise labeling, and scheduled moving plans designed around your timeline. Fast and efficient setup support to get your new commercial space operational right away."
+    },
+    {
+      "index": 4,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Why Choose Galaxy Movers Regina & Safe Packing Standards"
+        },
+        {
+          "level": "h3",
+          "text": "Secure Transit & Local Expertise"
+        }
+      ],
+      "paragraphs": [
+        "We deliver high-quality moving services backed by years of experience, transparent pricing, and robust packing methodologies to protect your valuable assets.",
+        "From fragile household heirlooms to heavy office machinery, every item is carefully handled using industry-grade packing supplies and safe techniques.",
+        "Experienced moving professionals trained for residential and commercial jobs of all sizes.",
+        "Transparent, affordable pricing with zero hidden charges and local Saskatchewan insight."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Why Choose Galaxy Movers Regina & Safe Packing Standards We deliver high-quality moving services backed by years of experience, transparent pricing, and robust packing methodologies to protect your valuable assets. Secure Transit & Local Expertise From fragile household heirlooms to heavy office machinery, every item is carefully handled using industry-grade packing supplies and safe techniques. Experienced moving professionals trained for residential and commercial jobs of all sizes. Transparent, affordable pricing with zero hidden charges and local Saskatchewan insight."
+    },
+    {
+      "index": 5,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Local Movers Serving Argyle Park / Englewood and Beyond"
+        }
+      ],
+      "paragraphs": [
+        "Argyle Park / Englewood is a growing and well-connected Regina neighborhood. We proudly serve Argyle Park / Englewood, North Regina, Downtown Regina, White City, Emerald Park, and nearby Saskatchewan communities."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Local Movers Serving Argyle Park / Englewood and Beyond Argyle Park / Englewood is a growing and well-connected Regina neighborhood. We proudly serve Argyle Park / Englewood, North Regina, Downtown Regina, White City, Emerald Park, and nearby Saskatchewan communities."
+    },
+    {
+      "index": 6,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": "h3",
+          "text": "How do I get started with a free quote?"
+        },
+        {
+          "level": "h3",
+          "text": "Do you handle heavy furniture and fragile items?"
+        },
+        {
+          "level": "h3",
+          "text": "Are your moving services available for long-distance relocations?"
+        },
+        {
+          "level": "h3",
+          "text": "Are there any hidden fees in your pricing?"
+        },
+        {
+          "level": "h2",
+          "text": "Ready to Move in Argyle Park / Englewood?"
+        }
+      ],
+      "paragraphs": [
+        "Quick insights into our reliable moving solutions tailored to your unique relocation needs.",
+        "Simply contact our team today for a transparent, no-obligation moving estimate tailored specifically to your residential or commercial inventory.",
+        "Yes, we carefully move fragile household goods, appliances, electronics, office equipment, and heavy furniture using quality moving supplies.",
+        "We provide both local moving within Regina communities and dependable long-distance moving services across Saskatchewan.",
+        "We pride ourselves on transparent pricing with absolute clarity and no hidden charges, helping you plan your move with total confidence.",
+        "Contact Galaxy Movers Regina today for a seamless relocation experience!"
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [
+        {
+          "question": "How do I get started with a free quote?",
+          "answer": "Simply contact our team today for a transparent, no-obligation moving estimate tailored specifically to your residential or commercial inventory."
+        },
+        {
+          "question": "Do you handle heavy furniture and fragile items?",
+          "answer": "Yes, we carefully move fragile household goods, appliances, electronics, office equipment, and heavy furniture using quality moving supplies."
+        },
+        {
+          "question": "Are your moving services available for long-distance relocations?",
+          "answer": "We provide both local moving within Regina communities and dependable long-distance moving services across Saskatchewan."
+        },
+        {
+          "question": "Are there any hidden fees in your pricing?",
+          "answer": "We pride ourselves on transparent pricing with absolute clarity and no hidden charges, helping you plan your move with total confidence."
+        }
+      ],
+      "textContent": "Frequently Asked Questions Quick insights into our reliable moving solutions tailored to your unique relocation needs. How do I get started with a free quote? Simply contact our team today for a transparent, no-obligation moving estimate tailored specifically to your residential or commercial inventory. Do you handle heavy furniture and fragile items? Yes, we carefully move fragile household goods, appliances, electronics, office equipment, and heavy furniture using quality moving supplies. Are your moving services available for long-distance relocations? We provide both local moving within Regina communities and dependable long-distance moving services across Saskatchewan. Are there any hidden fees in your pricing? We pride ourselves on transparent pricing with absolute clarity and no hidden charges, helping you plan your move with total confidence. Ready to Move in Argyle Park / Englewood? Contact Galaxy Movers Regina today for a seamless relocation experience! Contact Us Today"
+    },
+    {
+      "index": 7,
+      "tag": "section",
+      "id": null,
+      "className": "service-gallery",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Our Recent Work"
+        }
+      ],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "/assets/images/locations/movers-in-argyle-park-englewood/local-movers-argyle-park-englewood-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-argyle-park-englewood/local-movers-argyle-park-englewood-galaxy-movers.jpeg",
+          "alt": "Local Movers Argyle Park Englewood",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-argyle-park-englewood/long-distance-moving-and-packing-argyle-park-englewood-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-argyle-park-englewood/long-distance-moving-and-packing-argyle-park-englewood-galaxy-movers.jpeg",
+          "alt": "Long Distance Moving And Packing Argyle Park Englewood",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-argyle-park-englewood/movers-in-argyle-park-englewood-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-argyle-park-englewood/movers-in-argyle-park-englewood-galaxy-movers.jpeg",
+          "alt": "Movers In Argyle Park Englewood",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-argyle-park-englewood/moving-company-argyle-park-englewood-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-argyle-park-englewood/moving-company-argyle-park-englewood-galaxy-movers.jpeg",
+          "alt": "Moving Company Argyle Park Englewood",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-argyle-park-englewood/packing-and-moving-services-argyle-park-englewood-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-argyle-park-englewood/packing-and-moving-services-argyle-park-englewood-galaxy-movers.jpeg",
+          "alt": "Packing And Moving Services Argyle Park Englewood",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-argyle-park-englewood/professional-moving-services-argyle-park-englewood-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-argyle-park-englewood/professional-moving-services-argyle-park-englewood-galaxy-movers.jpeg",
+          "alt": "Professional Moving Services Argyle Park Englewood",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-argyle-park-englewood/residential-movers-argyle-park-englewood-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-argyle-park-englewood/residential-movers-argyle-park-englewood-galaxy-movers.jpeg",
+          "alt": "Residential Movers Argyle Park Englewood",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "Our Recent Work 7 photos ← → ↗ ↗ ↗ ↗ ↗ ↗ ↗ Click any image to view it full screen × ← →"
+    }
+  ],
+  "mainHtml": "<!-- Hero Section -->\n    <section class=\"hero\">\n        <div class=\"container\">\n            <div class=\"hero-content\">\n                <div class=\"hero-text-area\">\n                    <span class=\"hero-subtitle\">Movers in Argyle Park / Englewood</span>\n                    <h1>\n                        Simple, Organized, and Stress-Free Relocation Services\n                        <span class=\"highlight-text\">Your Trusted Local Moving Partner</span>\n                    </h1>\n                    <div class=\"hero-footer-text\">Professional moving services tailored for a smooth transition in Argyle Park / Englewood.</div>\n                </div>\n                <div class=\"hero-badge-wrapper\">\n                    <div class=\"hero-badge-circle\">\n                        <span class=\"hero-badge-letter\">A</span>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Overview Section -->\n    <section class=\"section-padding\">\n        <div class=\"container\">\n            <div class=\"intro-grid\">\n                <div>\n                    <span style=\"font-family: 'DM Sans', sans-serif; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--primary); display: block; margin-bottom: 0.5rem;\">Galaxy Movers Regina</span>\n                    <h2 style=\"font-size: 2.8rem; margin-top: 0.5rem;\">Dependable Moving Solutions in Argyle Park / Englewood</h2>\n                    <p style=\"color: var(--muted); font-size: 1.05rem; margin-bottom: 1.5rem;\">Looking for dependable and professional movers in Argyle Park / Englewood? Galaxy Movers Regina provides trusted residential and commercial moving services designed to make every relocation simple, organized, and stress-free. Whether you are moving to a new home, apartment, office, or commercial property, our experienced moving team is committed to delivering safe and efficient solutions throughout Regina and nearby areas.</p>\n                    <p style=\"color: var(--muted); font-size: 1.05rem; margin: 0;\">We understand that moving can feel overwhelming without the right support, which is why our team focuses on careful planning, secure transportation, and customer-focused service from start to finish.</p>\n                </div>\n                <div>\n                    <img src=\"../assets/images/locations/nighttime-delivery-truck-loading-1024x683.jpg\" alt=\"Galaxy Movers Professional Services\" style=\"width: 100%; box-shadow: 0 15px 35px rgba(0,0,0,0.08); border: 1px solid var(--border);\">\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Redesigned Section 1: Residential Moving -->\n    <section class=\"section-padding\" style=\"background-color: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Professional Residential Movers in Argyle Park / Englewood</h2>\n                <p>Moving into a new home is an important step. At Galaxy Movers Regina, we help homeowners, renters, students, and families relocate with complete confidence and ease.</p>\n            </div>\n\n            <div class=\"res-cards-grid\">\n                <div class=\"res-card\">\n                    <h3>Home &amp; Apartment Relocation</h3>\n                    <p>Comprehensive house moving, apartment &amp; condo relocation, and local or long-distance transit handled by trained residential specialists.</p>\n                </div>\n                <div class=\"res-card\">\n                    <h3>Full-Service Packing &amp; Assembly</h3>\n                    <p>Expert packing and unpacking services, meticulous furniture disassembly and assembly, plus secure loading and unloading assistance.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Redesigned Section 2: Commercial Moving Services -->\n    <section class=\"section-padding\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Trusted Commercial Moving Services</h2>\n                <p>Business relocations require organization, efficiency, and minimal disruption. We help offices, retail stores, and businesses relocate smoothly while maintaining day-to-day productivity.</p>\n            </div>\n\n            <div class=\"commercial-grid-4\">\n                <div class=\"commercial-item\">\n                    <p>Professional office relocations tailored to maintain seamless workflow and business continuity.</p>\n                </div>\n                <div class=\"commercial-item\">\n                    <p>Specialized retail and warehouse moving with secure transport of furniture and equipment.</p>\n                </div>\n                <div class=\"commercial-item\">\n                    <p>Organized packing, precise labeling, and scheduled moving plans designed around your timeline.</p>\n                </div>\n                <div class=\"commercial-item\">\n                    <p>Fast and efficient setup support to get your new commercial space operational right away.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Redesigned Section 3: Why Choose Us & Safe Packing -->\n    <section class=\"section-padding\" style=\"background-color: var(--surface); border-top: 1px solid var(--border);\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Why Choose Galaxy Movers Regina &amp; Safe Packing Standards</h2>\n                <p>We deliver high-quality moving services backed by years of experience, transparent pricing, and robust packing methodologies to protect your valuable assets.</p>\n            </div>\n\n            <div class=\"features-banner-box\">\n                <div>\n                    <h3>Secure Transit &amp; Local Expertise</h3>\n                    <p>From fragile household heirlooms to heavy office machinery, every item is carefully handled using industry-grade packing supplies and safe techniques.</p>\n                </div>\n                <div class=\"features-checklist\">\n                    <div class=\"features-check-item\">\n                        <p>Experienced moving professionals trained for residential and commercial jobs of all sizes.</p>\n                    </div>\n                    <div class=\"features-check-item\">\n                        <p>Transparent, affordable pricing with zero hidden charges and local Saskatchewan insight.</p>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Service Areas Section -->\n    <section class=\"section-padding\" style=\"border-top: 1px solid var(--border);\">\n        <div class=\"container\">\n            <div class=\"section-header\" style=\"margin-bottom: 2rem;\">\n                <h2>Local Movers Serving Argyle Park / Englewood and Beyond</h2>\n                <p>Argyle Park / Englewood is a growing and well-connected Regina neighborhood. We proudly serve Argyle Park / Englewood, North Regina, Downtown Regina, White City, Emerald Park, and nearby Saskatchewan communities.</p>\n            </div>\n        </div>\n    </section>\n\n    <!-- Frequently Asked Questions / Additional Info Section -->\n    <section class=\"section-padding\" style=\"background-color: var(--surface); border-top: 1px solid var(--border);\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Frequently Asked Questions</h2>\n                <p>Quick insights into our reliable moving solutions tailored to your unique relocation needs.</p>\n            </div>\n\n            <div class=\"faq-grid\">\n                <div class=\"faq-card\">\n                    <h3>How do I get started with a free quote?</h3>\n                    <p>Simply contact our team today for a transparent, no-obligation moving estimate tailored specifically to your residential or commercial inventory.</p>\n                </div>\n                <div class=\"faq-card\">\n                    <h3>Do you handle heavy furniture and fragile items?</h3>\n                    <p>Yes, we carefully move fragile household goods, appliances, electronics, office equipment, and heavy furniture using quality moving supplies.</p>\n                </div>\n                <div class=\"faq-card\">\n                    <h3>Are your moving services available for long-distance relocations?</h3>\n                    <p>We provide both local moving within Regina communities and dependable long-distance moving services across Saskatchewan.</p>\n                </div>\n                <div class=\"faq-card\">\n                    <h3>Are there any hidden fees in your pricing?</h3>\n                    <p>We pride ourselves on transparent pricing with absolute clarity and no hidden charges, helping you plan your move with total confidence.</p>\n                </div>\n            </div>\n\n            <!-- CTA Banner -->\n            <div class=\"cta-banner\" id=\"contact\">\n                <div>\n                    <h2>Ready to Move in Argyle Park / Englewood?</h2>\n                    <p>Contact Galaxy Movers Regina today for a seamless relocation experience!</p>\n                </div>\n                <a href=\"mailto:info@galaxymoversregina.ca\" class=\"btn-primary\" style=\"background: #FFFFFF; color: var(--heading);\">Contact Us Today</a>\n            </div>\n        </div>\n    </section>\n\n\n\n\n\n<section class=\"service-gallery\" style=\"padding-top: 10px; margin-top: 0px;\">\n    <div class=\"site-container\">\n\n        <div class=\"service-gallery__heading\" style=\"margin-top: 0;\">\n            <div>\n               \n                <h2>Our Recent Work</h2>\n            </div>\n        </div>\n\n            <div class=\"media-gallery\" data-gallery=\"\">\n        <div class=\"media-gallery__toolbar\">\n            <span class=\"media-gallery__count\">7 photos</span>\n            <div class=\"media-gallery__controls\">\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-prev=\"\" aria-label=\"Previous gallery image\" disabled=\"\">←</button>\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-next=\"\" aria-label=\"Next gallery image\">→</button>\n            </div>\n        </div>\n\n        <div class=\"media-gallery__viewport\">\n            <div class=\"media-gallery__track\" data-gallery-track=\"\">\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"0\" data-gallery-src=\"/assets/images/locations/movers-in-argyle-park-englewood/local-movers-argyle-park-englewood-galaxy-movers.jpeg\" data-gallery-alt=\"Local Movers Argyle Park Englewood\" aria-label=\"Open Local Movers Argyle Park Englewood\">\n                        <img src=\"/assets/images/locations/movers-in-argyle-park-englewood/local-movers-argyle-park-englewood-galaxy-movers.jpeg\" alt=\"Local Movers Argyle Park Englewood\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"1\" data-gallery-src=\"/assets/images/locations/movers-in-argyle-park-englewood/long-distance-moving-and-packing-argyle-park-englewood-galaxy-movers.jpeg\" data-gallery-alt=\"Long Distance Moving And Packing Argyle Park Englewood\" aria-label=\"Open Long Distance Moving And Packing Argyle Park Englewood\">\n                        <img src=\"/assets/images/locations/movers-in-argyle-park-englewood/long-distance-moving-and-packing-argyle-park-englewood-galaxy-movers.jpeg\" alt=\"Long Distance Moving And Packing Argyle Park Englewood\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"2\" data-gallery-src=\"/assets/images/locations/movers-in-argyle-park-englewood/movers-in-argyle-park-englewood-galaxy-movers.jpeg\" data-gallery-alt=\"Movers In Argyle Park Englewood\" aria-label=\"Open Movers In Argyle Park Englewood\">\n                        <img src=\"/assets/images/locations/movers-in-argyle-park-englewood/movers-in-argyle-park-englewood-galaxy-movers.jpeg\" alt=\"Movers In Argyle Park Englewood\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"3\" data-gallery-src=\"/assets/images/locations/movers-in-argyle-park-englewood/moving-company-argyle-park-englewood-galaxy-movers.jpeg\" data-gallery-alt=\"Moving Company Argyle Park Englewood\" aria-label=\"Open Moving Company Argyle Park Englewood\">\n                        <img src=\"/assets/images/locations/movers-in-argyle-park-englewood/moving-company-argyle-park-englewood-galaxy-movers.jpeg\" alt=\"Moving Company Argyle Park Englewood\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"4\" data-gallery-src=\"/assets/images/locations/movers-in-argyle-park-englewood/packing-and-moving-services-argyle-park-englewood-galaxy-movers.jpeg\" data-gallery-alt=\"Packing And Moving Services Argyle Park Englewood\" aria-label=\"Open Packing And Moving Services Argyle Park Englewood\">\n                        <img src=\"/assets/images/locations/movers-in-argyle-park-englewood/packing-and-moving-services-argyle-park-englewood-galaxy-movers.jpeg\" alt=\"Packing And Moving Services Argyle Park Englewood\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"5\" data-gallery-src=\"/assets/images/locations/movers-in-argyle-park-englewood/professional-moving-services-argyle-park-englewood-galaxy-movers.jpeg\" data-gallery-alt=\"Professional Moving Services Argyle Park Englewood\" aria-label=\"Open Professional Moving Services Argyle Park Englewood\">\n                        <img src=\"/assets/images/locations/movers-in-argyle-park-englewood/professional-moving-services-argyle-park-englewood-galaxy-movers.jpeg\" alt=\"Professional Moving Services Argyle Park Englewood\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"6\" data-gallery-src=\"/assets/images/locations/movers-in-argyle-park-englewood/residential-movers-argyle-park-englewood-galaxy-movers.jpeg\" data-gallery-alt=\"Residential Movers Argyle Park Englewood\" aria-label=\"Open Residential Movers Argyle Park Englewood\">\n                        <img src=\"/assets/images/locations/movers-in-argyle-park-englewood/residential-movers-argyle-park-englewood-galaxy-movers.jpeg\" alt=\"Residential Movers Argyle Park Englewood\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                            </div>\n        </div>\n\n        <div class=\"media-gallery__hint\">Click any image to view it full screen</div>\n\n        <div class=\"media-lightbox\" data-gallery-lightbox=\"\" hidden=\"\">\n            <div class=\"media-lightbox__backdrop\" data-gallery-close=\"\"></div>\n            <div class=\"media-lightbox__dialog\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Commercial moving image viewer\">\n                <button class=\"media-lightbox__close\" type=\"button\" data-gallery-close=\"\" aria-label=\"Close image viewer\">×</button>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--prev\" type=\"button\" data-gallery-lightbox-prev=\"\" aria-label=\"Previous image\">←</button>\n                <figure class=\"media-lightbox__figure\">\n                    <img data-gallery-lightbox-image=\"\" src=\"\" alt=\"\">\n                    <figcaption data-gallery-lightbox-caption=\"\"></figcaption>\n                </figure>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--next\" type=\"button\" data-gallery-lightbox-next=\"\" aria-label=\"Next image\">→</button>\n            </div>\n        </div>\n    </div>\n\n    </div>\n</section>"
+}

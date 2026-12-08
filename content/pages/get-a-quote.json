@@ -1,0 +1,617 @@
+{
+  "url": "https://galaxymoversregina.ca/get-a-quote/",
+  "requestedUrl": "https://galaxymoversregina.ca/get-a-quote/",
+  "route": "/get-a-quote",
+  "slug": "get-a-quote",
+  "pageType": "core",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/get-a-quote/index.html",
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://galaxymoversregina.ca/get-a-quote/",
+    "lastmod": "2026-11-16",
+    "changefreq": "weekly",
+    "priority": "0.95"
+  },
+  "seo": {
+    "title": "Get a Free Moving Quote | Galaxy Movers Regina",
+    "metaDescription": null,
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/get-a-quote/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "Galaxy Movers Regina",
+      "og:description": "Request a free, no-obligation moving quote from Galaxy Movers Regina. Transparent pricing, reliable movers for residential, commercial & long-distance relocations in Regina, SK.",
+      "og:url": "https://galaxymoversregina.ca/get-a-quote/",
+      "og:image": "/assets/images/common/galaxy-movers-regina-logo.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Request a free, no-obligation moving quote from Galaxy Movers Regina. Transparent pricing, reliable movers for residential, commercial & long-distance relocations in Regina, SK.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "/assets/images/common/galaxy-movers-regina-logo.png"
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Request a free, no-obligation moving quote from Galaxy Movers Regina. Transparent pricing, reliable movers for residential, commercial & long-distance relocations in Regina, SK."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/get-a-quote/"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Request a free, no-obligation moving quote from Galaxy Movers Regina. Transparent pricing, reliable movers for residential, commercial & long-distance relocations in Regina, SK."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca",
+      "missing_meta_description"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "Get a Free Moving Quote"
+    ],
+    "h2": [
+      "Fast, Accurate & Reliable Quotes",
+      "Moving Quote FAQs"
+    ],
+    "h3": [
+      "How quickly will I receive my moving estimate?",
+      "Is this moving quote 100% free with no obligation?",
+      "Are there any hidden fuel, stair, or travel charges?",
+      "Can I change my moving date after requesting a quote?",
+      "Do you provide packing materials and moving boxes?",
+      "How is a local moving quote calculated in Regina?"
+    ],
+    "h4": [
+      "What's Included in Every Move:"
+    ],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 542,
+  "faqs": [
+    {
+      "question": "How quickly will I receive my moving estimate?",
+      "answer": "Our Regina moving coordinators usually review and send customized quotes within 1 to 2 hours during normal operating hours (7:00 AM – 9:00 PM). If you need an immediate quote, please call us directly at 306 450 0708."
+    },
+    {
+      "question": "Is this moving quote 100% free with no obligation?",
+      "answer": "Yes, absolutely. All quotes from Galaxy Movers Regina are completely free and carry no obligation. You can review the details, ask questions, and decide when you are ready."
+    },
+    {
+      "question": "Are there any hidden fuel, stair, or travel charges?",
+      "answer": "No. We believe in 100% transparent pricing. Your estimate clearly outlines all rates, travel time, and equipment inclusions before your move day so there are never any surprise charges."
+    },
+    {
+      "question": "Can I change my moving date after requesting a quote?",
+      "answer": "Yes. We understand moving schedules can change. Just let your coordinator know as soon as your dates adjust, and we will happily reschedule to fit your timeline."
+    },
+    {
+      "question": "Do you provide packing materials and moving boxes?",
+      "answer": "Yes! We offer full packing and unpacking services, heavy-duty furniture blankets, mattress bags, floor runners, shrink wrap, tape, and sturdy moving boxes."
+    },
+    {
+      "question": "How is a local moving quote calculated in Regina?",
+      "answer": "Local moves are typically based on clear hourly rates depending on the crew size (2 or 3 movers) and truck size needed, with transparent travel time and zero hidden fees."
+    }
+  ],
+  "forms": [
+    {
+      "id": null,
+      "className": "quote-form",
+      "action": "/api/quote-form.php",
+      "method": "POST",
+      "submitText": "Submit Free Quote Request ↗",
+      "hiddenFields": {},
+      "fields": [
+        {
+          "name": "full_name",
+          "id": "quote-full-name",
+          "type": "text",
+          "label": "Full Name *",
+          "placeholder": "John Doe",
+          "required": true
+        },
+        {
+          "name": "email",
+          "id": "quote-email",
+          "type": "email",
+          "label": "Email Address *",
+          "placeholder": "john@example.com",
+          "required": true
+        },
+        {
+          "name": "mobile",
+          "id": "quote-mobile",
+          "type": "tel",
+          "label": "Phone Number *",
+          "placeholder": "(306) 555-0199",
+          "required": true
+        },
+        {
+          "name": "move_type",
+          "id": "quote-move-type",
+          "type": "select",
+          "label": "Type of Move *",
+          "placeholder": null,
+          "required": true,
+          "options": [
+            {
+              "value": "",
+              "label": "Select Move Type",
+              "disabled": false
+            },
+            {
+              "value": "residential",
+              "label": "Residential House / Home",
+              "disabled": false
+            },
+            {
+              "value": "condo-apartment",
+              "label": "Condo / Apartment Moving",
+              "disabled": false
+            },
+            {
+              "value": "commercial",
+              "label": "Commercial / Office Relocation",
+              "disabled": false
+            },
+            {
+              "value": "long-distance",
+              "label": "Long Distance (Interprovincial)",
+              "disabled": false
+            },
+            {
+              "value": "seniors-moving",
+              "label": "Seniors Moving & Downsizing",
+              "disabled": false
+            },
+            {
+              "value": "piano-specialty",
+              "label": "Piano / Heavy Item Specialty",
+              "disabled": false
+            },
+            {
+              "value": "storage",
+              "label": "Storage & Vault Services",
+              "disabled": false
+            },
+            {
+              "value": "junk-removal",
+              "label": "Junk Removal / Disposal",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "name": "pickup_address",
+          "id": "quote-pickup",
+          "type": "text",
+          "label": "Pickup Address / Area *",
+          "placeholder": "123 Origin St, Regina, SK (or Postal Code)",
+          "required": true
+        },
+        {
+          "name": "dropoff_address",
+          "id": "quote-dropoff",
+          "type": "text",
+          "label": "Destination / Drop-off Address *",
+          "placeholder": "456 Destination Ave, City, Province",
+          "required": true
+        },
+        {
+          "name": "moving_date",
+          "id": "quote-moving-date",
+          "type": "date",
+          "label": "Preferred Moving Date",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "name": "service_name",
+          "id": "quote-home-size",
+          "type": "select",
+          "label": "Approximate Move Size",
+          "placeholder": null,
+          "required": false,
+          "options": [
+            {
+              "value": "Not Specified",
+              "label": "Select Home / Office Size",
+              "disabled": false
+            },
+            {
+              "value": "Studio / 1 Bedroom",
+              "label": "Studio / 1 Bedroom",
+              "disabled": false
+            },
+            {
+              "value": "2 Bedroom Apartment / Home",
+              "label": "2 Bedroom Apartment / Home",
+              "disabled": false
+            },
+            {
+              "value": "3-4 Bedroom House",
+              "label": "3–4 Bedroom House",
+              "disabled": false
+            },
+            {
+              "value": "5+ Bedroom Executive Home",
+              "label": "5+ Bedroom Executive Home",
+              "disabled": false
+            },
+            {
+              "value": "Commercial Office / Store",
+              "label": "Commercial Office / Store",
+              "disabled": false
+            },
+            {
+              "value": "Few Heavy Items Only",
+              "label": "Few Heavy Items / Single Item Only",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "name": "comments",
+          "id": "quote-comments",
+          "type": "textarea",
+          "label": "Special Requirements / Move Details",
+          "placeholder": "Tell us about stairs, elevators, piano, gun safe, packing assistance needed, etc.",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "media": [],
+  "links": {
+    "internal": [],
+    "external": [],
+    "tel": [
+      "tel:3064500708"
+    ],
+    "mailto": [
+      "mailto:galaxymoversregina@outlook.com"
+    ]
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "contact-hero home-hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Get a Free Moving Quote"
+        }
+      ],
+      "paragraphs": [
+        "Tell us about your upcoming move in Regina or across Saskatchewan. Our moving specialists will calculate an accurate, upfront estimate tailored to your exact needs."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Transparent Pricing • No Obligation Get a Free Moving Quote Tell us about your upcoming move in Regina or across Saskatchewan. Our moving specialists will calculate an accurate, upfront estimate tailored to your exact needs."
+    },
+    {
+      "index": 1,
+      "tag": "div",
+      "id": null,
+      "className": "contact-section-break",
+      "headings": [],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": ""
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": null,
+      "className": "quote-section home-section",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Fast, Accurate & Reliable Quotes"
+        },
+        {
+          "level": "h4",
+          "text": "What's Included in Every Move:"
+        }
+      ],
+      "paragraphs": [
+        "We take the stress out of relocating with upfront pricing, certified local movers, and dedicated moving trucks.",
+        "🔒 Your information is confidential and will never be shared with third parties."
+      ],
+      "lists": [
+        {
+          "type": "ul",
+          "items": [
+            "✔ Clean, sanitized moving trucks with liftgate/ramps",
+            "✔ Professional furniture blankets & padded wrap",
+            "✔ Floor runners & door jamb protectors for home safety",
+            "✔ Full basic transit liability coverage included",
+            "✔ Disassembly & reassembly of standard furniture"
+          ]
+        }
+      ],
+      "buttons": [
+        {
+          "text": "Submit Free Quote Request ↗",
+          "href": null
+        }
+      ],
+      "images": [],
+      "faqs": [],
+      "textContent": "Why Galaxy Movers Fast, Accurate & Reliable Quotes We take the stress out of relocating with upfront pricing, certified local movers, and dedicated moving trucks. Call for Quick Estimate 306 450 0708 Email Moving Coordinator galaxymoversregina@outlook.com Operating Hours Mon - Sun: 7:00 AM - 9:00 PM What's Included in Every Move: ✔ Clean, sanitized moving trucks with liftgate/ramps ✔ Professional furniture blankets & padded wrap ✔ Floor runners & door jamb protectors for home safety ✔ Full basic transit liability coverage included ✔ Disassembly & reassembly of standard furniture Leave this field blank Fast & Free Moving Estimate Fill in the details below for upfront pricing Full Name * Email Address * Phone Number * Type of Move * Select Move Type Residential House / Home Condo / Apartment Moving Commercial / Office Relocation Long Distance (Interprovincial) Seniors Moving & Downsizing Piano / Heavy Item Specialty Storage & Vault Services Junk Removal / Disposal Pickup Address / Area * Destination / Drop-off Address * Preferred Moving Date Approximate Move Size Select Home / Office Size Studio / 1 Bedroom 2 Bedroom Apartment / Home 3–4 Bedroom House 5+ Bedroom Executive Home Commercial Office / Store Few Heavy Items / Single Item Only Special Requirements / Move Details Submit Free Quote Request ↗ 🔒 Your information is confidential and will never be shared with third parties."
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "id": null,
+      "className": "trust-strip home-section",
+      "headings": [],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "★ 4.9/5 Top-Rated Moving Service Hundreds of verified Regina moves 0$ Free Estimates No obligation, no hidden fees 100% Licensed & Insured Peace of mind protection 7 Days Weekly Availability 7:00 AM – 9:00 PM support"
+    },
+    {
+      "index": 4,
+      "tag": "section",
+      "id": null,
+      "className": "home-section faq-section",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Moving Quote FAQs"
+        },
+        {
+          "level": "h3",
+          "text": "How quickly will I receive my moving estimate?"
+        },
+        {
+          "level": "h3",
+          "text": "Is this moving quote 100% free with no obligation?"
+        },
+        {
+          "level": "h3",
+          "text": "Are there any hidden fuel, stair, or travel charges?"
+        },
+        {
+          "level": "h3",
+          "text": "Can I change my moving date after requesting a quote?"
+        },
+        {
+          "level": "h3",
+          "text": "Do you provide packing materials and moving boxes?"
+        },
+        {
+          "level": "h3",
+          "text": "How is a local moving quote calculated in Regina?"
+        }
+      ],
+      "paragraphs": [
+        "Helpful moving guidance",
+        "Have questions about moving estimates, hourly rates, or pricing? Find clear answers below.",
+        "Our Regina moving coordinators usually review and send customized quotes within 1 to 2 hours during normal operating hours (7:00 AM – 9:00 PM). If you need an immediate quote, please call us directly at 306 450 0708.",
+        "Yes, absolutely. All quotes from Galaxy Movers Regina are completely free and carry no obligation. You can review the details, ask questions, and decide when you are ready.",
+        "No. We believe in 100% transparent pricing. Your estimate clearly outlines all rates, travel time, and equipment inclusions before your move day so there are never any surprise charges.",
+        "Yes. We understand moving schedules can change. Just let your coordinator know as soon as your dates adjust, and we will happily reschedule to fit your timeline.",
+        "Yes! We offer full packing and unpacking services, heavy-duty furniture blankets, mattress bags, floor runners, shrink wrap, tape, and sturdy moving boxes.",
+        "Local moves are typically based on clear hourly rates depending on the crew size (2 or 3 movers) and truck size needed, with transparent travel time and zero hidden fees."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [
+        {
+          "question": "How quickly will I receive my moving estimate?",
+          "answer": "Our Regina moving coordinators usually review and send customized quotes within 1 to 2 hours during normal operating hours (7:00 AM – 9:00 PM). If you need an immediate quote, please call us directly at 306 450 0708."
+        },
+        {
+          "question": "Is this moving quote 100% free with no obligation?",
+          "answer": "Yes, absolutely. All quotes from Galaxy Movers Regina are completely free and carry no obligation. You can review the details, ask questions, and decide when you are ready."
+        },
+        {
+          "question": "Are there any hidden fuel, stair, or travel charges?",
+          "answer": "No. We believe in 100% transparent pricing. Your estimate clearly outlines all rates, travel time, and equipment inclusions before your move day so there are never any surprise charges."
+        },
+        {
+          "question": "Can I change my moving date after requesting a quote?",
+          "answer": "Yes. We understand moving schedules can change. Just let your coordinator know as soon as your dates adjust, and we will happily reschedule to fit your timeline."
+        },
+        {
+          "question": "Do you provide packing materials and moving boxes?",
+          "answer": "Yes! We offer full packing and unpacking services, heavy-duty furniture blankets, mattress bags, floor runners, shrink wrap, tape, and sturdy moving boxes."
+        },
+        {
+          "question": "How is a local moving quote calculated in Regina?",
+          "answer": "Local moves are typically based on clear hourly rates depending on the crew size (2 or 3 movers) and truck size needed, with transparent travel time and zero hidden fees."
+        }
+      ],
+      "textContent": "Helpful moving guidance Moving Quote FAQs Have questions about moving estimates, hourly rates, or pricing? Find clear answers below. How quickly will I receive my moving estimate? Our Regina moving coordinators usually review and send customized quotes within 1 to 2 hours during normal operating hours (7:00 AM – 9:00 PM). If you need an immediate quote, please call us directly at 306 450 0708. Is this moving quote 100% free with no obligation? Yes, absolutely. All quotes from Galaxy Movers Regina are completely free and carry no obligation. You can review the details, ask questions, and decide when you are ready. Are there any hidden fuel, stair, or travel charges? No. We believe in 100% transparent pricing. Your estimate clearly outlines all rates, travel time, and equipment inclusions before your move day so there are never any surprise charges. Can I change my moving date after requesting a quote? Yes. We understand moving schedules can change. Just let your coordinator know as soon as your dates adjust, and we will happily reschedule to fit your timeline. Do you provide packing materials and moving boxes? Yes! We offer full packing and unpacking services, heavy-duty furniture blankets, mattress bags, floor runners, shrink wrap, tape, and sturdy moving boxes. How is a local moving quote calculated in Regina? Local moves are typically based on clear hourly rates depending on the crew size (2 or 3 movers) and truck size needed, with transparent travel time and zero hidden fees."
+    }
+  ],
+  "mainHtml": "<!-- HERO SECTION -->\n    <section class=\"contact-hero home-hero\">\n        <div class=\"site-container\">\n            <span class=\"eyebrow\">Transparent Pricing • No Obligation</span>\n            <h1>Get a Free <span>Moving Quote</span></h1>\n            <p class=\"home-hero__lead\">Tell us about your upcoming move in Regina or across Saskatchewan. Our moving specialists will calculate an accurate, upfront estimate tailored to your exact needs.</p>\n        </div>\n    </section>\n\n    <div class=\"contact-section-break\" aria-hidden=\"true\"></div>\n\n    <!-- MAIN QUOTE SECTION -->\n    <section class=\"quote-section home-section\" style=\"padding-top: 40px; padding-bottom: 80px;\">\n        <div class=\"site-container quote-section__grid\">\n            \n            <!-- LEFT COLUMN: VALUE PROPOSITION & TRUST -->\n            <div class=\"quote-intro-card\">\n                <span class=\"eyebrow\" style=\"color: #fbbf24;\">Why Galaxy Movers</span>\n                <h2 style=\"color: #ffffff; margin-top: 8px;\">Fast, Accurate &amp; Reliable Quotes</h2>\n                <p>We take the stress out of relocating with upfront pricing, certified local movers, and dedicated moving trucks.</p>\n\n                <div class=\"quote-contact\" style=\"margin-top: 24px; display: grid; gap: 16px;\">\n                    <a class=\"quote-contact__item\" href=\"tel:3064500708\" style=\"display: flex; align-items: center; gap: 14px; text-decoration: none; color: #ffffff; background: rgba(255,255,255,0.06); padding: 14px 18px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1); transition: background 0.2s ease;\">\n                        <div style=\"width: 40px; height: 40px; border-radius: 50%; background: #2563eb; display: grid; place-items: center; color: #fff; flex-shrink: 0;\">\n                            <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg>\n                        </div>\n                        <div>\n                            <span style=\"font-size: 12px; color: rgba(255,255,255,0.7); display: block; text-transform: uppercase; letter-spacing: 0.5px;\">Call for Quick Estimate</span>\n                            <strong style=\"font-size: 16px; color: #ffffff;\">306 450 0708</strong>\n                        </div>\n                    </a>\n\n                    <a class=\"quote-contact__item\" href=\"mailto:galaxymoversregina@outlook.com\" style=\"display: flex; align-items: center; gap: 14px; text-decoration: none; color: #ffffff; background: rgba(255,255,255,0.06); padding: 14px 18px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1); transition: background 0.2s ease;\">\n                        <div style=\"width: 40px; height: 40px; border-radius: 50%; background: #059669; display: grid; place-items: center; color: #fff; flex-shrink: 0;\">\n                            <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z\"></path><polyline points=\"22,6 12,13 2,6\"></polyline></svg>\n                        </div>\n                        <div>\n                            <span style=\"font-size: 12px; color: rgba(255,255,255,0.7); display: block; text-transform: uppercase; letter-spacing: 0.5px;\">Email Moving Coordinator</span>\n                            <strong style=\"font-size: 14px; color: #ffffff;\">galaxymoversregina@outlook.com</strong>\n                        </div>\n                    </a>\n\n                    <div style=\"display: flex; align-items: center; gap: 14px; background: rgba(255,255,255,0.06); padding: 14px 18px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);\">\n                        <div style=\"width: 40px; height: 40px; border-radius: 50%; background: #d97706; display: grid; place-items: center; color: #fff; flex-shrink: 0;\">\n                            <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                        </div>\n                        <div>\n                            <span style=\"font-size: 12px; color: rgba(255,255,255,0.7); display: block; text-transform: uppercase; letter-spacing: 0.5px;\">Operating Hours</span>\n                            <strong style=\"font-size: 14px; color: #ffffff;\">Mon - Sun: 7:00 AM - 9:00 PM</strong>\n                        </div>\n                    </div>\n                </div>\n\n                <div style=\"margin-top: 32px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.12);\">\n                    <h4 style=\"font-size: 15px; color: #fbbf24; margin: 0 0 14px; text-transform: uppercase; letter-spacing: 0.5px;\">What's Included in Every Move:</h4>\n                    <ul style=\"list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; font-size: 13px; color: rgba(255,255,255,0.85);\">\n                        <li style=\"display: flex; align-items: center; gap: 8px;\">\n                            <span style=\"color: #22c55e;\">✔</span> Clean, sanitized moving trucks with liftgate/ramps\n                        </li>\n                        <li style=\"display: flex; align-items: center; gap: 8px;\">\n                            <span style=\"color: #22c55e;\">✔</span> Professional furniture blankets &amp; padded wrap\n                        </li>\n                        <li style=\"display: flex; align-items: center; gap: 8px;\">\n                            <span style=\"color: #22c55e;\">✔</span> Floor runners &amp; door jamb protectors for home safety\n                        </li>\n                        <li style=\"display: flex; align-items: center; gap: 8px;\">\n                            <span style=\"color: #22c55e;\">✔</span> Full basic transit liability coverage included\n                        </li>\n                        <li style=\"display: flex; align-items: center; gap: 8px;\">\n                            <span style=\"color: #22c55e;\">✔</span> Disassembly &amp; reassembly of standard furniture\n                        </li>\n                    </ul>\n                </div>\n            </div>\n\n            <!-- RIGHT COLUMN: DEDICATED QUOTE FORM -->\n            <div class=\"quote-form-wrap\">\n                <form class=\"quote-form\" action=\"/api/quote-form.php\" method=\"post\">\n                    <!-- Anti-Spam Security Shield -->\n<input type=\"hidden\" name=\"sp_token\" value=\"MTc5NjcxMzUxM3wxMDYuMjE5LjY1fGI3MTE5MjM0MjQ1ZjNlMWE0M2Q2Y2MwMTg4NjJlMTgxN2VmZTAwOTQ4ZGMzZDZlMGI2ZmM1MzgyN2IyOTdlNTQ=\">\n<div class=\"website-meta-field\" style=\"display:none !important; visibility:hidden !important; position:absolute !important; left:-9999px !important; top:-9999px !important; width:0 !important; height:0 !important; opacity:0 !important; pointer-events:none !important;\" aria-hidden=\"true\" tabindex=\"-1\">\n    <label>Leave this field blank</label>\n    <input type=\"text\" name=\"form_website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n    <input type=\"text\" name=\"business_tax_id\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n    <input type=\"text\" name=\"extra_notes_empty\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n</div>\n                    <div class=\"quote-form__header\">\n                        <span class=\"quote-form__badge\">Fast &amp; Free Moving Estimate</span>\n                        <span class=\"quote-form__sub\">Fill in the details below for upfront pricing</span>\n                    </div>\n\n                    \n                    \n                    <div class=\"form-grid\">\n                        <div class=\"form-field\">\n                            <label for=\"quote-full-name\">Full Name *</label>\n                            <input id=\"quote-full-name\" name=\"full_name\" type=\"text\" autocomplete=\"name\" placeholder=\"John Doe\" required=\"\">\n                        </div>\n\n                        <div class=\"form-field\">\n                            <label for=\"quote-email\">Email Address *</label>\n                            <input id=\"quote-email\" name=\"email\" type=\"email\" autocomplete=\"email\" placeholder=\"john@example.com\" required=\"\">\n                        </div>\n\n                        <div class=\"form-field\">\n                            <label for=\"quote-mobile\">Phone Number *</label>\n                            <input id=\"quote-mobile\" name=\"mobile\" type=\"tel\" autocomplete=\"tel\" placeholder=\"(306) 555-0199\" required=\"\">\n                        </div>\n\n                        <div class=\"form-field\">\n                            <label for=\"quote-move-type\">Type of Move *</label>\n                            <select id=\"quote-move-type\" name=\"move_type\" required=\"\">\n                                <option value=\"\">Select Move Type</option>\n                                <option value=\"residential\">Residential House / Home</option>\n                                <option value=\"condo-apartment\">Condo / Apartment Moving</option>\n                                <option value=\"commercial\">Commercial / Office Relocation</option>\n                                <option value=\"long-distance\">Long Distance (Interprovincial)</option>\n                                <option value=\"seniors-moving\">Seniors Moving &amp; Downsizing</option>\n                                <option value=\"piano-specialty\">Piano / Heavy Item Specialty</option>\n                                <option value=\"storage\">Storage &amp; Vault Services</option>\n                                <option value=\"junk-removal\">Junk Removal / Disposal</option>\n                            </select>\n                        </div>\n\n                        <div class=\"form-field form-field--wide\">\n                            <label for=\"quote-pickup\">Pickup Address / Area *</label>\n                            <input id=\"quote-pickup\" name=\"pickup_address\" type=\"text\" autocomplete=\"street-address\" placeholder=\"123 Origin St, Regina, SK (or Postal Code)\" required=\"\">\n                        </div>\n\n                        <div class=\"form-field form-field--wide\">\n                            <label for=\"quote-dropoff\">Destination / Drop-off Address *</label>\n                            <input id=\"quote-dropoff\" name=\"dropoff_address\" type=\"text\" placeholder=\"456 Destination Ave, City, Province\" required=\"\">\n                        </div>\n\n                        <div class=\"form-field\">\n                            <label for=\"quote-moving-date\">Preferred Moving Date</label>\n                            <input id=\"quote-moving-date\" name=\"moving_date\" type=\"date\" min=\"2026-12-08\">\n                        </div>\n\n                        <div class=\"form-field\">\n                            <label for=\"quote-home-size\">Approximate Move Size</label>\n                            <select id=\"quote-home-size\" name=\"service_name\">\n                                <option value=\"Not Specified\">Select Home / Office Size</option>\n                                <option value=\"Studio / 1 Bedroom\">Studio / 1 Bedroom</option>\n                                <option value=\"2 Bedroom Apartment / Home\">2 Bedroom Apartment / Home</option>\n                                <option value=\"3-4 Bedroom House\">3–4 Bedroom House</option>\n                                <option value=\"5+ Bedroom Executive Home\">5+ Bedroom Executive Home</option>\n                                <option value=\"Commercial Office / Store\">Commercial Office / Store</option>\n                                <option value=\"Few Heavy Items Only\">Few Heavy Items / Single Item Only</option>\n                            </select>\n                        </div>\n\n                        <div class=\"form-field form-field--wide\">\n                            <label for=\"quote-comments\">Special Requirements / Move Details</label>\n                            <textarea id=\"quote-comments\" name=\"comments\" rows=\"3\" placeholder=\"Tell us about stairs, elevators, piano, gun safe, packing assistance needed, etc.\"></textarea>\n                        </div>\n                    </div>\n\n                    <button class=\"button button--primary button--glow button--full\" type=\"submit\" style=\"margin-top: 14px;\">\n                        <span>Submit Free Quote Request</span>\n                        <span aria-hidden=\"true\">↗</span>\n                    </button>\n                    <p style=\"font-size: 12px; color: #78716c; text-align: center; margin: 12px 0 0;\">🔒 Your information is confidential and will never be shared with third parties.</p>\n                </form>\n            </div>\n\n        </div>\n    </section>\n\n    <!-- TRUST BADGES STRIP -->\n    <section class=\"trust-strip home-section\" style=\"background: #1B1816; padding: 48px 0; color: #fff;\">\n        <div class=\"site-container\">\n            <div style=\"display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; text-align: center;\">\n                <div style=\"padding: 16px;\">\n                    <div style=\"font-size: 32px; color: #fbbf24; margin-bottom: 8px;\">★ 4.9/5</div>\n                    <strong style=\"display: block; font-size: 16px; margin-bottom: 4px;\">Top-Rated Moving Service</strong>\n                    <span style=\"font-size: 13px; color: rgba(255,255,255,0.7);\">Hundreds of verified Regina moves</span>\n                </div>\n                <div style=\"padding: 16px;\">\n                    <div style=\"font-size: 32px; color: #fbbf24; margin-bottom: 8px;\">0$</div>\n                    <strong style=\"display: block; font-size: 16px; margin-bottom: 4px;\">Free Estimates</strong>\n                    <span style=\"font-size: 13px; color: rgba(255,255,255,0.7);\">No obligation, no hidden fees</span>\n                </div>\n                <div style=\"padding: 16px;\">\n                    <div style=\"font-size: 32px; color: #fbbf24; margin-bottom: 8px;\">100%</div>\n                    <strong style=\"display: block; font-size: 16px; margin-bottom: 4px;\">Licensed &amp; Insured</strong>\n                    <span style=\"font-size: 13px; color: rgba(255,255,255,0.7);\">Peace of mind protection</span>\n                </div>\n                <div style=\"padding: 16px;\">\n                    <div style=\"font-size: 32px; color: #fbbf24; margin-bottom: 8px;\">7 Days</div>\n                    <strong style=\"display: block; font-size: 16px; margin-bottom: 4px;\">Weekly Availability</strong>\n                    <span style=\"font-size: 13px; color: rgba(255,255,255,0.7);\">7:00 AM – 9:00 PM support</span>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- FAQ SECTION -->\n    <section class=\"home-section faq-section\" style=\"padding: 72px 0;\">\n        <div class=\"site-container faq-section__inner\">\n            <div class=\"section-heading section-heading--center\">\n                <p class=\"eyebrow\">Helpful moving guidance</p>\n                <h2>Moving Quote FAQs</h2>\n                <p>Have questions about moving estimates, hourly rates, or pricing? Find clear answers below.</p>\n            </div>\n\n            <div class=\"quote-faq-container\" style=\"margin-top: 36px;\">\n                <div class=\"quote-faq-grid\" data-faq-list=\"\">\n                                            <div class=\"faq-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-quote-answer-0\" data-faq-toggle=\"\">\n                                    <span>How quickly will I receive my moving estimate?</span>\n                                    <span class=\"faq-item__icon\" aria-hidden=\"true\"></span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-item__answer\" id=\"faq-quote-answer-0\" hidden=\"\">\n                                <p>Our Regina moving coordinators usually review and send customized quotes within 1 to 2 hours during normal operating hours (7:00 AM – 9:00 PM). If you need an immediate quote, please call us directly at 306 450 0708.</p>\n                            </div>\n                        </div>\n                                            <div class=\"faq-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-quote-answer-1\" data-faq-toggle=\"\">\n                                    <span>Is this moving quote 100% free with no obligation?</span>\n                                    <span class=\"faq-item__icon\" aria-hidden=\"true\"></span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-item__answer\" id=\"faq-quote-answer-1\" hidden=\"\">\n                                <p>Yes, absolutely. All quotes from Galaxy Movers Regina are completely free and carry no obligation. You can review the details, ask questions, and decide when you are ready.</p>\n                            </div>\n                        </div>\n                                            <div class=\"faq-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-quote-answer-2\" data-faq-toggle=\"\">\n                                    <span>Are there any hidden fuel, stair, or travel charges?</span>\n                                    <span class=\"faq-item__icon\" aria-hidden=\"true\"></span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-item__answer\" id=\"faq-quote-answer-2\" hidden=\"\">\n                                <p>No. We believe in 100% transparent pricing. Your estimate clearly outlines all rates, travel time, and equipment inclusions before your move day so there are never any surprise charges.</p>\n                            </div>\n                        </div>\n                                            <div class=\"faq-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-quote-answer-3\" data-faq-toggle=\"\">\n                                    <span>Can I change my moving date after requesting a quote?</span>\n                                    <span class=\"faq-item__icon\" aria-hidden=\"true\"></span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-item__answer\" id=\"faq-quote-answer-3\" hidden=\"\">\n                                <p>Yes. We understand moving schedules can change. Just let your coordinator know as soon as your dates adjust, and we will happily reschedule to fit your timeline.</p>\n                            </div>\n                        </div>\n                                            <div class=\"faq-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-quote-answer-4\" data-faq-toggle=\"\">\n                                    <span>Do you provide packing materials and moving boxes?</span>\n                                    <span class=\"faq-item__icon\" aria-hidden=\"true\"></span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-item__answer\" id=\"faq-quote-answer-4\" hidden=\"\">\n                                <p>Yes! We offer full packing and unpacking services, heavy-duty furniture blankets, mattress bags, floor runners, shrink wrap, tape, and sturdy moving boxes.</p>\n                            </div>\n                        </div>\n                                            <div class=\"faq-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-quote-answer-5\" data-faq-toggle=\"\">\n                                    <span>How is a local moving quote calculated in Regina?</span>\n                                    <span class=\"faq-item__icon\" aria-hidden=\"true\"></span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-item__answer\" id=\"faq-quote-answer-5\" hidden=\"\">\n                                <p>Local moves are typically based on clear hourly rates depending on the crew size (2 or 3 movers) and truck size needed, with transparent travel time and zero hidden fees.</p>\n                            </div>\n                        </div>\n                                    </div>\n            </div>\n        </div>\n    </section>"
+}

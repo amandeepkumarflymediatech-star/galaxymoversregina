@@ -1,0 +1,70 @@
+{
+  "route": "/movers-in-zelma",
+  "slug": "movers-in-zelma",
+  "pageType": "location",
+  "stylesheets": [
+    "/assets/css/style.css?v=2.5",
+    "/assets/css/header.css?v=2.5",
+    "/assets/css/footer.css?v=2.5",
+    "/assets/css/home.css?v=2.5",
+    "/assets/css/faq.css?v=2.5",
+    "/assets/css/about.css?v=2.5",
+    "/assets/css/content-pages.css?v=2.5",
+    "/assets/css/service-page.css?v=2.5",
+    "/assets/css/blog-single.css?v=2.5",
+    "/assets/css/contact.css?v=2.5",
+    "/assets/css/responsive.css?v=2.5",
+    "/assets/css/location/zelma.css"
+  ],
+  "inlineStyles": [],
+  "metadata": {
+    "title": "Movers in Zelma, SK | Local & Long Distance Moving",
+    "description": "Planning a move in Zelma, SK? Get dependable residential, commercial and long-distance moving support from Galaxy Movers. Request your free quote today.",
+    "alternates": {
+      "canonical": "https://galaxymoversregina.ca/movers-in-zelma/"
+    },
+    "robots": "index, follow",
+    "openGraph": {
+      "title": "Movers in Zelma, SK | Local & Long Distance Moving",
+      "description": "Planning a move in Zelma, SK? Get dependable residential, commercial and long-distance moving support from Galaxy Movers. Request your free quote today.",
+      "url": "https://galaxymoversregina.ca/movers-in-zelma/",
+      "siteName": "Galaxy Movers Regina",
+      "type": "website",
+      "images": [
+        {
+          "url": "https://galaxymoversregina.ca/assets/images/social-share.png",
+          "width": 1200,
+          "height": 630
+        }
+      ]
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Galaxy Movers Regina",
+      "description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "images": [
+        "https://galaxymoversregina.ca/assets/images/social-share.png"
+      ]
+    }
+  },
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "MovingCompany",
+      "name": "Galaxy Movers Regina",
+      "url": "https://galaxymoversregina.ca/",
+      "logo": "https://galaxymoversregina.ca/assets/images/common/galaxy-movers-regina-logo.png",
+      "telephone": "306 450 0708",
+      "email": "galaxymoversregina@outlook.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+        "addressLocality": "Regina",
+        "addressRegion": "SK",
+        "addressCountry": "CA"
+      },
+      "priceRange": "$$"
+    }
+  ],
+  "contentHtml": "<main class=\"zelma-page\">\n    <!-- Hero Section -->\n    <section class=\"hero\">\n        <div class=\"container\">\n            <div class=\"hero-content\">\n                <div class=\"hero-text-area\">\n                    <span class=\"hero-subtitle\">Movers in Zelma</span>\n                    <h1>Relocate To The New Location With Peace Of Mind</h1>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Overview Section -->\n    <section class=\"section-padding\">\n        <div class=\"container\">\n            <div class=\"intro-grid\">\n                <div class=\"zelma-intro-copy\">\n                    <p>For you at Galaxy Movers Regina, each relocation is an opportunity to move with peace of mind. The foundation is laid by our mission to make the relocation easier, transparent and safe for families and businesses. Relocation is not only about transporting the cartons and furniture. There are a number of belongings, office equipment, important documents, memories and emotions involved. Our team understands the responsibility and carries all the equipment safely to the new location. We provide a complete range of relocation services including residential and commercial relocation within the same city or to another city along with additional the team of specialists movers in Zelma with the help of modern equipment providing you with safety and delivery on time. Our dedicated team consists of packers, logistics, drivers and customer support executives who collaborate to ensure the perfect relocation process.</p>\n                </div>\n                <div>\n                    <img src=\"/assets/images/locations/1708059691_Home-shifting (1).jpg\" alt=\"Movers in Zelma carrying boxes for a move\" style=\"width: 100%; box-shadow: 0 15px 35px rgba(0,0,0,0.08); border: 1px solid var(--border);\">\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"section-padding zelma-contact-section\" id=\"contact\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <p class=\"eyebrow\">contact us</p>\n                <h2>Services By Galaxy Movers Regina</h2>\n                <h3>Residential Moving Services:</h3>\n                <p>Safe and convenient residential moving can be challenging for everyone. During this relocation process, there are kitchen appliances, furniture, electronics, decor and other delicate belongings that require proper handling. This is the situation where the importance of professional movers is evident. Every home has different moving requirements, so our team of the best movers in Zelma plans every relocation safely and stress-free. Home relocation is a big decision for families, working professionals and elderly people requiring safe relocation services. There is no need to worry about loading or unloading, packing and unpacking when hiring professional services. You only have to inform us about the requirements, and we will take care of everything. After assessing the requirements, we will first make a proper plan and then carry out the whole process with safety and care. Our organised plan helps to complete the moving process efficiently, which saves your time and effort.</p>\n            </div>\n            <div class=\"service-form-card zelma-quote-card\">\n                <h2>request a free quote</h2>\n                <form class=\"service-form zelma-quote-form\" action=\"/api/quote/\" method=\"post\">\n                        <!-- Anti-Spam Security Shield -->\n\n<div class=\"website-meta-field\" style=\"display:none !important; visibility:hidden !important; position:absolute !important; left:-9999px !important; top:-9999px !important; width:0 !important; height:0 !important; opacity:0 !important; pointer-events:none !important;\" aria-hidden=\"true\" tabindex=\"-1\">\n    <label>Leave this field blank</label>\n    <input type=\"text\" name=\"form_website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n    <input type=\"text\" name=\"business_tax_id\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n    <input type=\"text\" name=\"extra_notes_empty\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n</div>                    <input type=\"hidden\" name=\"service_name\" value=\"Movers in Zelma\">\n                    <div class=\"service-form__field\">\n                        <label for=\"zelma-full-name\">Full Name</label>\n                        <input id=\"zelma-full-name\" name=\"full_name\" type=\"text\" autocomplete=\"name\" required=\"\">\n                    </div>\n                    <div class=\"service-form__field\">\n                        <label for=\"zelma-email\">Enter Email</label>\n                        <input id=\"zelma-email\" name=\"email\" type=\"email\" autocomplete=\"email\" required=\"\">\n                    </div>\n                    <div class=\"service-form__field\">\n                        <label for=\"zelma-mobile\">Mobile</label>\n                        <input id=\"zelma-mobile\" name=\"mobile\" type=\"tel\" autocomplete=\"tel\" required=\"\">\n                    </div>\n                    <div class=\"service-form__field\">\n                        <label for=\"zelma-move-type\">Select Move Type</label>\n                        <select id=\"zelma-move-type\" name=\"move_type\" required=\"\">\n                            <option value=\"\" selected=\"\" disabled=\"\">Select Move Type</option>\n                            <option value=\"residential-moving\">Residential Moving</option>\n                            <option value=\"commercial-moving\">Commercial Moving</option>\n                            <option value=\"long-distance-moving\">Long Distance Moving</option>\n                        </select>\n                    </div>\n                    <div class=\"service-form__field\">\n                        <label for=\"zelma-pickup\">Pickup Address</label>\n                        <input id=\"zelma-pickup\" name=\"pickup_address\" type=\"text\" autocomplete=\"street-address\" required=\"\">\n                    </div>\n                    <div class=\"service-form__field\">\n                        <label for=\"zelma-dropoff\">Drop-off Address</label>\n                        <input id=\"zelma-dropoff\" name=\"dropoff_address\" type=\"text\" required=\"\">\n                    </div>\n                    <div class=\"service-form__field\">\n                        <input id=\"zelma-moving-date\" name=\"moving_date\" type=\"text\" placeholder=\"mm/dd/yyyy\" aria-label=\"mm/dd/yyyy\" inputmode=\"numeric\">\n                    </div>\n                    <div class=\"service-form__field zelma-quote-field--wide\">\n                        <label for=\"zelma-comments\">Comments</label>\n                        <textarea id=\"zelma-comments\" name=\"comments\" rows=\"4\"></textarea>\n                    </div>\n                    <button class=\"faq-button faq-button--solid service-form__submit\" type=\"submit\">request a free quote</button>\n                </form>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"section-padding\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Commercial Moving Services:</h2>\n                <p>Safe and efficient commercial moving services are not something that businesses undertake often. But that’s the reason coordination and planning become important. Professional commercial movers in Zelma make it possible and easy to relocate the office in an efficient manner, so that the business can resume its operations without any delay at the new location. We ensure commercial moves with proper planning and a trained team of professionals meant for commercial shifting. It doesn’t matter if you want to shift a startup office, retail showroom, multi-level corporate business or any other business; our team of expert relocation services provides you with a proper plan for relocation as per your requirements and schedule.</p>\n                <h2>Long Distance Moving Services:</h2>\n                <p>Relocating to another city or state, the steps involved during this process are careful planning, proper budgeting and the most important step: choosing the right long-distance movers in Zelma. The success of your move depends on the company you trust to handle the relocation process and your belongings. We understand the challenges that you might face during the relocation process. With the experience of past years, modern tools, trained staff and a customised approach, we have helped a number of families and businesses shift their homes and businesses to new locations efficiently.</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"section-padding\" style=\"background-color: var(--surface); border-top: 1px solid var(--border);\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>What Makes Us The Better Choice For The Relocation Process?</h2>\n                <p>Not just a moving company, but a trusted name in the relocation industry. Our commitment has never failed in professionalism, reliability and customer satisfaction. We know the relocation process is stressful. So we take every possible step to make it an easy and hassle-free experience for you. We specialise in residential and commercial moving from one city to another. We have the proper team of experts, complete resources and experience to handle everything with care and accuracy. The main key points to choose us for the moving services are:</p>\n            </div>\n            <ul class=\"feature-bullets\">\n                <li>On-time delivery</li>\n                <li>Professional team of workers</li>\n                <li>Security and safety</li>\n                <li>Reliable services</li>\n                <li>Modern equipment</li>\n                <li>Transparent pricing</li>\n            </ul>\n            <div class=\"section-header zelma-faq-heading\">\n                <h2>Frequently Asked Questions</h2>\n            </div>\n            <div class=\"faq-grid\">\n                <div class=\"faq-card\">\n                    <h3>Do you provide both local and long-distance moves?</h3>\n                    <p>Yes, we provide both local and long-distance moves.</p>\n                </div>\n                <div class=\"faq-card\">\n                    <h3>Do you provide residential moving services for apartments and flats also?</h3>\n                    <p>Yes, we provide residential services for flats and apartments.</p>\n                </div>\n                <div class=\"faq-card\">\n                    <h3>Which details do we have to share to get the estimate?</h3>\n                    <p>To get an estimate, you only have to share your basic requirements with us.</p>\n                </div>\n                <div class=\"faq-card\">\n                    <h3>Do you provide any facilities for damaged goods during transportation?</h3>\n                    <p>As we are bound by specific policies, any damage to your items will be covered under these policies.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n</main>"
+}

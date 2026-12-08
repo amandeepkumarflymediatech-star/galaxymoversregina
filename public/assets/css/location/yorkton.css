@@ -1,0 +1,369 @@
+:root {
+    --primary: #C93632;
+    --primary-dark: #9F2525;
+    --heading: #252321;
+    --text: #46413D;
+    --muted: #655F59;
+    --background: #FFFFFF;
+    --surface: #F9F7F5;
+    --surface-alt: #F2ECE4;
+    --border: #E8E2D9;
+}
+
+.yorkton-page h1,
+.yorkton-page h2,
+.yorkton-page h3,
+.yorkton-page h4,
+.yorkton-page h5,
+.yorkton-page h6 {
+    font-family: "Cormorant Garamond", serif;
+    color: var(--heading);
+    margin-top: 0;
+    font-weight: 600;
+}
+
+.yorkton-page img {
+    display: block;
+    max-width: 100%;
+    border-radius: 12px;
+}
+
+.yorkton-page .container {
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.yorkton-page .hero {
+    padding: 3.5rem 0;
+    position: relative;
+    background: #1C1A18;
+    color: #FFFFFF;
+    overflow: hidden;
+    border-bottom: 4px solid var(--primary);
+}
+
+.yorkton-page .hero::before {
+    content: '';
+    position: absolute;
+    top: -60%;
+    right: 15%;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    border: 1px solid rgba(201, 54, 50, 0.15);
+    z-index: 1;
+    pointer-events: none;
+}
+
+.yorkton-page .hero-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.yorkton-page .hero-text-area {
+    max-width: 850px;
+}
+
+.yorkton-page .hero-subtitle {
+    font-family: "DM Sans", sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--primary);
+    margin-bottom: 0.6rem;
+    display: block;
+}
+
+.yorkton-page .hero h1 {
+    font-size: 52px;
+    line-height: 1.1;
+    margin-bottom: 0.6rem;
+    color: #FFFFFF;
+    font-weight: 500;
+    letter-spacing: -0.5px;
+}
+
+.yorkton-page .hero h1 .highlight-text {
+    color: var(--primary);
+    font-style: italic;
+    display: block;
+    font-weight: 400;
+    margin-top: 0.1rem;
+}
+
+.yorkton-page .hero-footer-text {
+    font-size: 0.98rem;
+    color: #9A938D;
+    margin-bottom: 0;
+}
+
+.yorkton-page .hero-badge-wrapper {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 3rem;
+}
+
+.yorkton-page .hero-badge-circle {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.yorkton-page .hero-badge-letter {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 3rem;
+    color: var(--primary);
+    font-weight: 400;
+    line-height: 1;
+}
+
+.yorkton-page .section-padding {
+    padding: 5rem 0;
+}
+
+.yorkton-page .section-header {
+    margin-bottom: 3rem;
+    max-width: 850px;
+}
+
+.yorkton-page .section-header h2 {
+    font-size: 2.8rem;
+    line-height: 1.15;
+    margin-bottom: 0.8rem;
+}
+
+.yorkton-page .section-header p {
+    font-size: 1.1rem;
+    color: var(--muted);
+    margin: 0;
+}
+
+.yorkton-page .intro-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.yorkton-page .split-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: stretch;
+    margin-bottom: 2rem;
+}
+
+.yorkton-page .design-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.yorkton-page .feature-bullets {
+    list-style: none;
+    padding: 0;
+    margin: 2rem 0 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.yorkton-page .feature-bullets li {
+    background: var(--surface-alt);
+    padding: 1.2rem 1.5rem;
+    border-radius: 10px;
+    font-size: 1rem;
+    color: var(--text);
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    border: 1px solid var(--border);
+}
+
+.yorkton-page .feature-bullets li::before {
+    content: "✓";
+    color: #FFFFFF;
+    background: var(--primary);
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.yorkton-page .faq-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.yorkton-page .faq-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 2rem;
+    border-radius: 12px;
+    border-left: 4px solid var(--primary);
+}
+
+.yorkton-page .faq-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+    font-family: "DM Sans", sans-serif;
+}
+
+.yorkton-page .faq-card p {
+    color: var(--muted);
+    margin: 0;
+    font-size: 0.98rem;
+}
+
+.yorkton-page .cta-banner {
+    background: linear-gradient(135deg, #252321 0%, #1C1A18 100%);
+    color: #FFFFFF;
+    padding: 4rem;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 4rem;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.yorkton-page .yorkton-intro-copy p {
+    color: var(--muted);
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.yorkton-page .yorkton-quote-section {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.yorkton-page .yorkton-quote-card {
+    max-width: 1000px;
+    margin: 0 auto;
+    border-radius: 14px;
+}
+
+.yorkton-page .yorkton-quote-card h2 {
+    margin-bottom: 1.5rem;
+    line-height: 1.05;
+    text-transform: none;
+}
+
+.yorkton-page .yorkton-quote-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 20px;
+}
+
+.yorkton-page .yorkton-quote-field--wide,
+.yorkton-page .yorkton-quote-form .service-form__submit {
+    grid-column: 1 / -1;
+}
+
+.yorkton-page .yorkton-quote-form .service-form__submit {
+    width: auto;
+    justify-self: start;
+    padding: 13px 24px;
+    cursor: pointer;
+    font: inherit;
+}
+
+.yorkton-page .yorkton-services-section {
+    background: var(--background);
+}
+
+.yorkton-page .yorkton-service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.yorkton-page .yorkton-service-grid .design-card {
+    justify-content: flex-start;
+    gap: 0.75rem;
+}
+
+.yorkton-page .yorkton-service-grid .design-card h3,
+.yorkton-page .yorkton-service-grid .design-card p {
+    margin: 0;
+}
+
+.yorkton-page .yorkton-service-grid .design-card p,
+.yorkton-page .yorkton-choice-section .section-header p {
+    color: var(--muted);
+    line-height: 1.75;
+}
+
+.yorkton-page .yorkton-choice-section,
+.yorkton-page .yorkton-faq-section {
+    background-color: var(--surface);
+    border-top: 1px solid var(--border);
+}
+
+.yorkton-page .yorkton-faq-section .section-header {
+    margin-bottom: 2rem;
+}
+
+.yorkton-page .cta-banner h2 {
+    color: #FFFFFF;
+    font-size: 2.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.yorkton-page .cta-banner p {
+    color: #C2BBB5;
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+@media (max-width: 1024px) {
+    .yorkton-page .hero-content,
+    .yorkton-page .intro-grid,
+    .yorkton-page .split-row,
+    .yorkton-page .faq-grid,
+    .yorkton-page .yorkton-service-grid,
+    .yorkton-page .yorkton-quote-form {
+        flex-direction: column;
+        grid-template-columns: 1fr;
+    }
+
+    .yorkton-page .hero h1 {
+        font-size: 38px;
+    }
+
+    .yorkton-page .hero-badge-wrapper {
+        display: none;
+    }
+
+    .yorkton-page .cta-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 2.5rem;
+    }
+}

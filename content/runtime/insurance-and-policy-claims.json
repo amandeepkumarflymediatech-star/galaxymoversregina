@@ -1,0 +1,69 @@
+{
+  "route": "/insurance-and-policy-claims",
+  "slug": "insurance-and-policy-claims",
+  "pageType": "core",
+  "stylesheets": [
+    "/assets/css/style.css?v=2.5",
+    "/assets/css/header.css?v=2.5",
+    "/assets/css/footer.css?v=2.5",
+    "/assets/css/home.css?v=2.5",
+    "/assets/css/faq.css?v=2.5",
+    "/assets/css/about.css?v=2.5",
+    "/assets/css/content-pages.css?v=2.5",
+    "/assets/css/service-page.css?v=2.5",
+    "/assets/css/blog-single.css?v=2.5",
+    "/assets/css/contact.css?v=2.5",
+    "/assets/css/responsive.css?v=2.5"
+  ],
+  "inlineStyles": [],
+  "metadata": {
+    "title": "Insured Moving Services & Easy Policy Claims - Galaxy Movers",
+    "description": "Trust Galaxy Movers Regina for insured moves and simple policy claims. We keep your belongings protected, making your relocation safe, smooth, and secure.",
+    "alternates": {
+      "canonical": "https://galaxymoversregina.ca/insurance-and-policy-claims/"
+    },
+    "robots": "index, follow",
+    "openGraph": {
+      "title": "Insured Moving Services & Easy Policy Claims - Galaxy Movers",
+      "description": "Trust Galaxy Movers Regina for insured moves and simple policy claims. We keep your belongings protected, making your relocation safe, smooth, and secure.",
+      "url": "https://galaxymoversregina.ca/insurance-and-policy-claims/",
+      "siteName": "Galaxy Movers Regina",
+      "type": "website",
+      "images": [
+        {
+          "url": "https://galaxymoversregina.ca/assets/images/social-share.png",
+          "width": 1200,
+          "height": 630
+        }
+      ]
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Galaxy Movers Regina",
+      "description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "images": [
+        "https://galaxymoversregina.ca/assets/images/social-share.png"
+      ]
+    }
+  },
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "MovingCompany",
+      "name": "Galaxy Movers Regina",
+      "url": "https://galaxymoversregina.ca/",
+      "logo": "https://galaxymoversregina.ca/assets/images/common/galaxy-movers-regina-logo.png",
+      "telephone": "306 450 0708",
+      "email": "galaxymoversregina@outlook.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+        "addressLocality": "Regina",
+        "addressRegion": "SK",
+        "addressCountry": "CA"
+      },
+      "priceRange": "$$"
+    }
+  ],
+  "contentHtml": "<main class=\"editorial-page\">\n        <section class=\"faq-hero\">\n            <div class=\"site-container faq-hero__inner\">\n                <div class=\"faq-hero__content\">\n                    <p class=\"faq-eyebrow\">Protection and peace of mind</p>\n                    <h1>Insurance &amp; <span>Policy Claims</span></h1>\n                    <p>Clear guidance for protecting your belongings during a move.</p>\n                </div>\n                <div class=\"faq-hero__mark\" aria-hidden=\"true\"><span>I</span></div>\n            </div>\n        </section>\n\n        <section class=\"editorial-content\">\n            <div class=\"site-container editorial-content__grid\">\n                <aside class=\"editorial-intro\">\n                    <p class=\"faq-eyebrow\">Insurance and policy claims</p>\n                    <h2>Support when your move needs it most.</h2>\n                    <p>We are fully licensed and insured, and our team is here to guide you through the claims process.</p>\n                    <a class=\"faq-contact-link\" href=\"/contact-us/\">Contact Us <span aria-hidden=\"true\">↗</span></a>\n                </aside>\n\n                <article class=\"editorial-article\">\n                    <h2 class=\"editorial-title\">Insurance and Policy Claims – Galaxy Movers Regina Ltd</h2>\n                    <p>Moving can indeed be quite hectic process and it is important that you take care of the items that you are thinking to move. Also, it is important that insurance is taken which can safeguard you in case any item gets damaged or lost.</p>\n                    <p>It is important you hire a good moving company such as Galaxy Movers Regina Ltd. We are highly experienced and we would take care of all your items. But, in any kind of unfortunate event, accidents can take place. The best part of our organization is that we are fully licensed and insured and thus we can truly help you in case of any damage or item getting lost.</p>\n\n                    <div class=\"editorial-section editorial-section--claims\">\n                        <p class=\"faq-eyebrow\">The claims process</p>\n                        <h2>How to file a claim from Galaxy Movers Regina?</h2>\n                        <p>If you want to file a claim with Galaxy Movers Regina, then the process is quite easy and hassle free. You just need to follow the steps that can be mentioned below: –</p>\n\n                        <div class=\"claim-steps\">\n                                                            <section class=\"claim-step\">\n                                    <div class=\"claim-step__number\">01</div>\n                                    <div>\n                                        <h3>Complete Details Regarding the Damage</h3>\n                                        <p>You need to inform us about the complete details of the items that are damaged or misplaced during the time when the moving process took place. It is recommended that you do it at the earliest such that we can start the process of inspection.</p>\n                                    </div>\n                                </section>\n                                                            <section class=\"claim-step\">\n                                    <div class=\"claim-step__number\">02</div>\n                                    <div>\n                                        <h3>Mention all the Important Information</h3>\n                                        <p>All the important information regarding the damage should be given to us which includes description about the damage, attached photos as well as supporting documents.</p>\n                                    </div>\n                                </section>\n                                                            <section class=\"claim-step\">\n                                    <div class=\"claim-step__number\">03</div>\n                                    <div>\n                                        <h3>Resolution &amp; Review</h3>\n                                        <p>After we receive all the details regarding the damage, then our specialized team would start the claim process. Once that is processed, then we would replace the items or give you fair compensation.</p>\n                                    </div>\n                                </section>\n                                                    </div>\n                    </div>\n\n                    <div class=\"editorial-callout\">\n                        <p>It is advised that you take proper insurance as missing or damaged items can turn out to be very costly. Further, let us know the items that needs proper care and we would get the job done for you.</p>\n                    </div>\n\n                    <div class=\"editorial-contact\">\n                        <h2>Contact Us</h2>\n                        <p>Our team is ready to help you understand the right protection and next steps for your move.</p>\n                        <a class=\"faq-button faq-button--solid\" href=\"/contact-us/\">Get in touch <span aria-hidden=\"true\">↗</span></a>\n                    </div>\n                </article>\n            </div>\n        </section>\n    </main>"
+}

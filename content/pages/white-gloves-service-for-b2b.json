@@ -1,0 +1,807 @@
+{
+  "url": "https://galaxymoversregina.ca/white-gloves-service-for-b2b/",
+  "requestedUrl": "https://galaxymoversregina.ca/white-gloves-service-for-b2b/",
+  "route": "/white-gloves-service-for-b2b",
+  "slug": "white-gloves-service-for-b2b",
+  "pageType": "service",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/white-gloves-service-for-b2b/index.html",
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://galaxymoversregina.ca/white-gloves-service-for-b2b/",
+    "lastmod": "2026-10-28",
+    "changefreq": "weekly",
+    "priority": "0.85"
+  },
+  "seo": {
+    "title": "B2B White Glove Moving Service Regina, Saskatchewan",
+    "metaDescription": "Galaxy Movers offers licensed B2B moving & storage in Regina. Our expert team provides white-glove service with care and dedication for all your moving needs.",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/white-gloves-service-for-b2b/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "B2B White Glove Moving Service Regina, Saskatchewan",
+      "og:description": "Galaxy Movers offers licensed B2B moving & storage in Regina. Our expert team provides white-glove service with care and dedication for all your moving needs.",
+      "og:url": "https://galaxymoversregina.ca/white-gloves-service-for-b2b/",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers offers licensed B2B moving & storage in Regina. Our expert team provides white-glove service with care and dedication for all your moving needs."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "B2B White Glove Moving Service Regina, Saskatchewan"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers offers licensed B2B moving & storage in Regina. Our expert team provides white-glove service with care and dedication for all your moving needs."
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/white-gloves-service-for-b2b/"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "White Glove Moving Regina"
+    ],
+    "h2": [
+      "White Glove Moving Regina",
+      "Why choose us for White Gloves Delivery Service for B2B in Regina, SK?",
+      "Connect with us today for White Gloves Delivery Service for B2B in Regina, SK"
+    ],
+    "h3": [
+      "Experience:",
+      "Added Security:",
+      "Round the Clock Services:",
+      "Specialized Equipment:"
+    ],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 380,
+  "faqs": [],
+  "forms": [],
+  "media": [
+    {
+      "src": "/assets/images/services/commercial/image_1790595365797.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595365797.png",
+      "alt": "Galaxy Movers Regina team handling a carefully prepared delivery",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595072626.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595072626.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 1",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595075811.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595075811.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 2",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595082620.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595082620.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 3",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595192821.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595192821.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 4",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595199233.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595199233.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 5",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595209494.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595209494.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 6",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595212939.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595212939.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 7",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595217508.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595217508.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 8",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595220744.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595220744.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 9",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595224618.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595224618.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 10",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595227627.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595227627.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 11",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595235241.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595235241.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 12",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595238365.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595238365.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 13",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595257909.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595257909.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 14",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595262014.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595262014.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 15",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595271378.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595271378.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 16",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595280260.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595280260.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 17",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595288279.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595288279.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 18",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595291977.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595291977.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 19",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595296436.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595296436.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 20",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595333002.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595333002.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 21",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595338665.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595338665.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 22",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595349134.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595349134.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 23",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595352631.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595352631.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 24",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595361342.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595361342.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 25",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595365797.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595365797.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 26",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595368950.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595368950.png",
+      "alt": "Galaxy Movers Regina white gloves delivery service photo 27",
+      "width": null,
+      "height": null,
+      "className": null
+    }
+  ],
+  "links": {
+    "internal": [
+      "/contact-us/"
+    ],
+    "external": [],
+    "tel": [],
+    "mailto": []
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "faq-hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "White Glove Moving Regina"
+        }
+      ],
+      "paragraphs": [
+        "White Glove Moving Regina",
+        "Premium White Gloves Delivery Service for B2B in Regina, SK"
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "White Glove Moving Regina White Glove Moving Regina Premium White Gloves Delivery Service for B2B in Regina, SK W"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "white-gloves-body",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "White Glove Moving Regina"
+        },
+        {
+          "level": "h2",
+          "text": "Why choose us for White Gloves Delivery Service for B2B in Regina, SK?"
+        },
+        {
+          "level": "h3",
+          "text": "Experience:"
+        },
+        {
+          "level": "h3",
+          "text": "Added Security:"
+        },
+        {
+          "level": "h3",
+          "text": "Round the Clock Services:"
+        },
+        {
+          "level": "h3",
+          "text": "Specialized Equipment:"
+        },
+        {
+          "level": "h2",
+          "text": "Connect with us today for White Gloves Delivery Service for B2B in Regina, SK"
+        }
+      ],
+      "paragraphs": [
+        "Premium delivery support",
+        "Safeguard all your valuable products with our premium white gloves delivery service for B2B in Regina, SK. All your high value and complex shipments would be delivered with great care and precision with the assistance of Galaxy Movers Regina. We hire our team based upon work ethic, experience as well as the customer service that they offer. Additionally, we provide top notch services and most of the clients that we get is through word of mouth. Thus, we can assure that your work would be executed efficiently.",
+        "Why choose our service",
+        "We have a team of expert who offers specialized services to the customer such as delivery, wrapping, configuration, assembly to name a few.",
+        "Our team follows strict safety protocol such that all your shipments arrive safely.",
+        "We provide our customers with round the clock services as well as delivery choices that are flexible. Our rates are quite competitive while providing great value for money.",
+        "We provide our customers with nationwide coverage using our specialized delivery equipment, trucks as well as trained team.",
+        "Connect with us today",
+        "Once you connect with us, we would provide you with a detailed quotation regarding white gloves delivery service for B2B in Regina, SK. Once you agree for the quotation, then you can select the date and time as per your convenience for the moving service. Our experienced team would come to your location and begin the process of moving. We assure that you won’t be disappointed at all once you avail our services. Further, you would get the peace of mind while we get the job done for you."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "/assets/images/services/commercial/image_1790595365797.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595365797.png",
+          "alt": "Galaxy Movers Regina team handling a carefully prepared delivery",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "WG B2B care Premium delivery support White Glove Moving Regina Safeguard all your valuable products with our premium white gloves delivery service for B2B in Regina, SK. All your high value and complex shipments would be delivered with great care and precision with the assistance of Galaxy Movers Regina. We hire our team based upon work ethic, experience as well as the customer service that they offer. Additionally, we provide top notch services and most of the clients that we get is through word of mouth. Thus, we can assure that your work would be executed efficiently. Why choose our service Why choose us for White Gloves Delivery Service for B2B in Regina, SK? 01 Experience: We have a team of expert who offers specialized services to the customer such as delivery, wrapping, configuration, assembly to name a few. 02 Added Security: Our team follows strict safety protocol such that all your shipments arrive safely. 03 Round the Clock Services: We provide our customers with round the clock services as well as delivery choices that are flexible. Our rates are quite competitive while providing great value for money. 04 Specialized Equipment: We provide our customers with nationwide coverage using our specialized delivery equipment, trucks as well as trained team. Connect with us today Connect with us today for White Gloves Delivery Service for B2B in Regina, SK Once you connect with us, we would provide you with a detailed quotation regarding white gloves delivery service for B2B in Regina, SK. Once you agree for the quotation, then you can select the date and time as per your convenience for the moving service. Our experienced team would come to your location and begin the process of moving. We assure that you won’t be disappointed at all once you avail our services. Further, you would get the peace of mind while we get the job done for you. contact us ↗"
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": "white-gloves-gallery",
+      "className": "service-gallery white-gloves-gallery",
+      "headings": [],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "/assets/images/services/commercial/image_1790595072626.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595072626.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 1",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595075811.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595075811.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 2",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595082620.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595082620.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 3",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595192821.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595192821.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 4",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595199233.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595199233.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 5",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595209494.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595209494.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 6",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595212939.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595212939.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 7",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595217508.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595217508.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 8",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595220744.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595220744.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 9",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595224618.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595224618.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 10",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595227627.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595227627.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 11",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595235241.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595235241.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 12",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595238365.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595238365.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 13",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595257909.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595257909.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 14",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595262014.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595262014.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 15",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595271378.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595271378.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 16",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595280260.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595280260.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 17",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595288279.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595288279.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 18",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595291977.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595291977.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 19",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595296436.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595296436.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 20",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595333002.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595333002.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 21",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595338665.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595338665.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 22",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595349134.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595349134.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 23",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595352631.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595352631.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 24",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595361342.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595361342.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 25",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595365797.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595365797.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 26",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595368950.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595368950.png",
+          "alt": "Galaxy Movers Regina white gloves delivery service photo 27",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "27 photos ← → ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ Click any image to view it full screen × ← →"
+    }
+  ],
+  "mainHtml": "<section class=\"faq-hero\">\n        <div class=\"site-container faq-hero__inner\">\n            <div class=\"faq-hero__content\">\n                <p class=\"faq-eyebrow\">White Glove Moving Regina</p>\n                <h1>White Glove <span>Moving Regina</span></h1>\n                <p>Premium White Gloves Delivery Service for B2B in Regina, SK</p>\n            </div>\n            <div class=\"faq-hero__mark\" aria-hidden=\"true\"><span>W</span></div>\n        </div>\n    </section>\n\n    <section class=\"white-gloves-body\">\n        <div class=\"site-container\">\n            <div class=\"white-gloves-intro\">\n                <div class=\"white-gloves-intro__visual\">\n                    <img src=\"/assets/images/services/commercial/image_1790595365797.png\" alt=\"Galaxy Movers Regina team handling a carefully prepared delivery\">\n                    <div class=\"white-gloves-intro__stamp\" aria-hidden=\"true\">\n                        <span>WG</span>\n                        <small>B2B care</small>\n                    </div>\n                </div>\n                <div class=\"white-gloves-intro__copy\">\n                    <p class=\"faq-eyebrow\">Premium delivery support</p>\n                    <h2>White Glove Moving Regina</h2>\n                    <p class=\"white-gloves-intro__lead\">Safeguard all your valuable products with our premium white gloves delivery service for B2B in Regina, SK. All your high value and complex shipments would be delivered with great care and precision with the assistance of Galaxy Movers Regina. We hire our team based upon work ethic, experience as well as the customer service that they offer. Additionally, we provide top notch services and most of the clients that we get is through word of mouth. Thus, we can assure that your work would be executed efficiently.</p>\n                </div>\n            </div>\n\n            <section class=\"white-gloves-reasons\">\n                <p class=\"faq-eyebrow\">Why choose our service</p>\n                <h2>Why choose us for White Gloves Delivery Service for B2B in Regina, SK?</h2>\n\n                <div class=\"white-gloves-reasons__grid\">\n                    <article class=\"white-gloves-reason\">\n                        <span class=\"white-gloves-reason__number\">01</span>\n                        <h3>Experience:</h3>\n                        <p>We have a team of expert who offers specialized services to the customer such as delivery, wrapping, configuration, assembly to name a few.</p>\n                    </article>\n                    <article class=\"white-gloves-reason white-gloves-reason--dark\">\n                        <span class=\"white-gloves-reason__number\">02</span>\n                        <h3>Added Security:</h3>\n                        <p>Our team follows strict safety protocol such that all your shipments arrive safely.</p>\n                    </article>\n                    <article class=\"white-gloves-reason\">\n                        <span class=\"white-gloves-reason__number\">03</span>\n                        <h3>Round the Clock Services:</h3>\n                        <p>We provide our customers with round the clock services as well as delivery choices that are flexible. Our rates are quite competitive while providing great value for money.</p>\n                    </article>\n                    <article class=\"white-gloves-reason\">\n                        <span class=\"white-gloves-reason__number\">04</span>\n                        <h3>Specialized Equipment:</h3>\n                        <p>We provide our customers with nationwide coverage using our specialized delivery equipment, trucks as well as trained team.</p>\n                    </article>\n                </div>\n            </section>\n\n            <div class=\"white-gloves-contact\">\n                <p class=\"faq-eyebrow\">Connect with us today</p>\n                <h2>Connect with us today for White Gloves Delivery Service for B2B in Regina, SK</h2>\n                <p>Once you connect with us, we would provide you with a detailed quotation regarding white gloves delivery service for B2B in Regina, SK. Once you agree for the quotation, then you can select the date and time as per your convenience for the moving service. Our experienced team would come to your location and begin the process of moving. We assure that you won’t be disappointed at all once you avail our services. Further, you would get the peace of mind while we get the job done for you.</p>\n                <a class=\"faq-button faq-button--solid\" href=\"/contact-us/\">contact us <span aria-hidden=\"true\">↗</span></a>\n            </div>\n        </div>\n    </section>\n\n    <section id=\"white-gloves-gallery\" class=\"service-gallery white-gloves-gallery\">\n        <div class=\"site-container\">\n                <div class=\"media-gallery\" data-gallery=\"\">\n        <div class=\"media-gallery__toolbar\">\n            <span class=\"media-gallery__count\">27 photos</span>\n            <div class=\"media-gallery__controls\">\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-prev=\"\" aria-label=\"Previous gallery image\" disabled=\"\">←</button>\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-next=\"\" aria-label=\"Next gallery image\">→</button>\n            </div>\n        </div>\n\n        <div class=\"media-gallery__viewport\">\n            <div class=\"media-gallery__track\" data-gallery-track=\"\">\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"0\" data-gallery-src=\"/assets/images/services/commercial/image_1790595072626.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 1\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 1\">\n                        <img src=\"/assets/images/services/commercial/image_1790595072626.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 1\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"1\" data-gallery-src=\"/assets/images/services/commercial/image_1790595075811.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 2\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 2\">\n                        <img src=\"/assets/images/services/commercial/image_1790595075811.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 2\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"2\" data-gallery-src=\"/assets/images/services/commercial/image_1790595082620.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 3\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 3\">\n                        <img src=\"/assets/images/services/commercial/image_1790595082620.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 3\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"3\" data-gallery-src=\"/assets/images/services/commercial/image_1790595192821.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 4\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 4\">\n                        <img src=\"/assets/images/services/commercial/image_1790595192821.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 4\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"4\" data-gallery-src=\"/assets/images/services/commercial/image_1790595199233.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 5\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 5\">\n                        <img src=\"/assets/images/services/commercial/image_1790595199233.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 5\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"5\" data-gallery-src=\"/assets/images/services/commercial/image_1790595209494.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 6\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 6\">\n                        <img src=\"/assets/images/services/commercial/image_1790595209494.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 6\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"6\" data-gallery-src=\"/assets/images/services/commercial/image_1790595212939.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 7\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 7\">\n                        <img src=\"/assets/images/services/commercial/image_1790595212939.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 7\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"7\" data-gallery-src=\"/assets/images/services/commercial/image_1790595217508.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 8\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 8\">\n                        <img src=\"/assets/images/services/commercial/image_1790595217508.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 8\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"8\" data-gallery-src=\"/assets/images/services/commercial/image_1790595220744.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 9\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 9\">\n                        <img src=\"/assets/images/services/commercial/image_1790595220744.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 9\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"9\" data-gallery-src=\"/assets/images/services/commercial/image_1790595224618.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 10\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 10\">\n                        <img src=\"/assets/images/services/commercial/image_1790595224618.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 10\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"10\" data-gallery-src=\"/assets/images/services/commercial/image_1790595227627.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 11\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 11\">\n                        <img src=\"/assets/images/services/commercial/image_1790595227627.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 11\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"11\" data-gallery-src=\"/assets/images/services/commercial/image_1790595235241.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 12\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 12\">\n                        <img src=\"/assets/images/services/commercial/image_1790595235241.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 12\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"12\" data-gallery-src=\"/assets/images/services/commercial/image_1790595238365.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 13\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 13\">\n                        <img src=\"/assets/images/services/commercial/image_1790595238365.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 13\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"13\" data-gallery-src=\"/assets/images/services/commercial/image_1790595257909.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 14\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 14\">\n                        <img src=\"/assets/images/services/commercial/image_1790595257909.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 14\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"14\" data-gallery-src=\"/assets/images/services/commercial/image_1790595262014.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 15\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 15\">\n                        <img src=\"/assets/images/services/commercial/image_1790595262014.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 15\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"15\" data-gallery-src=\"/assets/images/services/commercial/image_1790595271378.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 16\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 16\">\n                        <img src=\"/assets/images/services/commercial/image_1790595271378.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 16\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"16\" data-gallery-src=\"/assets/images/services/commercial/image_1790595280260.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 17\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 17\">\n                        <img src=\"/assets/images/services/commercial/image_1790595280260.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 17\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"17\" data-gallery-src=\"/assets/images/services/commercial/image_1790595288279.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 18\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 18\">\n                        <img src=\"/assets/images/services/commercial/image_1790595288279.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 18\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"18\" data-gallery-src=\"/assets/images/services/commercial/image_1790595291977.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 19\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 19\">\n                        <img src=\"/assets/images/services/commercial/image_1790595291977.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 19\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"19\" data-gallery-src=\"/assets/images/services/commercial/image_1790595296436.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 20\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 20\">\n                        <img src=\"/assets/images/services/commercial/image_1790595296436.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 20\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"20\" data-gallery-src=\"/assets/images/services/commercial/image_1790595333002.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 21\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 21\">\n                        <img src=\"/assets/images/services/commercial/image_1790595333002.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 21\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"21\" data-gallery-src=\"/assets/images/services/commercial/image_1790595338665.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 22\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 22\">\n                        <img src=\"/assets/images/services/commercial/image_1790595338665.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 22\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"22\" data-gallery-src=\"/assets/images/services/commercial/image_1790595349134.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 23\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 23\">\n                        <img src=\"/assets/images/services/commercial/image_1790595349134.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 23\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"23\" data-gallery-src=\"/assets/images/services/commercial/image_1790595352631.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 24\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 24\">\n                        <img src=\"/assets/images/services/commercial/image_1790595352631.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 24\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"24\" data-gallery-src=\"/assets/images/services/commercial/image_1790595361342.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 25\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 25\">\n                        <img src=\"/assets/images/services/commercial/image_1790595361342.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 25\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"25\" data-gallery-src=\"/assets/images/services/commercial/image_1790595365797.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 26\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 26\">\n                        <img src=\"/assets/images/services/commercial/image_1790595365797.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 26\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"26\" data-gallery-src=\"/assets/images/services/commercial/image_1790595368950.png\" data-gallery-alt=\"Galaxy Movers Regina white gloves delivery service photo 27\" aria-label=\"Open Galaxy Movers Regina white gloves delivery service photo 27\">\n                        <img src=\"/assets/images/services/commercial/image_1790595368950.png\" alt=\"Galaxy Movers Regina white gloves delivery service photo 27\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                            </div>\n        </div>\n\n        <div class=\"media-gallery__hint\">Click any image to view it full screen</div>\n\n        <div class=\"media-lightbox\" data-gallery-lightbox=\"\" hidden=\"\">\n            <div class=\"media-lightbox__backdrop\" data-gallery-close=\"\"></div>\n            <div class=\"media-lightbox__dialog\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Commercial moving image viewer\">\n                <button class=\"media-lightbox__close\" type=\"button\" data-gallery-close=\"\" aria-label=\"Close image viewer\">×</button>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--prev\" type=\"button\" data-gallery-lightbox-prev=\"\" aria-label=\"Previous image\">←</button>\n                <figure class=\"media-lightbox__figure\">\n                    <img data-gallery-lightbox-image=\"\" src=\"\" alt=\"\">\n                    <figcaption data-gallery-lightbox-caption=\"\"></figcaption>\n                </figure>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--next\" type=\"button\" data-gallery-lightbox-next=\"\" aria-label=\"Next image\">→</button>\n            </div>\n        </div>\n    </div>\n        </div>\n    </section>"
+}

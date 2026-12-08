@@ -1,0 +1,69 @@
+{
+  "route": "/licensee",
+  "slug": "licensee",
+  "pageType": "core",
+  "stylesheets": [
+    "/assets/css/style.css?v=2.5",
+    "/assets/css/header.css?v=2.5",
+    "/assets/css/footer.css?v=2.5",
+    "/assets/css/home.css?v=2.5",
+    "/assets/css/faq.css?v=2.5",
+    "/assets/css/about.css?v=2.5",
+    "/assets/css/content-pages.css?v=2.5",
+    "/assets/css/service-page.css?v=2.5",
+    "/assets/css/blog-single.css?v=2.5",
+    "/assets/css/contact.css?v=2.5",
+    "/assets/css/responsive.css?v=2.5"
+  ],
+  "inlineStyles": [],
+  "metadata": {
+    "title": "License - Galaxy Movers",
+    "description": "Galaxy Movers Regina is a trusted licensed moving company providing reliable home, office, and long-distance moving services.",
+    "alternates": {
+      "canonical": "https://galaxymoversregina.ca/licensee/"
+    },
+    "robots": "index, follow",
+    "openGraph": {
+      "title": "License - Galaxy Movers",
+      "description": "Galaxy Movers Regina is a trusted licensed moving company providing reliable home, office, and long-distance moving services.",
+      "url": "https://galaxymoversregina.ca/licensee/",
+      "siteName": "Galaxy Movers Regina",
+      "type": "website",
+      "images": [
+        {
+          "url": "https://galaxymoversregina.ca/assets/images/social-share.png",
+          "width": 1200,
+          "height": 630
+        }
+      ]
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Galaxy Movers Regina",
+      "description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "images": [
+        "https://galaxymoversregina.ca/assets/images/social-share.png"
+      ]
+    }
+  },
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "MovingCompany",
+      "name": "Galaxy Movers Regina",
+      "url": "https://galaxymoversregina.ca/",
+      "logo": "https://galaxymoversregina.ca/assets/images/common/galaxy-movers-regina-logo.png",
+      "telephone": "306 450 0708",
+      "email": "galaxymoversregina@outlook.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+        "addressLocality": "Regina",
+        "addressRegion": "SK",
+        "addressCountry": "CA"
+      },
+      "priceRange": "$$"
+    }
+  ],
+  "contentHtml": "<main class=\"editorial-page\">\n        <section class=\"faq-hero\">\n            <div class=\"site-container faq-hero__inner\">\n                <div class=\"faq-hero__content\">\n                    <p class=\"faq-eyebrow\">Join our community</p>\n                    <h1>Become a <span>Licensee</span></h1>\n                    <p>Build a rewarding future with Galaxy Movers Regina.</p>\n                </div>\n                <div class=\"faq-hero__mark\" aria-hidden=\"true\"><span>L</span></div>\n            </div>\n        </section>\n\n        <section class=\"editorial-content\">\n            <div class=\"site-container editorial-content__grid\">\n                <aside class=\"editorial-intro\">\n                    <p class=\"faq-eyebrow\">Licensee</p>\n                    <h2>Grow with Galaxy Movers Regina.</h2>\n                    <p>Join a supportive team and help build a community where everyone can thrive.</p>\n                    <a class=\"faq-contact-link\" href=\"mailto:info@galaxymoversregina.ca\">Connect with us <span aria-hidden=\"true\">↗</span></a>\n                </aside>\n\n                <article class=\"editorial-article\">\n                    <p class=\"editorial-lead\">If you join Galaxy Movers Regina as a licensee, you would be having a great working atmosphere as well as competitive compensation. Some of the key aspects that we look into our licensee are as follows:</p>\n\n                    <div class=\"editorial-section\">\n                        <h2>What we look for in our licensee</h2>\n                        <ul class=\"editorial-checklist\">\n                                                            <li>Maintain an attitude that is positive</li>\n                                                            <li>Be flexible in terms of working hours</li>\n                                                            <li>Coordinate and work well alongside other team members</li>\n                                                            <li>Should have passion to learn new things</li>\n                                                            <li>Report any kind of deficiencies as well as do proper judgment</li>\n                                                            <li>Should be eligible to work in Canada and USA</li>\n                                                    </ul>\n                    </div>\n\n                    <div class=\"editorial-callout\">\n                        <p>Connect with us in building up a good community where everyone is enabled to thrive while contributing towards their shared goals. Thus, we come up with inclusive and supportive community through which everyone can be moved towards the path of the success.</p>\n                        <p>Lastly, it is recommended that you connect with us at <a href=\"mailto:info@galaxymoversregina.ca\">info@galaxymoversregina.ca</a> if you are looking to become a licensee for our organization.</p>\n                    </div>\n                </article>\n            </div>\n        </section>\n\n        <section class=\"faq-cta\">\n            <div class=\"site-container faq-cta__inner\">\n                <div>\n                    <p class=\"faq-eyebrow faq-eyebrow--light\">Start a conversation</p>\n                    <h2>Let’s build something strong together.</h2>\n                </div>\n                <div class=\"faq-cta__actions\">\n                    <a class=\"faq-button faq-button--light\" href=\"mailto:info@galaxymoversregina.ca\">Email us <span aria-hidden=\"true\">↗</span></a>\n                    <a class=\"faq-button faq-button--outline\" href=\"/contact-us/\">Contact Us</a>\n                </div>\n            </div>\n        </section>\n    </main>"
+}

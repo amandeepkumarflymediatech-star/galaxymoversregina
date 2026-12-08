@@ -1,0 +1,652 @@
+{
+  "url": "https://galaxymoversregina.ca/movers-in-garden-ridge/",
+  "requestedUrl": "https://galaxymoversregina.ca/movers-in-garden-ridge/",
+  "route": "/movers-in-garden-ridge",
+  "slug": "movers-in-garden-ridge",
+  "pageType": "location",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/movers-in-garden-ridge/index.html",
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://galaxymoversregina.ca/movers-in-garden-ridge/",
+    "lastmod": "2026-11-30",
+    "changefreq": "monthly",
+    "priority": "0.75"
+  },
+  "seo": {
+    "title": "Movers in Garden Ridge | Low Cost Long Distance Moving",
+    "metaDescription": "For a stress-free move in Garden Ridge, Galaxy Movers offers residential, commercial, packing, and long-distance moving with dependable handling.",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/movers-in-garden-ridge/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "Movers in Garden Ridge | Low Cost Long Distance Moving",
+      "og:description": "For a stress-free move in Garden Ridge, Galaxy Movers offers residential, commercial, packing, and long-distance moving with dependable handling.",
+      "og:url": "https://galaxymoversregina.ca/movers-in-garden-ridge/",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "For a stress-free move in Garden Ridge, Galaxy Movers offers residential, commercial, packing, and long-distance moving with dependable handling."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Movers in Garden Ridge | Low Cost Long Distance Moving"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "For a stress-free move in Garden Ridge, Galaxy Movers offers residential, commercial, packing, and long-distance moving with dependable handling."
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/movers-in-garden-ridge/"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "Looking for Dependable and Professional Movers in Garden Ridge? Your Premier Local Relocation Specialist"
+    ],
+    "h2": [
+      "Smooth, Safe, and Stress-Free Relocation Services",
+      "Professional Residential Movers in Garden Ridge",
+      "Reliable Commercial Movers in Garden Ridge",
+      "Why Choose Galaxy Movers Regina & Safe Handling",
+      "Local Movers Serving Garden Ridge and Nearby Areas",
+      "Frequently Asked Questions",
+      "Ready to Move in Garden Ridge?",
+      "Our Recent Work"
+    ],
+    "h3": [
+      "House & Apartment Moving",
+      "Packing & Unpacking",
+      "Assembly & Heavy Lifting",
+      "Local Expertise & Protected Transit",
+      "How do I get a free moving quote?",
+      "Do you handle heavy appliances and fragile items?",
+      "Do you provide long-distance moving services?",
+      "Are there any hidden fees in your pricing?"
+    ],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 516,
+  "faqs": [
+    {
+      "question": "How do I get a free moving quote?",
+      "answer": "Contact our customer support team today to receive a transparent estimate tailored to your residential or commercial inventory."
+    },
+    {
+      "question": "Do you handle heavy appliances and fragile items?",
+      "answer": "Yes, our team uses specialized moving equipment and organized packing techniques to safely transport fragile items and heavy appliances."
+    },
+    {
+      "question": "Do you provide long-distance moving services?",
+      "answer": "We handle both local relocations within Regina neighborhoods and long-distance moving across various Saskatchewan communities."
+    },
+    {
+      "question": "Are there any hidden fees in your pricing?",
+      "answer": "We pride ourselves on transparent and affordable pricing with clear rates and absolutely no hidden charges."
+    }
+  ],
+  "forms": [],
+  "media": [
+    {
+      "src": "../assets/images/locations/1708059691_Home-shifting (1).jpg",
+      "localPublicPath": "/assets/images/locations/1708059691_Home-shifting (1).jpg",
+      "alt": "Galaxy Movers Professional Services",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-garden-ridge/local-movers-garden-ridge-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-garden-ridge/local-movers-garden-ridge-galaxy-movers.jpeg",
+      "alt": "Local Movers Garden Ridge",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-garden-ridge/long-distance-moving-and-packing-garden-ridge-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-garden-ridge/long-distance-moving-and-packing-garden-ridge-galaxy-movers.jpeg",
+      "alt": "Long Distance Moving And Packing Garden Ridge",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-garden-ridge/movers-in-garden-ridge-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-garden-ridge/movers-in-garden-ridge-galaxy-movers.jpeg",
+      "alt": "Movers In Garden Ridge",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-garden-ridge/moving-company-garden-ridge-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-garden-ridge/moving-company-garden-ridge-galaxy-movers.jpeg",
+      "alt": "Moving Company Garden Ridge",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-garden-ridge/packing-and-moving-services-garden-ridge-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-garden-ridge/packing-and-moving-services-garden-ridge-galaxy-movers.jpeg",
+      "alt": "Packing And Moving Services Garden Ridge",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-garden-ridge/professional-moving-services-garden-ridge-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-garden-ridge/professional-moving-services-garden-ridge-galaxy-movers.jpeg",
+      "alt": "Professional Moving Services Garden Ridge",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-garden-ridge/residential-movers-garden-ridge-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-garden-ridge/residential-movers-garden-ridge-galaxy-movers.jpeg",
+      "alt": "Residential Movers Garden Ridge",
+      "width": null,
+      "height": null,
+      "className": null
+    }
+  ],
+  "links": {
+    "internal": [],
+    "external": [],
+    "tel": [],
+    "mailto": [
+      "mailto:info@galaxymoversregina.ca"
+    ]
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5",
+      "../assets/css/location/garden-ridge.css"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Looking for Dependable and Professional Movers in Garden Ridge? Your Premier Local Relocation Specialist"
+        }
+      ],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Movers in Garden Ridge Looking for Dependable and Professional Movers in Garden Ridge? Your Premier Local Relocation Specialist Trusted residential and commercial moving solutions engineered for a smooth, secure transition. G"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Smooth, Safe, and Stress-Free Relocation Services"
+        }
+      ],
+      "paragraphs": [
+        "Galaxy Movers Regina provides trusted residential and commercial moving services designed to make your relocation smooth, safe, and stress-free. Whether you are moving to a new home, apartment, office, or commercial property, our experienced moving team delivers reliable solutions tailored to your needs across Regina and nearby Saskatchewan communities.",
+        "We understand that every move is different. That’s why we focus on organized planning, careful handling, and excellent customer support to ensure your belongings are transported safely and efficiently."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "../assets/images/locations/1708059691_Home-shifting (1).jpg",
+          "localPublicPath": "/assets/images/locations/1708059691_Home-shifting (1).jpg",
+          "alt": "Galaxy Movers Professional Services",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "Galaxy Movers Regina Smooth, Safe, and Stress-Free Relocation Services Galaxy Movers Regina provides trusted residential and commercial moving services designed to make your relocation smooth, safe, and stress-free. Whether you are moving to a new home, apartment, office, or commercial property, our experienced moving team delivers reliable solutions tailored to your needs across Regina and nearby Saskatchewan communities. We understand that every move is different. That’s why we focus on organized planning, careful handling, and excellent customer support to ensure your belongings are transported safely and efficiently."
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Professional Residential Movers in Garden Ridge"
+        },
+        {
+          "level": "h3",
+          "text": "House & Apartment Moving"
+        },
+        {
+          "level": "h3",
+          "text": "Packing & Unpacking"
+        },
+        {
+          "level": "h3",
+          "text": "Assembly & Heavy Lifting"
+        }
+      ],
+      "paragraphs": [
+        "Moving into a new home requires careful coordination. We help homeowners, renters, families, and seniors relocate with confidence.",
+        "Complete house moving and condo relocations executed with precision for local and long-distance journeys.",
+        "Comprehensive packing support to protect your delicate household items and valuable possessions from damage.",
+        "Expert furniture disassembly, secure reassembly, and professional loading assistance for heavy items and appliances."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Professional Residential Movers in Garden Ridge Moving into a new home requires careful coordination. We help homeowners, renters, families, and seniors relocate with confidence. House & Apartment Moving Complete house moving and condo relocations executed with precision for local and long-distance journeys. Packing & Unpacking Comprehensive packing support to protect your delicate household items and valuable possessions from damage. Assembly & Heavy Lifting Expert furniture disassembly, secure reassembly, and professional loading assistance for heavy items and appliances."
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Reliable Commercial Movers in Garden Ridge"
+        }
+      ],
+      "paragraphs": [
+        "Business relocations require efficiency and minimal downtime. We organize office, retail, and warehouse transitions seamlessly.",
+        "Strategic office relocations and retail store moving coordinated around your schedule.",
+        "Professional equipment and heavy furniture transportation with detailed labeling support.",
+        "Fast setup support to maintain business productivity and operational continuity."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Reliable Commercial Movers in Garden Ridge Business relocations require efficiency and minimal downtime. We organize office, retail, and warehouse transitions seamlessly. 01 Strategic office relocations and retail store moving coordinated around your schedule. 02 Professional equipment and heavy furniture transportation with detailed labeling support. 03 Fast setup support to maintain business productivity and operational continuity."
+    },
+    {
+      "index": 4,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Why Choose Galaxy Movers Regina & Safe Handling"
+        },
+        {
+          "level": "h3",
+          "text": "Local Expertise & Protected Transit"
+        }
+      ],
+      "paragraphs": [
+        "Backed by extensive Saskatchewan experience, professional packing techniques, and transparent pricing with zero hidden charges.",
+        "As a Saskatchewan-based moving company, we understand the specific neighborhood requirements of Garden Ridge and surrounding communities, safeguarding your valuables from start to finish.",
+        "Trained moving professionals with extensive cross-province experience.",
+        "Transparent and affordable pricing models tailored to your exact property type."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Why Choose Galaxy Movers Regina & Safe Handling Backed by extensive Saskatchewan experience, professional packing techniques, and transparent pricing with zero hidden charges. Local Expertise & Protected Transit As a Saskatchewan-based moving company, we understand the specific neighborhood requirements of Garden Ridge and surrounding communities, safeguarding your valuables from start to finish. Trained moving professionals with extensive cross-province experience. Transparent and affordable pricing models tailored to your exact property type."
+    },
+    {
+      "index": 5,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Local Movers Serving Garden Ridge and Nearby Areas"
+        }
+      ],
+      "paragraphs": [
+        "Garden Ridge is a growing Regina neighborhood known for its welcoming residential environment. We proudly serve Garden Ridge, Lakeridge, Uplands, Argyle Park, Harbour Landing, and nearby Saskatchewan communities."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Local Movers Serving Garden Ridge and Nearby Areas Garden Ridge is a growing Regina neighborhood known for its welcoming residential environment. We proudly serve Garden Ridge, Lakeridge, Uplands, Argyle Park, Harbour Landing, and nearby Saskatchewan communities."
+    },
+    {
+      "index": 6,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": "h3",
+          "text": "How do I get a free moving quote?"
+        },
+        {
+          "level": "h3",
+          "text": "Do you handle heavy appliances and fragile items?"
+        },
+        {
+          "level": "h3",
+          "text": "Do you provide long-distance moving services?"
+        },
+        {
+          "level": "h3",
+          "text": "Are there any hidden fees in your pricing?"
+        },
+        {
+          "level": "h2",
+          "text": "Ready to Move in Garden Ridge?"
+        }
+      ],
+      "paragraphs": [
+        "Quick answers to common questions regarding our moving services in Garden Ridge.",
+        "Contact our customer support team today to receive a transparent estimate tailored to your residential or commercial inventory.",
+        "Yes, our team uses specialized moving equipment and organized packing techniques to safely transport fragile items and heavy appliances.",
+        "We handle both local relocations within Regina neighborhoods and long-distance moving across various Saskatchewan communities.",
+        "We pride ourselves on transparent and affordable pricing with clear rates and absolutely no hidden charges.",
+        "Contact Galaxy Movers Regina today for dependable moving services tailored to your needs!"
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [
+        {
+          "question": "How do I get a free moving quote?",
+          "answer": "Contact our customer support team today to receive a transparent estimate tailored to your residential or commercial inventory."
+        },
+        {
+          "question": "Do you handle heavy appliances and fragile items?",
+          "answer": "Yes, our team uses specialized moving equipment and organized packing techniques to safely transport fragile items and heavy appliances."
+        },
+        {
+          "question": "Do you provide long-distance moving services?",
+          "answer": "We handle both local relocations within Regina neighborhoods and long-distance moving across various Saskatchewan communities."
+        },
+        {
+          "question": "Are there any hidden fees in your pricing?",
+          "answer": "We pride ourselves on transparent and affordable pricing with clear rates and absolutely no hidden charges."
+        }
+      ],
+      "textContent": "Frequently Asked Questions Quick answers to common questions regarding our moving services in Garden Ridge. How do I get a free moving quote? Contact our customer support team today to receive a transparent estimate tailored to your residential or commercial inventory. Do you handle heavy appliances and fragile items? Yes, our team uses specialized moving equipment and organized packing techniques to safely transport fragile items and heavy appliances. Do you provide long-distance moving services? We handle both local relocations within Regina neighborhoods and long-distance moving across various Saskatchewan communities. Are there any hidden fees in your pricing? We pride ourselves on transparent and affordable pricing with clear rates and absolutely no hidden charges. Ready to Move in Garden Ridge? Contact Galaxy Movers Regina today for dependable moving services tailored to your needs! Contact Us Today"
+    },
+    {
+      "index": 7,
+      "tag": "section",
+      "id": null,
+      "className": "service-gallery",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Our Recent Work"
+        }
+      ],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "/assets/images/locations/movers-in-garden-ridge/local-movers-garden-ridge-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-garden-ridge/local-movers-garden-ridge-galaxy-movers.jpeg",
+          "alt": "Local Movers Garden Ridge",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-garden-ridge/long-distance-moving-and-packing-garden-ridge-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-garden-ridge/long-distance-moving-and-packing-garden-ridge-galaxy-movers.jpeg",
+          "alt": "Long Distance Moving And Packing Garden Ridge",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-garden-ridge/movers-in-garden-ridge-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-garden-ridge/movers-in-garden-ridge-galaxy-movers.jpeg",
+          "alt": "Movers In Garden Ridge",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-garden-ridge/moving-company-garden-ridge-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-garden-ridge/moving-company-garden-ridge-galaxy-movers.jpeg",
+          "alt": "Moving Company Garden Ridge",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-garden-ridge/packing-and-moving-services-garden-ridge-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-garden-ridge/packing-and-moving-services-garden-ridge-galaxy-movers.jpeg",
+          "alt": "Packing And Moving Services Garden Ridge",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-garden-ridge/professional-moving-services-garden-ridge-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-garden-ridge/professional-moving-services-garden-ridge-galaxy-movers.jpeg",
+          "alt": "Professional Moving Services Garden Ridge",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-garden-ridge/residential-movers-garden-ridge-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-garden-ridge/residential-movers-garden-ridge-galaxy-movers.jpeg",
+          "alt": "Residential Movers Garden Ridge",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "Our Recent Work 7 photos ← → ↗ ↗ ↗ ↗ ↗ ↗ ↗ Click any image to view it full screen × ← →"
+    }
+  ],
+  "mainHtml": "<!-- Hero Section -->\n    <section class=\"hero\">\n        <div class=\"container\">\n            <div class=\"hero-content\">\n                <div class=\"hero-text-area\">\n                    <span class=\"hero-subtitle\">Movers in Garden Ridge</span>\n                    <h1>\n                        Looking for Dependable and Professional Movers in Garden Ridge?\n                        <span class=\"highlight-text\">Your Premier Local Relocation Specialist</span>\n                    </h1>\n                    <div class=\"hero-footer-text\">Trusted residential and commercial moving solutions engineered for a smooth, secure transition.</div>\n                </div>\n                <div class=\"hero-badge-wrapper\">\n                    <div class=\"hero-badge-circle\">\n                        <span class=\"hero-badge-letter\">G</span>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Overview Section -->\n    <section class=\"section-padding\">\n        <div class=\"container\">\n            <div class=\"intro-grid\">\n                <div>\n                    <span style=\"font-family: 'DM Sans', sans-serif; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--primary); display: block; margin-bottom: 0.5rem;\">Galaxy Movers Regina</span>\n                    <h2 style=\"font-size: 2.8rem; margin-top: 0.5rem;\">Smooth, Safe, and Stress-Free Relocation Services</h2>\n                    <p style=\"color: var(--muted); font-size: 1.05rem; margin-bottom: 1.5rem;\">Galaxy Movers Regina provides trusted residential and commercial moving services designed to make your relocation smooth, safe, and stress-free. Whether you are moving to a new home, apartment, office, or commercial property, our experienced moving team delivers reliable solutions tailored to your needs across Regina and nearby Saskatchewan communities.</p>\n                    <p style=\"color: var(--muted); font-size: 1.05rem; margin: 0;\">We understand that every move is different. That’s why we focus on organized planning, careful handling, and excellent customer support to ensure your belongings are transported safely and efficiently.</p>\n                </div>\n                <div>\n                    <img src=\"../assets/images/locations/1708059691_Home-shifting (1).jpg\" alt=\"Galaxy Movers Professional Services\" style=\"width: 100%; box-shadow: 0 15px 35px rgba(0,0,0,0.08); border: 1px solid var(--border);\">\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Redesigned Section 1: Residential Moving 3-Column Grid -->\n    <section class=\"section-padding\" style=\"background-color: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Professional Residential Movers in Garden Ridge</h2>\n                <p>Moving into a new home requires careful coordination. We help homeowners, renters, families, and seniors relocate with confidence.</p>\n            </div>\n\n            <div class=\"garden-res-grid\">\n                <div class=\"garden-res-card\">\n                    <h3>House &amp; Apartment Moving</h3>\n                    <p>Complete house moving and condo relocations executed with precision for local and long-distance journeys.</p>\n                </div>\n                <div class=\"garden-res-card\">\n                    <h3>Packing &amp; Unpacking</h3>\n                    <p>Comprehensive packing support to protect your delicate household items and valuable possessions from damage.</p>\n                </div>\n                <div class=\"garden-res-card\">\n                    <h3>Assembly &amp; Heavy Lifting</h3>\n                    <p>Expert furniture disassembly, secure reassembly, and professional loading assistance for heavy items and appliances.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Redesigned Section 2: Commercial Moving Stacked Rows -->\n    <section class=\"section-padding\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Reliable Commercial Movers in Garden Ridge</h2>\n                <p>Business relocations require efficiency and minimal downtime. We organize office, retail, and warehouse transitions seamlessly.</p>\n            </div>\n\n            <div class=\"garden-comm-stack\">\n                <div class=\"garden-comm-row\">\n                    <span>01</span>\n                    <p>Strategic office relocations and retail store moving coordinated around your schedule.</p>\n                </div>\n                <div class=\"garden-comm-row\">\n                    <span>02</span>\n                    <p>Professional equipment and heavy furniture transportation with detailed labeling support.</p>\n                </div>\n                <div class=\"garden-comm-row\">\n                    <span>03</span>\n                    <p>Fast setup support to maintain business productivity and operational continuity.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Redesigned Section 3: Why Choose Us & Safe Packing Banner -->\n    <section class=\"section-padding\" style=\"background-color: var(--surface); border-top: 1px solid var(--border);\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Why Choose Galaxy Movers Regina &amp; Safe Handling</h2>\n                <p>Backed by extensive Saskatchewan experience, professional packing techniques, and transparent pricing with zero hidden charges.</p>\n            </div>\n\n            <div class=\"garden-banner-box\">\n                <div>\n                    <h3>Local Expertise &amp; Protected Transit</h3>\n                    <p>As a Saskatchewan-based moving company, we understand the specific neighborhood requirements of Garden Ridge and surrounding communities, safeguarding your valuables from start to finish.</p>\n                </div>\n                <div class=\"garden-checklist\">\n                    <div class=\"garden-check-item\">\n                        <p>Trained moving professionals with extensive cross-province experience.</p>\n                    </div>\n                    <div class=\"garden-check-item\">\n                        <p>Transparent and affordable pricing models tailored to your exact property type.</p>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Service Areas Section -->\n    <section class=\"section-padding\" style=\"border-top: 1px solid var(--border);\">\n        <div class=\"container\">\n            <div class=\"section-header\" style=\"margin-bottom: 2rem;\">\n                <h2>Local Movers Serving Garden Ridge and Nearby Areas</h2>\n                <p>Garden Ridge is a growing Regina neighborhood known for its welcoming residential environment. We proudly serve Garden Ridge, Lakeridge, Uplands, Argyle Park, Harbour Landing, and nearby Saskatchewan communities.</p>\n            </div>\n        </div>\n    </section>\n\n    <!-- Frequently Asked Questions -->\n    <section class=\"section-padding\" style=\"background-color: var(--surface); border-top: 1px solid var(--border);\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Frequently Asked Questions</h2>\n                <p>Quick answers to common questions regarding our moving services in Garden Ridge.</p>\n            </div>\n\n            <div class=\"faq-grid\">\n                <div class=\"faq-card\">\n                    <h3>How do I get a free moving quote?</h3>\n                    <p>Contact our customer support team today to receive a transparent estimate tailored to your residential or commercial inventory.</p>\n                </div>\n                <div class=\"faq-card\">\n                    <h3>Do you handle heavy appliances and fragile items?</h3>\n                    <p>Yes, our team uses specialized moving equipment and organized packing techniques to safely transport fragile items and heavy appliances.</p>\n                </div>\n                <div class=\"faq-card\">\n                    <h3>Do you provide long-distance moving services?</h3>\n                    <p>We handle both local relocations within Regina neighborhoods and long-distance moving across various Saskatchewan communities.</p>\n                </div>\n                <div class=\"faq-card\">\n                    <h3>Are there any hidden fees in your pricing?</h3>\n                    <p>We pride ourselves on transparent and affordable pricing with clear rates and absolutely no hidden charges.</p>\n                </div>\n            </div>\n\n            <!-- CTA Banner -->\n            <div class=\"cta-banner\" id=\"contact\">\n                <div>\n                    <h2>Ready to Move in Garden Ridge?</h2>\n                    <p>Contact Galaxy Movers Regina today for dependable moving services tailored to your needs!</p>\n                </div>\n                <a href=\"mailto:info@galaxymoversregina.ca\" class=\"btn-primary\" style=\"background: #FFFFFF; color: var(--heading);\">Contact Us Today</a>\n            </div>\n        </div>\n    </section>\n\n\n\n<section class=\"service-gallery\" style=\"padding-top: 30px; margin-top: 0px;\">\n    <div class=\"site-container\">\n\n        <div class=\"service-gallery__heading\" style=\"margin-top: 0;\">\n            <div>\n               \n                <h2>Our Recent Work</h2>\n            </div>\n        </div>\n\n            <div class=\"media-gallery\" data-gallery=\"\">\n        <div class=\"media-gallery__toolbar\">\n            <span class=\"media-gallery__count\">7 photos</span>\n            <div class=\"media-gallery__controls\">\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-prev=\"\" aria-label=\"Previous gallery image\" disabled=\"\">←</button>\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-next=\"\" aria-label=\"Next gallery image\">→</button>\n            </div>\n        </div>\n\n        <div class=\"media-gallery__viewport\">\n            <div class=\"media-gallery__track\" data-gallery-track=\"\">\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"0\" data-gallery-src=\"/assets/images/locations/movers-in-garden-ridge/local-movers-garden-ridge-galaxy-movers.jpeg\" data-gallery-alt=\"Local Movers Garden Ridge\" aria-label=\"Open Local Movers Garden Ridge\">\n                        <img src=\"/assets/images/locations/movers-in-garden-ridge/local-movers-garden-ridge-galaxy-movers.jpeg\" alt=\"Local Movers Garden Ridge\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"1\" data-gallery-src=\"/assets/images/locations/movers-in-garden-ridge/long-distance-moving-and-packing-garden-ridge-galaxy-movers.jpeg\" data-gallery-alt=\"Long Distance Moving And Packing Garden Ridge\" aria-label=\"Open Long Distance Moving And Packing Garden Ridge\">\n                        <img src=\"/assets/images/locations/movers-in-garden-ridge/long-distance-moving-and-packing-garden-ridge-galaxy-movers.jpeg\" alt=\"Long Distance Moving And Packing Garden Ridge\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"2\" data-gallery-src=\"/assets/images/locations/movers-in-garden-ridge/movers-in-garden-ridge-galaxy-movers.jpeg\" data-gallery-alt=\"Movers In Garden Ridge\" aria-label=\"Open Movers In Garden Ridge\">\n                        <img src=\"/assets/images/locations/movers-in-garden-ridge/movers-in-garden-ridge-galaxy-movers.jpeg\" alt=\"Movers In Garden Ridge\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"3\" data-gallery-src=\"/assets/images/locations/movers-in-garden-ridge/moving-company-garden-ridge-galaxy-movers.jpeg\" data-gallery-alt=\"Moving Company Garden Ridge\" aria-label=\"Open Moving Company Garden Ridge\">\n                        <img src=\"/assets/images/locations/movers-in-garden-ridge/moving-company-garden-ridge-galaxy-movers.jpeg\" alt=\"Moving Company Garden Ridge\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"4\" data-gallery-src=\"/assets/images/locations/movers-in-garden-ridge/packing-and-moving-services-garden-ridge-galaxy-movers.jpeg\" data-gallery-alt=\"Packing And Moving Services Garden Ridge\" aria-label=\"Open Packing And Moving Services Garden Ridge\">\n                        <img src=\"/assets/images/locations/movers-in-garden-ridge/packing-and-moving-services-garden-ridge-galaxy-movers.jpeg\" alt=\"Packing And Moving Services Garden Ridge\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"5\" data-gallery-src=\"/assets/images/locations/movers-in-garden-ridge/professional-moving-services-garden-ridge-galaxy-movers.jpeg\" data-gallery-alt=\"Professional Moving Services Garden Ridge\" aria-label=\"Open Professional Moving Services Garden Ridge\">\n                        <img src=\"/assets/images/locations/movers-in-garden-ridge/professional-moving-services-garden-ridge-galaxy-movers.jpeg\" alt=\"Professional Moving Services Garden Ridge\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"6\" data-gallery-src=\"/assets/images/locations/movers-in-garden-ridge/residential-movers-garden-ridge-galaxy-movers.jpeg\" data-gallery-alt=\"Residential Movers Garden Ridge\" aria-label=\"Open Residential Movers Garden Ridge\">\n                        <img src=\"/assets/images/locations/movers-in-garden-ridge/residential-movers-garden-ridge-galaxy-movers.jpeg\" alt=\"Residential Movers Garden Ridge\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                            </div>\n        </div>\n\n        <div class=\"media-gallery__hint\">Click any image to view it full screen</div>\n\n        <div class=\"media-lightbox\" data-gallery-lightbox=\"\" hidden=\"\">\n            <div class=\"media-lightbox__backdrop\" data-gallery-close=\"\"></div>\n            <div class=\"media-lightbox__dialog\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Commercial moving image viewer\">\n                <button class=\"media-lightbox__close\" type=\"button\" data-gallery-close=\"\" aria-label=\"Close image viewer\">×</button>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--prev\" type=\"button\" data-gallery-lightbox-prev=\"\" aria-label=\"Previous image\">←</button>\n                <figure class=\"media-lightbox__figure\">\n                    <img data-gallery-lightbox-image=\"\" src=\"\" alt=\"\">\n                    <figcaption data-gallery-lightbox-caption=\"\"></figcaption>\n                </figure>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--next\" type=\"button\" data-gallery-lightbox-next=\"\" aria-label=\"Next image\">→</button>\n            </div>\n        </div>\n    </div>\n\n    </div>\n</section>"
+}

@@ -1,0 +1,858 @@
+{
+  "url": "https://galaxymoversregina.ca/employee-relocation/",
+  "requestedUrl": "https://galaxymoversregina.ca/employee-relocation/",
+  "route": "/employee-relocation",
+  "slug": "employee-relocation",
+  "pageType": "service",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/employee-relocation/index.html",
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://galaxymoversregina.ca/employee-relocation/",
+    "lastmod": "2026-10-28",
+    "changefreq": "weekly",
+    "priority": "0.85"
+  },
+  "seo": {
+    "title": "Employee & Executive Relocation Services Regina, SK",
+    "metaDescription": "Searching for affordable employee and executive relocation services in Regina? We offers dependable, expert moving solutions at low prices.",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/employee-relocation/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "Employee & Executive Relocation Services Regina, SK",
+      "og:description": "Searching for affordable employee and executive relocation services in Regina? We offers dependable, expert moving solutions at low prices.",
+      "og:url": "https://galaxymoversregina.ca/employee-relocation/",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Searching for affordable employee and executive relocation services in Regina? We offers dependable, expert moving solutions at low prices."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Employee & Executive Relocation Services Regina, SK"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Searching for affordable employee and executive relocation services in Regina? We offers dependable, expert moving solutions at low prices."
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/employee-relocation/"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "Employee Relocation Services in Regina"
+    ],
+    "h2": [
+      "One Point Solution for Comprehensive Services",
+      "Our Specialities",
+      "Ready for Best Prices and Offers?",
+      "Trust Galaxy Movers Regina, Sk"
+    ],
+    "h3": [
+      "Seamless Corporate Transitions for Your Talent",
+      "Trusted Professionals",
+      "24/7 Customer Support",
+      "GPS Tracked Transit",
+      "Budget-Friendly Plans",
+      "Complete Transparency"
+    ],
+    "h4": [
+      "Household Belongings Packing",
+      "Temporary Housing Facilities",
+      "Property Sales & Purchases",
+      "Documentation Assistance",
+      "Community Area Orientation"
+    ],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 386,
+  "faqs": [],
+  "forms": [],
+  "media": [
+    {
+      "src": "/assets/images/services/commercial/image_1790595072626.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595072626.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 1",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595075811.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595075811.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 2",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595082620.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595082620.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 3",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595192821.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595192821.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 4",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595199233.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595199233.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 5",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595209494.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595209494.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 6",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595212939.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595212939.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 7",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595217508.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595217508.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 8",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595220744.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595220744.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 9",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595224618.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595224618.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 10",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595227627.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595227627.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 11",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595235241.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595235241.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 12",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595238365.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595238365.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 13",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595257909.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595257909.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 14",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595262014.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595262014.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 15",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595271378.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595271378.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 16",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595280260.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595280260.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 17",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595288279.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595288279.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 18",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595291977.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595291977.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 19",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595296436.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595296436.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 20",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595333002.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595333002.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 21",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595338665.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595338665.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 22",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595349134.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595349134.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 23",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595352631.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595352631.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 24",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595361342.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595361342.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 25",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595365797.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595365797.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 26",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595368950.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595368950.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 27",
+      "width": null,
+      "height": null,
+      "className": null
+    }
+  ],
+  "links": {
+    "internal": [
+      "/contact-us/"
+    ],
+    "external": [],
+    "tel": [],
+    "mailto": []
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5",
+      "../assets/css/employee-relocation.css"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Employee Relocation Services in Regina"
+        }
+      ],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Galaxy Movers Regina Employee Relocation Services in Regina"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h3",
+          "text": "Seamless Corporate Transitions for Your Talent"
+        },
+        {
+          "level": "h2",
+          "text": "One Point Solution for Comprehensive Services"
+        },
+        {
+          "level": "h4",
+          "text": "Household Belongings Packing"
+        },
+        {
+          "level": "h4",
+          "text": "Temporary Housing Facilities"
+        },
+        {
+          "level": "h4",
+          "text": "Property Sales & Purchases"
+        },
+        {
+          "level": "h4",
+          "text": "Documentation Assistance"
+        },
+        {
+          "level": "h4",
+          "text": "Community Area Orientation"
+        }
+      ],
+      "paragraphs": [
+        "Employee relocation services are needed when a company decides to shift some of its employees to a new location, sometimes for business expansion, sometimes for talent retention. No matter what the reason is, Galaxy Movers Regina will always help you relocate your talented employees to the desired destination with budget-friendly convenience.",
+        "Employee relocation involves meticulous planning and smart execution to satisfy both employer and employee. We manage financial matters, logistics, and personal details comprehensively.",
+        "Complete safety packing of valuable household belongings ensuring absolute protection from damage.",
+        "Corporate housing assistance so your employees can move and settle in peacefully.",
+        "Guidance and practical assistance with real estate sales and purchases during relocation.",
+        "Full support navigating visas, immigration paperwork, and work permits efficiently.",
+        "Detailed orientation services so staff can comfortably learn about and acclimate to their new community."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Seamless Corporate Transitions for Your Talent Employee relocation services are needed when a company decides to shift some of its employees to a new location, sometimes for business expansion, sometimes for talent retention. No matter what the reason is, Galaxy Movers Regina will always help you relocate your talented employees to the desired destination with budget-friendly convenience. One Point Solution for Comprehensive Services Employee relocation involves meticulous planning and smart execution to satisfy both employer and employee. We manage financial matters, logistics, and personal details comprehensively. ✓ Household Belongings Packing Complete safety packing of valuable household belongings ensuring absolute protection from damage. ✓ Temporary Housing Facilities Corporate housing assistance so your employees can move and settle in peacefully. ✓ Property Sales & Purchases Guidance and practical assistance with real estate sales and purchases during relocation. ✓ Documentation Assistance Full support navigating visas, immigration paperwork, and work permits efficiently. ✓ Community Area Orientation Detailed orientation services so staff can comfortably learn about and acclimate to their new community."
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Our Specialities"
+        },
+        {
+          "level": "h3",
+          "text": "Trusted Professionals"
+        },
+        {
+          "level": "h3",
+          "text": "24/7 Customer Support"
+        },
+        {
+          "level": "h3",
+          "text": "GPS Tracked Transit"
+        },
+        {
+          "level": "h3",
+          "text": "Budget-Friendly Plans"
+        },
+        {
+          "level": "h3",
+          "text": "Complete Transparency"
+        },
+        {
+          "level": "h2",
+          "text": "Ready for Best Prices and Offers?"
+        }
+      ],
+      "paragraphs": [
+        "Discover what makes our executive relocation services stand out for safety, efficiency, and trust.",
+        "We work with the most trustworthy and efficient industry professionals to assist your employees at every step.",
+        "Our dedicated customer support team works around the clock so you and your staff can get real-time assistance anytime.",
+        "The tools and vehicles we use feature the latest technology and built-in GPS tracking so every move can be monitored securely.",
+        "We offer competitive relocation costs tailored to fit your company's budget without compromising on quality service.",
+        "At Galaxy Movers Regina, we prefer full transparency. There are never any hidden costs or unexpected fees associated with our quotations.",
+        "Galaxy Movers Regina are the best corporate relocation movers you can hire. Connect with us today for a free quotation."
+      ],
+      "lists": [],
+      "buttons": [
+        {
+          "text": "Contact Us",
+          "href": "contact-us/"
+        }
+      ],
+      "images": [],
+      "faqs": [],
+      "textContent": "Our Specialities Discover what makes our executive relocation services stand out for safety, efficiency, and trust. Trusted Professionals We work with the most trustworthy and efficient industry professionals to assist your employees at every step. 24/7 Customer Support Our dedicated customer support team works around the clock so you and your staff can get real-time assistance anytime. GPS Tracked Transit The tools and vehicles we use feature the latest technology and built-in GPS tracking so every move can be monitored securely. Budget-Friendly Plans We offer competitive relocation costs tailored to fit your company's budget without compromising on quality service. Complete Transparency At Galaxy Movers Regina, we prefer full transparency. There are never any hidden costs or unexpected fees associated with our quotations. Ready for Best Prices and Offers? Galaxy Movers Regina are the best corporate relocation movers you can hire. Connect with us today for a free quotation. Contact Us"
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "id": null,
+      "className": "service-gallery",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Trust Galaxy Movers Regina, Sk"
+        }
+      ],
+      "paragraphs": [
+        "Moving Work Recently Completed",
+        "Browse a few moments from our moving and packing work."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "/assets/images/services/commercial/image_1790595072626.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595072626.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 1",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595075811.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595075811.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 2",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595082620.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595082620.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 3",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595192821.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595192821.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 4",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595199233.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595199233.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 5",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595209494.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595209494.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 6",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595212939.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595212939.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 7",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595217508.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595217508.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 8",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595220744.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595220744.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 9",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595224618.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595224618.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 10",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595227627.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595227627.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 11",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595235241.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595235241.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 12",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595238365.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595238365.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 13",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595257909.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595257909.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 14",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595262014.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595262014.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 15",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595271378.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595271378.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 16",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595280260.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595280260.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 17",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595288279.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595288279.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 18",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595291977.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595291977.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 19",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595296436.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595296436.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 20",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595333002.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595333002.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 21",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595338665.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595338665.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 22",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595349134.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595349134.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 23",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595352631.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595352631.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 24",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595361342.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595361342.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 25",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595365797.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595365797.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 26",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595368950.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595368950.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 27",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "Moving Work Recently Completed Trust Galaxy Movers Regina, Sk Browse a few moments from our moving and packing work. 27 photos ← → ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ Click any image to view it full screen × ← →"
+    }
+  ],
+  "mainHtml": "<!-- Short, Title-Focused Dark Hero Section -->\n    <section class=\"hero\">\n        <div class=\"container\">\n            <div class=\"hero-content\">\n                <span class=\"hero-tag\">Galaxy Movers Regina</span>\n                <h1>Employee Relocation Services in <span>Regina</span></h1>\n            </div>\n        </div>\n    </section>\n\n    <!-- Introductory & Comprehensive Solution Section -->\n    <section class=\"section-padding\">\n        <div class=\"container\">\n            <div class=\"highlight-box\">\n                <h3>Seamless Corporate Transitions for Your Talent</h3>\n                <p>Employee relocation services are needed when a company decides to shift some of its employees to a new location, sometimes for business expansion, sometimes for talent retention. No matter what the reason is, Galaxy Movers Regina will always help you relocate your talented employees to the desired destination with budget-friendly convenience.</p>\n            </div>\n\n            <div class=\"section-header\">\n                <h2>One Point Solution for Comprehensive Services</h2>\n                <p>Employee relocation involves meticulous planning and smart execution to satisfy both employer and employee. We manage financial matters, logistics, and personal details comprehensively.</p>\n            </div>\n\n            <div class=\"check-grid\">\n                <div class=\"check-item\">\n                    <span class=\"check-icon\">✓</span>\n                    <div class=\"check-text\">\n                        <h4>Household Belongings Packing</h4>\n                        <p>Complete safety packing of valuable household belongings ensuring absolute protection from damage.</p>\n                    </div>\n                </div>\n                <div class=\"check-item\">\n                    <span class=\"check-icon\">✓</span>\n                    <div class=\"check-text\">\n                        <h4>Temporary Housing Facilities</h4>\n                        <p>Corporate housing assistance so your employees can move and settle in peacefully.</p>\n                    </div>\n                </div>\n                <div class=\"check-item\">\n                    <span class=\"check-icon\">✓</span>\n                    <div class=\"check-text\">\n                        <h4>Property Sales &amp; Purchases</h4>\n                        <p>Guidance and practical assistance with real estate sales and purchases during relocation.</p>\n                    </div>\n                </div>\n                <div class=\"check-item\">\n                    <span class=\"check-icon\">✓</span>\n                    <div class=\"check-text\">\n                        <h4>Documentation Assistance</h4>\n                        <p>Full support navigating visas, immigration paperwork, and work permits efficiently.</p>\n                    </div>\n                </div>\n                <div class=\"check-item\" style=\"grid-column: span 2;\">\n                    <span class=\"check-icon\">✓</span>\n                    <div class=\"check-text\">\n                        <h4>Community Area Orientation</h4>\n                        <p>Detailed orientation services so staff can comfortably learn about and acclimate to their new community.</p>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Specialties Grid -->\n    <section class=\"section-padding\" style=\"background-color: var(--surface); border-top: 1px solid var(--border);\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Our Specialities</h2>\n                <p>Discover what makes our executive relocation services stand out for safety, efficiency, and trust.</p>\n            </div>\n\n            <div class=\"grid-3\">\n                <div class=\"feature-card\">\n                    <h3>Trusted Professionals</h3>\n                    <p>We work with the most trustworthy and efficient industry professionals to assist your employees at every step.</p>\n                </div>\n                <div class=\"feature-card\">\n                    <h3>24/7 Customer Support</h3>\n                    <p>Our dedicated customer support team works around the clock so you and your staff can get real-time assistance anytime.</p>\n                </div>\n                <div class=\"feature-card\">\n                    <h3>GPS Tracked Transit</h3>\n                    <p>The tools and vehicles we use feature the latest technology and built-in GPS tracking so every move can be monitored securely.</p>\n                </div>\n                <div class=\"feature-card\">\n                    <h3>Budget-Friendly Plans</h3>\n                    <p>We offer competitive relocation costs tailored to fit your company's budget without compromising on quality service.</p>\n                </div>\n                <div class=\"feature-card\" style=\"grid-column: span 2;\">\n                    <h3>Complete Transparency</h3>\n                    <p>At Galaxy Movers Regina, we prefer full transparency. There are never any hidden costs or unexpected fees associated with our quotations.</p>\n                </div>\n            </div>\n\n            <!-- CTA Banner -->\n            <div class=\"cta-banner\">\n                <div>\n                    <h2>Ready for Best Prices and Offers?</h2>\n                    <p>Galaxy Movers Regina are the best corporate relocation movers you can hire. Connect with us today for a free quotation.</p>\n                </div>\n                <a href=\"contact-us/\" class=\"btn btn-primary\">Contact Us</a>\n            </div>\n        </div>\n    </section>\n\n        <section class=\"service-gallery\" style=\"padding-top: 0; margin-top: -50px;\">\n        <div class=\"site-container\">\n            <div class=\"service-gallery__heading\">\n                <div>\n                    <p class=\"faq-eyebrow\">Moving Work Recently Completed</p>\n                    <h2>Trust Galaxy Movers Regina, Sk</h2>\n                </div>\n                <p>Browse a few moments from our moving and packing work.</p>\n            </div>\n\n                <div class=\"media-gallery\" data-gallery=\"\">\n        <div class=\"media-gallery__toolbar\">\n            <span class=\"media-gallery__count\">27 photos</span>\n            <div class=\"media-gallery__controls\">\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-prev=\"\" aria-label=\"Previous gallery image\" disabled=\"\">←</button>\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-next=\"\" aria-label=\"Next gallery image\">→</button>\n            </div>\n        </div>\n\n        <div class=\"media-gallery__viewport\">\n            <div class=\"media-gallery__track\" data-gallery-track=\"\">\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"0\" data-gallery-src=\"/assets/images/services/commercial/image_1790595072626.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 1\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 1\">\n                        <img src=\"/assets/images/services/commercial/image_1790595072626.png\" alt=\"Galaxy Movers Regina commercial moving service photo 1\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"1\" data-gallery-src=\"/assets/images/services/commercial/image_1790595075811.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 2\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 2\">\n                        <img src=\"/assets/images/services/commercial/image_1790595075811.png\" alt=\"Galaxy Movers Regina commercial moving service photo 2\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"2\" data-gallery-src=\"/assets/images/services/commercial/image_1790595082620.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 3\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 3\">\n                        <img src=\"/assets/images/services/commercial/image_1790595082620.png\" alt=\"Galaxy Movers Regina commercial moving service photo 3\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"3\" data-gallery-src=\"/assets/images/services/commercial/image_1790595192821.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 4\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 4\">\n                        <img src=\"/assets/images/services/commercial/image_1790595192821.png\" alt=\"Galaxy Movers Regina commercial moving service photo 4\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"4\" data-gallery-src=\"/assets/images/services/commercial/image_1790595199233.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 5\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 5\">\n                        <img src=\"/assets/images/services/commercial/image_1790595199233.png\" alt=\"Galaxy Movers Regina commercial moving service photo 5\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"5\" data-gallery-src=\"/assets/images/services/commercial/image_1790595209494.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 6\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 6\">\n                        <img src=\"/assets/images/services/commercial/image_1790595209494.png\" alt=\"Galaxy Movers Regina commercial moving service photo 6\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"6\" data-gallery-src=\"/assets/images/services/commercial/image_1790595212939.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 7\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 7\">\n                        <img src=\"/assets/images/services/commercial/image_1790595212939.png\" alt=\"Galaxy Movers Regina commercial moving service photo 7\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"7\" data-gallery-src=\"/assets/images/services/commercial/image_1790595217508.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 8\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 8\">\n                        <img src=\"/assets/images/services/commercial/image_1790595217508.png\" alt=\"Galaxy Movers Regina commercial moving service photo 8\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"8\" data-gallery-src=\"/assets/images/services/commercial/image_1790595220744.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 9\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 9\">\n                        <img src=\"/assets/images/services/commercial/image_1790595220744.png\" alt=\"Galaxy Movers Regina commercial moving service photo 9\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"9\" data-gallery-src=\"/assets/images/services/commercial/image_1790595224618.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 10\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 10\">\n                        <img src=\"/assets/images/services/commercial/image_1790595224618.png\" alt=\"Galaxy Movers Regina commercial moving service photo 10\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"10\" data-gallery-src=\"/assets/images/services/commercial/image_1790595227627.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 11\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 11\">\n                        <img src=\"/assets/images/services/commercial/image_1790595227627.png\" alt=\"Galaxy Movers Regina commercial moving service photo 11\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"11\" data-gallery-src=\"/assets/images/services/commercial/image_1790595235241.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 12\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 12\">\n                        <img src=\"/assets/images/services/commercial/image_1790595235241.png\" alt=\"Galaxy Movers Regina commercial moving service photo 12\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"12\" data-gallery-src=\"/assets/images/services/commercial/image_1790595238365.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 13\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 13\">\n                        <img src=\"/assets/images/services/commercial/image_1790595238365.png\" alt=\"Galaxy Movers Regina commercial moving service photo 13\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"13\" data-gallery-src=\"/assets/images/services/commercial/image_1790595257909.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 14\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 14\">\n                        <img src=\"/assets/images/services/commercial/image_1790595257909.png\" alt=\"Galaxy Movers Regina commercial moving service photo 14\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"14\" data-gallery-src=\"/assets/images/services/commercial/image_1790595262014.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 15\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 15\">\n                        <img src=\"/assets/images/services/commercial/image_1790595262014.png\" alt=\"Galaxy Movers Regina commercial moving service photo 15\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"15\" data-gallery-src=\"/assets/images/services/commercial/image_1790595271378.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 16\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 16\">\n                        <img src=\"/assets/images/services/commercial/image_1790595271378.png\" alt=\"Galaxy Movers Regina commercial moving service photo 16\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"16\" data-gallery-src=\"/assets/images/services/commercial/image_1790595280260.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 17\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 17\">\n                        <img src=\"/assets/images/services/commercial/image_1790595280260.png\" alt=\"Galaxy Movers Regina commercial moving service photo 17\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"17\" data-gallery-src=\"/assets/images/services/commercial/image_1790595288279.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 18\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 18\">\n                        <img src=\"/assets/images/services/commercial/image_1790595288279.png\" alt=\"Galaxy Movers Regina commercial moving service photo 18\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"18\" data-gallery-src=\"/assets/images/services/commercial/image_1790595291977.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 19\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 19\">\n                        <img src=\"/assets/images/services/commercial/image_1790595291977.png\" alt=\"Galaxy Movers Regina commercial moving service photo 19\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"19\" data-gallery-src=\"/assets/images/services/commercial/image_1790595296436.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 20\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 20\">\n                        <img src=\"/assets/images/services/commercial/image_1790595296436.png\" alt=\"Galaxy Movers Regina commercial moving service photo 20\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"20\" data-gallery-src=\"/assets/images/services/commercial/image_1790595333002.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 21\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 21\">\n                        <img src=\"/assets/images/services/commercial/image_1790595333002.png\" alt=\"Galaxy Movers Regina commercial moving service photo 21\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"21\" data-gallery-src=\"/assets/images/services/commercial/image_1790595338665.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 22\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 22\">\n                        <img src=\"/assets/images/services/commercial/image_1790595338665.png\" alt=\"Galaxy Movers Regina commercial moving service photo 22\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"22\" data-gallery-src=\"/assets/images/services/commercial/image_1790595349134.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 23\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 23\">\n                        <img src=\"/assets/images/services/commercial/image_1790595349134.png\" alt=\"Galaxy Movers Regina commercial moving service photo 23\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"23\" data-gallery-src=\"/assets/images/services/commercial/image_1790595352631.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 24\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 24\">\n                        <img src=\"/assets/images/services/commercial/image_1790595352631.png\" alt=\"Galaxy Movers Regina commercial moving service photo 24\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"24\" data-gallery-src=\"/assets/images/services/commercial/image_1790595361342.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 25\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 25\">\n                        <img src=\"/assets/images/services/commercial/image_1790595361342.png\" alt=\"Galaxy Movers Regina commercial moving service photo 25\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"25\" data-gallery-src=\"/assets/images/services/commercial/image_1790595365797.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 26\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 26\">\n                        <img src=\"/assets/images/services/commercial/image_1790595365797.png\" alt=\"Galaxy Movers Regina commercial moving service photo 26\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"26\" data-gallery-src=\"/assets/images/services/commercial/image_1790595368950.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 27\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 27\">\n                        <img src=\"/assets/images/services/commercial/image_1790595368950.png\" alt=\"Galaxy Movers Regina commercial moving service photo 27\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                            </div>\n        </div>\n\n        <div class=\"media-gallery__hint\">Click any image to view it full screen</div>\n\n        <div class=\"media-lightbox\" data-gallery-lightbox=\"\" hidden=\"\">\n            <div class=\"media-lightbox__backdrop\" data-gallery-close=\"\"></div>\n            <div class=\"media-lightbox__dialog\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Commercial moving image viewer\">\n                <button class=\"media-lightbox__close\" type=\"button\" data-gallery-close=\"\" aria-label=\"Close image viewer\">×</button>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--prev\" type=\"button\" data-gallery-lightbox-prev=\"\" aria-label=\"Previous image\">←</button>\n                <figure class=\"media-lightbox__figure\">\n                    <img data-gallery-lightbox-image=\"\" src=\"\" alt=\"\">\n                    <figcaption data-gallery-lightbox-caption=\"\"></figcaption>\n                </figure>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--next\" type=\"button\" data-gallery-lightbox-next=\"\" aria-label=\"Next image\">→</button>\n            </div>\n        </div>\n    </div>\n        </div>\n    </section>"
+}

@@ -1,0 +1,960 @@
+{
+  "url": "https://galaxymoversregina.ca/transportation-of-items/",
+  "requestedUrl": "https://galaxymoversregina.ca/transportation-of-items/",
+  "route": "/transportation-of-items",
+  "slug": "transportation-of-items",
+  "pageType": "service",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/transportation-of-items/index.html",
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://galaxymoversregina.ca/transportation-of-items/",
+    "lastmod": "2026-10-28",
+    "changefreq": "weekly",
+    "priority": "0.85"
+  },
+  "seo": {
+    "title": "Heavy Equipment Transport & Movers Company Regina",
+    "metaDescription": "Need reliable heavy machinery equipment transport in Regina? We offers safe, on-time hauling solutions across Saskatchewan. Call today for a free quote!",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/transportation-of-items/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "Heavy Equipment Transport & Movers Company Regina",
+      "og:description": "Need reliable heavy machinery equipment transport in Regina? We offers safe, on-time hauling solutions across Saskatchewan. Call today for a free quote!",
+      "og:url": "https://galaxymoversregina.ca/transportation-of-items/",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Need reliable heavy machinery equipment transport in Regina? We offers safe, on-time hauling solutions across Saskatchewan. Call today for a free quote!"
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Heavy Equipment Transport & Movers Company Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Need reliable heavy machinery equipment transport in Regina? We offers safe, on-time hauling solutions across Saskatchewan. Call today for a free quote!"
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/transportation-of-items/"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "Professional Transportation of items Regina"
+    ],
+    "h2": [
+      "Top Class Transportation of items in Regina, SK",
+      "Why opt for our services for transportation of items in Regina, SK?",
+      "Call us Today for Transportation of items in Regina, SK",
+      "Struggling With Heavy Machinery Transport? Our Experts Turn It Into an Effortless One!",
+      "Moving Big Rigs? Why Is Taking Professional Help Worth It?",
+      "Frequently Asked Questions"
+    ],
+    "h3": [
+      "Accurate Estimate:",
+      "Experience:",
+      "Full Value Protection:",
+      "Access to specialized tools",
+      "Reduces safety concerns",
+      "Compliant regulations",
+      "Unaffected productivity",
+      "Our Key Steps for Heavy Equipment Transportation!",
+      "Building appropriate plans!",
+      "Right use of specialized tools!",
+      "Effective securement strategy",
+      "Appropriate route planning!"
+    ],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 1075,
+  "faqs": [
+    {
+      "question": "What if any damage is caused during the transit of heavy transportation?",
+      "answer": "We are ready to compensate for that loss, as we are insured, providing you with peace of mind and ensuring that your items are safely in our care."
+    },
+    {
+      "question": "Does heavy machinery charge more for a move?",
+      "answer": "Yes, for the move of heavy industrial equipment, your charge would be higher than the light commercial move, as it apparently includes the use of specialized tools and trucks for handling processes."
+    },
+    {
+      "question": "What do you mean by custom quotes for heavy equipment transportation?",
+      "answer": "A custom quote for heavy transportation apparently means that this quote would not be like a fixed or standard moving quote, which you can discuss before beginning the moving process."
+    },
+    {
+      "question": "Does long-distance also affect the price of heavy equipment transportation?",
+      "answer": "Yes, the specific distance varies the pricing of the heavy transportation, which will be informed to you by our movers."
+    },
+    {
+      "question": "Do you provide storage solutions for heavy industrial machines or not?",
+      "answer": "We do provide storage solutions during your commercial or residential move; however, we do not provide any specific storage services for industrial equipment only."
+    },
+    {
+      "question": "Do you accept moving orders during weekends or not?",
+      "answer": "Yes, you can access our moving services even at weekends, including Saturdays and Sundays, which is a great option for commercial moves."
+    }
+  ],
+  "forms": [],
+  "media": [
+    {
+      "src": "/assets/images/services/commercial/image_1790595338665.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595338665.png",
+      "alt": "Galaxy Movers Regina truck prepared for transportation of items",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595072626.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595072626.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 1",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595075811.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595075811.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 2",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595082620.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595082620.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 3",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595192821.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595192821.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 4",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595199233.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595199233.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 5",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595209494.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595209494.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 6",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595212939.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595212939.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 7",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595217508.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595217508.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 8",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595220744.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595220744.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 9",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595224618.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595224618.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 10",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595227627.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595227627.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 11",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595235241.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595235241.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 12",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595238365.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595238365.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 13",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595257909.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595257909.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 14",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595262014.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595262014.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 15",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595271378.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595271378.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 16",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595280260.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595280260.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 17",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595288279.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595288279.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 18",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595291977.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595291977.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 19",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595296436.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595296436.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 20",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595333002.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595333002.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 21",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595338665.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595338665.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 22",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595349134.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595349134.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 23",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595352631.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595352631.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 24",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595361342.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595361342.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 25",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595365797.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595365797.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 26",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595368950.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595368950.png",
+      "alt": "Galaxy Movers Regina transportation of items service photo 27",
+      "width": null,
+      "height": null,
+      "className": null
+    }
+  ],
+  "links": {
+    "internal": [
+      "/contact-us/"
+    ],
+    "external": [],
+    "tel": [],
+    "mailto": []
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5",
+      "/assets/css/provided-service-content.css"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "faq-hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Professional Transportation of items Regina"
+        }
+      ],
+      "paragraphs": [
+        "Professional Transportation of items Regina",
+        "Top Class Transportation of items in Regina, SK"
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Professional Transportation of items Regina Professional Transportation of items Regina Top Class Transportation of items in Regina, SK T"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "transportation-body",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Top Class Transportation of items in Regina, SK"
+        },
+        {
+          "level": "h2",
+          "text": "Why opt for our services for transportation of items in Regina, SK?"
+        },
+        {
+          "level": "h3",
+          "text": "Accurate Estimate:"
+        },
+        {
+          "level": "h3",
+          "text": "Experience:"
+        },
+        {
+          "level": "h3",
+          "text": "Full Value Protection:"
+        },
+        {
+          "level": "h2",
+          "text": "Call us Today for Transportation of items in Regina, SK"
+        }
+      ],
+      "paragraphs": [
+        "Safe, economical transport",
+        "Galaxy Movers Regina is your trusted partner when it comes to transportation of items in Regina, SK. We are backed with a wide network of partners and agents as well as strategic locations which helps us to cost effectively and smoothly take care of the complete transport. We make use of rapid, safe and economical transportation of goods through air, ocean and land services.",
+        "Why opt for our services",
+        "We at Galaxy Movers Regina would provide you with fixed price and guaranteed estimate right from the starting. Thus, the process would be hassle free and no adjustment would be needed. The best part is that our rates are highly competitive.",
+        "Experience is a very important aspect to consider if you are looking to move from one place to another. We hold over a decade of experience in this industry and thus we ensure to provide worry-free and smooth moving experience.",
+        "All the items would be completely insured which means in case of damage, you would be compensated. Hence, you would get the peace of mind while availing our services.",
+        "Call us today",
+        "We at Galaxy Movers Regina have great hands on experience when it comes to transportation of items in Regina, SK. In addition, we are completely licensed, trained and insured which ideally means we are capable to move all kinds of items. Once you get in touch with us, then we would work closely with you and provide you with upfront and custom quote based on the number of items as well as destination where you wish to transport. So, get in touch with us today and we would be happy to help you out."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "/assets/images/services/commercial/image_1790595338665.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595338665.png",
+          "alt": "Galaxy Movers Regina truck prepared for transportation of items",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "Safe, economical transport Top Class Transportation of items in Regina, SK Galaxy Movers Regina is your trusted partner when it comes to transportation of items in Regina, SK. We are backed with a wide network of partners and agents as well as strategic locations which helps us to cost effectively and smoothly take care of the complete transport. We make use of rapid, safe and economical transportation of goods through air, ocean and land services. Air Ocean Land Why opt for our services Why opt for our services for transportation of items in Regina, SK? 01 Accurate Estimate: We at Galaxy Movers Regina would provide you with fixed price and guaranteed estimate right from the starting. Thus, the process would be hassle free and no adjustment would be needed. The best part is that our rates are highly competitive. 02 Experience: Experience is a very important aspect to consider if you are looking to move from one place to another. We hold over a decade of experience in this industry and thus we ensure to provide worry-free and smooth moving experience. 03 Full Value Protection: All the items would be completely insured which means in case of damage, you would be compensated. Hence, you would get the peace of mind while availing our services. Call us today 03 Call us Today for Transportation of items in Regina, SK We at Galaxy Movers Regina have great hands on experience when it comes to transportation of items in Regina, SK. In addition, we are completely licensed, trained and insured which ideally means we are capable to move all kinds of items. Once you get in touch with us, then we would work closely with you and provide you with upfront and custom quote based on the number of items as well as destination where you wish to transport. So, get in touch with us today and we would be happy to help you out. Contact Us ↗"
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": null,
+      "className": "provided-content-section",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Struggling With Heavy Machinery Transport? Our Experts Turn It Into an Effortless One!"
+        },
+        {
+          "level": "h2",
+          "text": "Moving Big Rigs? Why Is Taking Professional Help Worth It?"
+        },
+        {
+          "level": "h3",
+          "text": "Access to specialized tools"
+        },
+        {
+          "level": "h3",
+          "text": "Reduces safety concerns"
+        },
+        {
+          "level": "h3",
+          "text": "Compliant regulations"
+        },
+        {
+          "level": "h3",
+          "text": "Unaffected productivity"
+        },
+        {
+          "level": "h3",
+          "text": "Our Key Steps for Heavy Equipment Transportation!"
+        },
+        {
+          "level": "h3",
+          "text": "Building appropriate plans!"
+        },
+        {
+          "level": "h3",
+          "text": "Right use of specialized tools!"
+        },
+        {
+          "level": "h3",
+          "text": "Effective securement strategy"
+        },
+        {
+          "level": "h3",
+          "text": "Appropriate route planning!"
+        }
+      ],
+      "paragraphs": [
+        "Moving your heavy items from one place to another is not just a matter of trucks or trailers; in fact, it is beyond that! A strategic move and the right techniques for transporting heavy items are needed to provide you with a stress-free move. The heavy equipment requires a safe environment and careful handling to remain protected from any kind of damage during transit. Thus, we are here, the expert heavy equipment movers of Galaxy Movers Regina, ensuring you a safe and rapid move.",
+        "Whether you have been planning to move commercial equipment, including industrial appliances, bulky machinery or job-site machinery tools, we are ready to help you with a safe and secure move.",
+        "Moving large and heavy machinery is not everyone's cup of tea; you need to stay compliant, ensure proper safety and move heavy equipment. This can be done thoroughly with the professionals' help, as they have a detailed and precise understanding of keeping everything managed.",
+        "The professionals have complete access to specialized tools and equipment, including cranes and heavy-duty trailers. With such access, the lifting and hauling of your heavy equipment can be done smoothly without any interruption.",
+        "Since we have been assessed using specialised tools, our approach to transporting your heavy machinery remains consistent with the purpose of preventing injuries.",
+        "The experts have proper knowledge of the heavy fines associated with overloading weights, along with violations of basic transportation regulations, thus ensuring that a suitable weight is managed to prevent fines.",
+        "When it comes to your business move, we ensure the relocation of industrial equipment is completed on time. This leads to reduced downtime and unaffected productivity, which can continue right after relocating.",
+        "Heavy transportation depends heavily on the right planning, along with the necessary regulations.",
+        "Our belief is that handling heavy equipment with a proper plan before making a move can make the entire process simpler and easier.",
+        "Our precise way of handling massive loads depends on the right use of specialized tools such as forklifts, cranes and hydraulic trailers, with the aim of safe transportation.",
+        "After loading the heavy equipment, we make sure to use wedges to manage the stability of the wheels. Also, we use heavy-duty straps to prevent the industrial equipment from suddenly shifting during the move.",
+        "This includes an analysis of the route to identify the safest route for the heavy equipment; different obstacles, such as narrow roads, are considered so that the right route planning is made for your heavy equipment transport in Regina."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Struggling With Heavy Machinery Transport? Our Experts Turn It Into an Effortless One! Moving your heavy items from one place to another is not just a matter of trucks or trailers; in fact, it is beyond that! A strategic move and the right techniques for transporting heavy items are needed to provide you with a stress-free move. The heavy equipment requires a safe environment and careful handling to remain protected from any kind of damage during transit. Thus, we are here, the expert heavy equipment movers of Galaxy Movers Regina, ensuring you a safe and rapid move. Whether you have been planning to move commercial equipment, including industrial appliances, bulky machinery or job-site machinery tools, we are ready to help you with a safe and secure move. Moving Big Rigs? Why Is Taking Professional Help Worth It? Moving large and heavy machinery is not everyone's cup of tea; you need to stay compliant, ensure proper safety and move heavy equipment. This can be done thoroughly with the professionals' help, as they have a detailed and precise understanding of keeping everything managed. Access to specialized tools The professionals have complete access to specialized tools and equipment, including cranes and heavy-duty trailers. With such access, the lifting and hauling of your heavy equipment can be done smoothly without any interruption. Reduces safety concerns Since we have been assessed using specialised tools, our approach to transporting your heavy machinery remains consistent with the purpose of preventing injuries. Compliant regulations The experts have proper knowledge of the heavy fines associated with overloading weights, along with violations of basic transportation regulations, thus ensuring that a suitable weight is managed to prevent fines. Unaffected productivity When it comes to your business move, we ensure the relocation of industrial equipment is completed on time. This leads to reduced downtime and unaffected productivity, which can continue right after relocating. Our Key Steps for Heavy Equipment Transportation! Heavy transportation depends heavily on the right planning, along with the necessary regulations. Building appropriate plans! Our belief is that handling heavy equipment with a proper plan before making a move can make the entire process simpler and easier. Right use of specialized tools! Our precise way of handling massive loads depends on the right use of specialized tools such as forklifts, cranes and hydraulic trailers, with the aim of safe transportation. Effective securement strategy After loading the heavy equipment, we make sure to use wedges to manage the stability of the wheels. Also, we use heavy-duty straps to prevent the industrial equipment from suddenly shifting during the move. Appropriate route planning! This includes an analysis of the route to identify the safest route for the heavy equipment; different obstacles, such as narrow roads, are considered so that the right route planning is made for your heavy equipment transport in Regina."
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "id": null,
+      "className": "provided-faq-section",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Frequently Asked Questions"
+        }
+      ],
+      "paragraphs": [
+        "We are ready to compensate for that loss, as we are insured, providing you with peace of mind and ensuring that your items are safely in our care.",
+        "Yes, for the move of heavy industrial equipment, your charge would be higher than the light commercial move, as it apparently includes the use of specialized tools and trucks for handling processes.",
+        "A custom quote for heavy transportation apparently means that this quote would not be like a fixed or standard moving quote, which you can discuss before beginning the moving process.",
+        "Yes, the specific distance varies the pricing of the heavy transportation, which will be informed to you by our movers.",
+        "We do provide storage solutions during your commercial or residential move; however, we do not provide any specific storage services for industrial equipment only.",
+        "Yes, you can access our moving services even at weekends, including Saturdays and Sundays, which is a great option for commercial moves."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [
+        {
+          "question": "What if any damage is caused during the transit of heavy transportation?",
+          "answer": "We are ready to compensate for that loss, as we are insured, providing you with peace of mind and ensuring that your items are safely in our care."
+        },
+        {
+          "question": "Does heavy machinery charge more for a move?",
+          "answer": "Yes, for the move of heavy industrial equipment, your charge would be higher than the light commercial move, as it apparently includes the use of specialized tools and trucks for handling processes."
+        },
+        {
+          "question": "What do you mean by custom quotes for heavy equipment transportation?",
+          "answer": "A custom quote for heavy transportation apparently means that this quote would not be like a fixed or standard moving quote, which you can discuss before beginning the moving process."
+        },
+        {
+          "question": "Does long-distance also affect the price of heavy equipment transportation?",
+          "answer": "Yes, the specific distance varies the pricing of the heavy transportation, which will be informed to you by our movers."
+        },
+        {
+          "question": "Do you provide storage solutions for heavy industrial machines or not?",
+          "answer": "We do provide storage solutions during your commercial or residential move; however, we do not provide any specific storage services for industrial equipment only."
+        },
+        {
+          "question": "Do you accept moving orders during weekends or not?",
+          "answer": "Yes, you can access our moving services even at weekends, including Saturdays and Sundays, which is a great option for commercial moves."
+        }
+      ],
+      "textContent": "Frequently Asked Questions What if any damage is caused during the transit of heavy transportation? We are ready to compensate for that loss, as we are insured, providing you with peace of mind and ensuring that your items are safely in our care. Does heavy machinery charge more for a move? Yes, for the move of heavy industrial equipment, your charge would be higher than the light commercial move, as it apparently includes the use of specialized tools and trucks for handling processes. What do you mean by custom quotes for heavy equipment transportation? A custom quote for heavy transportation apparently means that this quote would not be like a fixed or standard moving quote, which you can discuss before beginning the moving process. Does long-distance also affect the price of heavy equipment transportation? Yes, the specific distance varies the pricing of the heavy transportation, which will be informed to you by our movers. Do you provide storage solutions for heavy industrial machines or not? We do provide storage solutions during your commercial or residential move; however, we do not provide any specific storage services for industrial equipment only. Do you accept moving orders during weekends or not? Yes, you can access our moving services even at weekends, including Saturdays and Sundays, which is a great option for commercial moves."
+    },
+    {
+      "index": 4,
+      "tag": "section",
+      "id": "transportation-gallery",
+      "className": "service-gallery transportation-gallery",
+      "headings": [],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "/assets/images/services/commercial/image_1790595072626.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595072626.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 1",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595075811.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595075811.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 2",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595082620.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595082620.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 3",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595192821.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595192821.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 4",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595199233.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595199233.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 5",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595209494.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595209494.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 6",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595212939.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595212939.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 7",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595217508.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595217508.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 8",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595220744.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595220744.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 9",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595224618.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595224618.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 10",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595227627.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595227627.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 11",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595235241.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595235241.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 12",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595238365.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595238365.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 13",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595257909.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595257909.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 14",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595262014.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595262014.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 15",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595271378.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595271378.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 16",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595280260.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595280260.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 17",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595288279.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595288279.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 18",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595291977.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595291977.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 19",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595296436.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595296436.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 20",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595333002.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595333002.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 21",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595338665.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595338665.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 22",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595349134.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595349134.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 23",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595352631.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595352631.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 24",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595361342.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595361342.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 25",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595365797.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595365797.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 26",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595368950.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595368950.png",
+          "alt": "Galaxy Movers Regina transportation of items service photo 27",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "27 photos ← → ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ Click any image to view it full screen × ← →"
+    }
+  ],
+  "mainHtml": "<section class=\"faq-hero\">\n        <div class=\"site-container faq-hero__inner\">\n            <div class=\"faq-hero__content\">\n                <p class=\"faq-eyebrow\">Professional Transportation of items Regina</p>\n                <h1>Professional Transportation <span>of items Regina</span></h1>\n                <p>Top Class Transportation of items in Regina, SK</p>\n            </div>\n            <div class=\"faq-hero__mark\" aria-hidden=\"true\"><span>T</span></div>\n        </div>\n    </section>\n\n    <section class=\"transportation-body\">\n        <div class=\"site-container\">\n            <div class=\"transportation-intro\">\n                <div class=\"transportation-intro__copy\">\n                    <p class=\"faq-eyebrow\">Safe, economical transport</p>\n                    <h2>Top Class Transportation of items in Regina, SK</h2>\n                    <p class=\"transportation-intro__lead\">Galaxy Movers Regina is your trusted partner when it comes to transportation of items in Regina, SK. We are backed with a wide network of partners and agents as well as strategic locations which helps us to cost effectively and smoothly take care of the complete transport. We make use of rapid, safe and economical transportation of goods through air, ocean and land services.</p>\n                </div>\n                <div class=\"transportation-intro__visual\">\n                    <img src=\"/assets/images/services/commercial/image_1790595338665.png\" alt=\"Galaxy Movers Regina truck prepared for transportation of items\">\n                    <div class=\"transportation-intro__route\" aria-hidden=\"true\">\n                        <span>Air</span>\n                        <i></i>\n                        <span>Ocean</span>\n                        <i></i>\n                        <span>Land</span>\n                    </div>\n                </div>\n            </div>\n\n            <section class=\"transportation-reasons\">\n                <div class=\"transportation-reasons__heading\">\n                    <p class=\"faq-eyebrow\">Why opt for our services</p>\n                    <h2>Why opt for our services for transportation of items in Regina, SK?</h2>\n                </div>\n\n                <div class=\"transportation-reasons__grid\">\n                    <article class=\"transportation-reason\">\n                        <span class=\"transportation-reason__number\">01</span>\n                        <h3>Accurate Estimate:</h3>\n                        <p>We at Galaxy Movers Regina would provide you with fixed price and guaranteed estimate right from the starting. Thus, the process would be hassle free and no adjustment would be needed. The best part is that our rates are highly competitive.</p>\n                    </article>\n                    <article class=\"transportation-reason\">\n                        <span class=\"transportation-reason__number\">02</span>\n                        <h3>Experience:</h3>\n                        <p>Experience is a very important aspect to consider if you are looking to move from one place to another. We hold over a decade of experience in this industry and thus we ensure to provide worry-free and smooth moving experience.</p>\n                    </article>\n                    <article class=\"transportation-reason transportation-reason--dark\">\n                        <span class=\"transportation-reason__number\">03</span>\n                        <h3>Full Value Protection:</h3>\n                        <p>All the items would be completely insured which means in case of damage, you would be compensated. Hence, you would get the peace of mind while availing our services.</p>\n                    </article>\n                </div>\n            </section>\n\n            <div class=\"transportation-contact\">\n                <div class=\"transportation-contact__label\">\n                    <p class=\"faq-eyebrow\">Call us today</p>\n                    <span aria-hidden=\"true\">03</span>\n                </div>\n                <div>\n                    <h2>Call us Today for Transportation of items in Regina, SK</h2>\n                    <p>We at Galaxy Movers Regina have great hands on experience when it comes to transportation of items in Regina, SK. In addition, we are completely licensed, trained and insured which ideally means we are capable to move all kinds of items. Once you get in touch with us, then we would work closely with you and provide you with upfront and custom quote based on the number of items as well as destination where you wish to transport. So, get in touch with us today and we would be happy to help you out.</p>\n                    <a class=\"faq-button faq-button--solid\" href=\"/contact-us/\">Contact Us <span aria-hidden=\"true\">↗</span></a>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"provided-content-section\">\n        <div class=\"provided-content-container\">\n            <div class=\"provided-content-intro\">\n                <h2>Struggling With Heavy Machinery Transport? Our Experts Turn It Into an Effortless One!</h2>\n                <p>Moving your heavy items from one place to another is not just a matter of trucks or trailers; in fact, it is beyond that! A strategic move and the right techniques for transporting heavy items are needed to provide you with a stress-free move. The heavy equipment requires a safe environment and careful handling to remain protected from any kind of damage during transit. Thus, we are here, the expert heavy equipment movers of Galaxy Movers Regina, ensuring you a safe and rapid move.</p>\n                <p>Whether you have been planning to move commercial equipment, including industrial appliances, bulky machinery or job-site machinery tools, we are ready to help you with a safe and secure move.</p>\n            </div>\n\n            <div class=\"provided-content-block\">\n                <h2>Moving Big Rigs? Why Is Taking Professional Help Worth It?</h2>\n                <p>Moving large and heavy machinery is not everyone's cup of tea; you need to stay compliant, ensure proper safety and move heavy equipment. This can be done thoroughly with the professionals' help, as they have a detailed and precise understanding of keeping everything managed.</p>\n                <div class=\"provided-content-grid\">\n                    <article class=\"provided-content-card\">\n                        <h3>Access to specialized tools</h3>\n                        <p>The professionals have complete access to specialized tools and equipment, including cranes and heavy-duty trailers. With such access, the lifting and hauling of your heavy equipment can be done smoothly without any interruption.</p>\n                    </article>\n                    <article class=\"provided-content-card\">\n                        <h3>Reduces safety concerns</h3>\n                        <p>Since we have been assessed using specialised tools, our approach to transporting your heavy machinery remains consistent with the purpose of preventing injuries.</p>\n                    </article>\n                    <article class=\"provided-content-card\">\n                        <h3>Compliant regulations</h3>\n                        <p>The experts have proper knowledge of the heavy fines associated with overloading weights, along with violations of basic transportation regulations, thus ensuring that a suitable weight is managed to prevent fines.</p>\n                    </article>\n                    <article class=\"provided-content-card\">\n                        <h3>Unaffected productivity</h3>\n                        <p>When it comes to your business move, we ensure the relocation of industrial equipment is completed on time. This leads to reduced downtime and unaffected productivity, which can continue right after relocating.</p>\n                    </article>\n                </div>\n            </div>\n\n            <div class=\"provided-content-block\">\n                <h3>Our Key Steps for Heavy Equipment Transportation!</h3>\n                <p>Heavy transportation depends heavily on the right planning, along with the necessary regulations.</p>\n                <div class=\"provided-content-grid\">\n                    <article class=\"provided-content-card\">\n                        <h3>Building appropriate plans!</h3>\n                        <p>Our belief is that handling heavy equipment with a proper plan before making a move can make the entire process simpler and easier.</p>\n                    </article>\n                    <article class=\"provided-content-card\">\n                        <h3>Right use of specialized tools!</h3>\n                        <p>Our precise way of handling massive loads depends on the right use of specialized tools such as forklifts, cranes and hydraulic trailers, with the aim of safe transportation.</p>\n                    </article>\n                    <article class=\"provided-content-card\">\n                        <h3>Effective securement strategy</h3>\n                        <p>After loading the heavy equipment, we make sure to use wedges to manage the stability of the wheels. Also, we use heavy-duty straps to prevent the industrial equipment from suddenly shifting during the move.</p>\n                    </article>\n                    <article class=\"provided-content-card\">\n                        <h3>Appropriate route planning!</h3>\n                        <p>This includes an analysis of the route to identify the safest route for the heavy equipment; different obstacles, such as narrow roads, are considered so that the right route planning is made for your heavy equipment transport in Regina.</p>\n                    </article>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"provided-faq-section\">\n        <div class=\"provided-faq-container\">\n            <div class=\"provided-faq-heading\">\n                <h2>Frequently Asked Questions</h2>\n            </div>\n            <div class=\"provided-faq-list\">\n                <details class=\"provided-faq-item\">\n                    <summary>What if any damage is caused during the transit of heavy transportation?</summary>\n                    <div class=\"provided-faq-answer\"><p>We are ready to compensate for that loss, as we are insured, providing you with peace of mind and ensuring that your items are safely in our care.</p></div>\n                </details>\n                <details class=\"provided-faq-item\">\n                    <summary>Does heavy machinery charge more for a move?</summary>\n                    <div class=\"provided-faq-answer\"><p>Yes, for the move of heavy industrial equipment, your charge would be higher than the light commercial move, as it apparently includes the use of specialized tools and trucks for handling processes.</p></div>\n                </details>\n                <details class=\"provided-faq-item\">\n                    <summary>What do you mean by custom quotes for heavy equipment transportation?</summary>\n                    <div class=\"provided-faq-answer\"><p>A custom quote for heavy transportation apparently means that this quote would not be like a fixed or standard moving quote, which you can discuss before beginning the moving process.</p></div>\n                </details>\n                <details class=\"provided-faq-item\">\n                    <summary>Does long-distance also affect the price of heavy equipment transportation?</summary>\n                    <div class=\"provided-faq-answer\"><p>Yes, the specific distance varies the pricing of the heavy transportation, which will be informed to you by our movers.</p></div>\n                </details>\n                <details class=\"provided-faq-item\">\n                    <summary>Do you provide storage solutions for heavy industrial machines or not?</summary>\n                    <div class=\"provided-faq-answer\"><p>We do provide storage solutions during your commercial or residential move; however, we do not provide any specific storage services for industrial equipment only.</p></div>\n                </details>\n                <details class=\"provided-faq-item\">\n                    <summary>Do you accept moving orders during weekends or not?</summary>\n                    <div class=\"provided-faq-answer\"><p>Yes, you can access our moving services even at weekends, including Saturdays and Sundays, which is a great option for commercial moves.</p></div>\n                </details>\n            </div>\n        </div>\n    </section>\n\n    <section id=\"transportation-gallery\" class=\"service-gallery transportation-gallery\">\n        <div class=\"site-container\">\n                <div class=\"media-gallery\" data-gallery=\"\">\n        <div class=\"media-gallery__toolbar\">\n            <span class=\"media-gallery__count\">27 photos</span>\n            <div class=\"media-gallery__controls\">\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-prev=\"\" aria-label=\"Previous gallery image\" disabled=\"\">←</button>\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-next=\"\" aria-label=\"Next gallery image\">→</button>\n            </div>\n        </div>\n\n        <div class=\"media-gallery__viewport\">\n            <div class=\"media-gallery__track\" data-gallery-track=\"\">\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"0\" data-gallery-src=\"/assets/images/services/commercial/image_1790595072626.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 1\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 1\">\n                        <img src=\"/assets/images/services/commercial/image_1790595072626.png\" alt=\"Galaxy Movers Regina transportation of items service photo 1\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"1\" data-gallery-src=\"/assets/images/services/commercial/image_1790595075811.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 2\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 2\">\n                        <img src=\"/assets/images/services/commercial/image_1790595075811.png\" alt=\"Galaxy Movers Regina transportation of items service photo 2\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"2\" data-gallery-src=\"/assets/images/services/commercial/image_1790595082620.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 3\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 3\">\n                        <img src=\"/assets/images/services/commercial/image_1790595082620.png\" alt=\"Galaxy Movers Regina transportation of items service photo 3\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"3\" data-gallery-src=\"/assets/images/services/commercial/image_1790595192821.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 4\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 4\">\n                        <img src=\"/assets/images/services/commercial/image_1790595192821.png\" alt=\"Galaxy Movers Regina transportation of items service photo 4\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"4\" data-gallery-src=\"/assets/images/services/commercial/image_1790595199233.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 5\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 5\">\n                        <img src=\"/assets/images/services/commercial/image_1790595199233.png\" alt=\"Galaxy Movers Regina transportation of items service photo 5\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"5\" data-gallery-src=\"/assets/images/services/commercial/image_1790595209494.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 6\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 6\">\n                        <img src=\"/assets/images/services/commercial/image_1790595209494.png\" alt=\"Galaxy Movers Regina transportation of items service photo 6\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"6\" data-gallery-src=\"/assets/images/services/commercial/image_1790595212939.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 7\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 7\">\n                        <img src=\"/assets/images/services/commercial/image_1790595212939.png\" alt=\"Galaxy Movers Regina transportation of items service photo 7\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"7\" data-gallery-src=\"/assets/images/services/commercial/image_1790595217508.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 8\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 8\">\n                        <img src=\"/assets/images/services/commercial/image_1790595217508.png\" alt=\"Galaxy Movers Regina transportation of items service photo 8\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"8\" data-gallery-src=\"/assets/images/services/commercial/image_1790595220744.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 9\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 9\">\n                        <img src=\"/assets/images/services/commercial/image_1790595220744.png\" alt=\"Galaxy Movers Regina transportation of items service photo 9\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"9\" data-gallery-src=\"/assets/images/services/commercial/image_1790595224618.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 10\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 10\">\n                        <img src=\"/assets/images/services/commercial/image_1790595224618.png\" alt=\"Galaxy Movers Regina transportation of items service photo 10\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"10\" data-gallery-src=\"/assets/images/services/commercial/image_1790595227627.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 11\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 11\">\n                        <img src=\"/assets/images/services/commercial/image_1790595227627.png\" alt=\"Galaxy Movers Regina transportation of items service photo 11\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"11\" data-gallery-src=\"/assets/images/services/commercial/image_1790595235241.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 12\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 12\">\n                        <img src=\"/assets/images/services/commercial/image_1790595235241.png\" alt=\"Galaxy Movers Regina transportation of items service photo 12\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"12\" data-gallery-src=\"/assets/images/services/commercial/image_1790595238365.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 13\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 13\">\n                        <img src=\"/assets/images/services/commercial/image_1790595238365.png\" alt=\"Galaxy Movers Regina transportation of items service photo 13\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"13\" data-gallery-src=\"/assets/images/services/commercial/image_1790595257909.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 14\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 14\">\n                        <img src=\"/assets/images/services/commercial/image_1790595257909.png\" alt=\"Galaxy Movers Regina transportation of items service photo 14\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"14\" data-gallery-src=\"/assets/images/services/commercial/image_1790595262014.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 15\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 15\">\n                        <img src=\"/assets/images/services/commercial/image_1790595262014.png\" alt=\"Galaxy Movers Regina transportation of items service photo 15\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"15\" data-gallery-src=\"/assets/images/services/commercial/image_1790595271378.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 16\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 16\">\n                        <img src=\"/assets/images/services/commercial/image_1790595271378.png\" alt=\"Galaxy Movers Regina transportation of items service photo 16\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"16\" data-gallery-src=\"/assets/images/services/commercial/image_1790595280260.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 17\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 17\">\n                        <img src=\"/assets/images/services/commercial/image_1790595280260.png\" alt=\"Galaxy Movers Regina transportation of items service photo 17\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"17\" data-gallery-src=\"/assets/images/services/commercial/image_1790595288279.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 18\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 18\">\n                        <img src=\"/assets/images/services/commercial/image_1790595288279.png\" alt=\"Galaxy Movers Regina transportation of items service photo 18\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"18\" data-gallery-src=\"/assets/images/services/commercial/image_1790595291977.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 19\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 19\">\n                        <img src=\"/assets/images/services/commercial/image_1790595291977.png\" alt=\"Galaxy Movers Regina transportation of items service photo 19\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"19\" data-gallery-src=\"/assets/images/services/commercial/image_1790595296436.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 20\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 20\">\n                        <img src=\"/assets/images/services/commercial/image_1790595296436.png\" alt=\"Galaxy Movers Regina transportation of items service photo 20\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"20\" data-gallery-src=\"/assets/images/services/commercial/image_1790595333002.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 21\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 21\">\n                        <img src=\"/assets/images/services/commercial/image_1790595333002.png\" alt=\"Galaxy Movers Regina transportation of items service photo 21\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"21\" data-gallery-src=\"/assets/images/services/commercial/image_1790595338665.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 22\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 22\">\n                        <img src=\"/assets/images/services/commercial/image_1790595338665.png\" alt=\"Galaxy Movers Regina transportation of items service photo 22\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"22\" data-gallery-src=\"/assets/images/services/commercial/image_1790595349134.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 23\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 23\">\n                        <img src=\"/assets/images/services/commercial/image_1790595349134.png\" alt=\"Galaxy Movers Regina transportation of items service photo 23\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"23\" data-gallery-src=\"/assets/images/services/commercial/image_1790595352631.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 24\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 24\">\n                        <img src=\"/assets/images/services/commercial/image_1790595352631.png\" alt=\"Galaxy Movers Regina transportation of items service photo 24\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"24\" data-gallery-src=\"/assets/images/services/commercial/image_1790595361342.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 25\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 25\">\n                        <img src=\"/assets/images/services/commercial/image_1790595361342.png\" alt=\"Galaxy Movers Regina transportation of items service photo 25\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"25\" data-gallery-src=\"/assets/images/services/commercial/image_1790595365797.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 26\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 26\">\n                        <img src=\"/assets/images/services/commercial/image_1790595365797.png\" alt=\"Galaxy Movers Regina transportation of items service photo 26\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"26\" data-gallery-src=\"/assets/images/services/commercial/image_1790595368950.png\" data-gallery-alt=\"Galaxy Movers Regina transportation of items service photo 27\" aria-label=\"Open Galaxy Movers Regina transportation of items service photo 27\">\n                        <img src=\"/assets/images/services/commercial/image_1790595368950.png\" alt=\"Galaxy Movers Regina transportation of items service photo 27\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                            </div>\n        </div>\n\n        <div class=\"media-gallery__hint\">Click any image to view it full screen</div>\n\n        <div class=\"media-lightbox\" data-gallery-lightbox=\"\" hidden=\"\">\n            <div class=\"media-lightbox__backdrop\" data-gallery-close=\"\"></div>\n            <div class=\"media-lightbox__dialog\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Commercial moving image viewer\">\n                <button class=\"media-lightbox__close\" type=\"button\" data-gallery-close=\"\" aria-label=\"Close image viewer\">×</button>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--prev\" type=\"button\" data-gallery-lightbox-prev=\"\" aria-label=\"Previous image\">←</button>\n                <figure class=\"media-lightbox__figure\">\n                    <img data-gallery-lightbox-image=\"\" src=\"\" alt=\"\">\n                    <figcaption data-gallery-lightbox-caption=\"\"></figcaption>\n                </figure>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--next\" type=\"button\" data-gallery-lightbox-next=\"\" aria-label=\"Next image\">→</button>\n            </div>\n        </div>\n    </div>\n        </div>\n    </section>"
+}

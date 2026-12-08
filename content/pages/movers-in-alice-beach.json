@@ -1,0 +1,583 @@
+{
+  "url": "https://galaxymoversregina.ca/movers-in-alice-beach/",
+  "requestedUrl": "https://galaxymoversregina.ca/movers-in-alice-beach/",
+  "route": "/movers-in-alice-beach",
+  "slug": "movers-in-alice-beach",
+  "pageType": "location",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/movers-in-alice-beach/index.html",
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://galaxymoversregina.ca/movers-in-alice-beach/",
+    "lastmod": "2026-11-30",
+    "changefreq": "monthly",
+    "priority": "0.75"
+  },
+  "seo": {
+    "title": "Best Movers in Alice Beach | Affordable Moving Company",
+    "metaDescription": "Moving in Alice Beach? Get reliable residential and commercial moving from Galaxy Movers, with careful packing, secure transport, and flexible service.",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/movers-in-alice-beach/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "Best Movers in Alice Beach | Affordable Moving Company",
+      "og:description": "Moving in Alice Beach? Get reliable residential and commercial moving from Galaxy Movers, with careful packing, secure transport, and flexible service.",
+      "og:url": "https://galaxymoversregina.ca/movers-in-alice-beach/",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Moving in Alice Beach? Get reliable residential and commercial moving from Galaxy Movers, with careful packing, secure transport, and flexible service."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Best Movers in Alice Beach | Affordable Moving Company"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Moving in Alice Beach? Get reliable residential and commercial moving from Galaxy Movers, with careful packing, secure transport, and flexible service."
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/movers-in-alice-beach/"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "Make Moving Less Hectic in Winter With Professional Guidance and Services Your Trusted Cold-Weather Relocation Team"
+    ],
+    "h2": [
+      "Stress-Free Winter Moving Guidance",
+      "Essential Tips to Make Winter Relocations Less Hectic",
+      "Advanced Winter Protection & Expert Logistics",
+      "Frequently Asked Questions",
+      "Ready for a Convenient Winter Move in Alice Beach?",
+      "Our Recent Work"
+    ],
+    "h3": [
+      "Choose Your Date Wisely",
+      "Prepare Your Home Pathways",
+      "Winter-Conditon Packing",
+      "Professional Winter Movers",
+      "Flexible Contingency Planning",
+      "How can I protect items from cold and moisture?",
+      "How should I handle a severe snowstorm during a move?"
+    ],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 437,
+  "faqs": [
+    {
+      "question": "How can I protect items from cold and moisture?",
+      "answer": "Use insulating and waterproofing packing materials such as plastic beans instead of cardboard, wrap furniture in plastic shrink wrap, and seal boxes with industrial tape."
+    },
+    {
+      "question": "How should I handle a severe snowstorm during a move?",
+      "answer": "Plan ahead of time to keep your schedule flexible for date changes, and always prioritize safety over strict adherence to original timetables."
+    }
+  ],
+  "forms": [],
+  "media": [
+    {
+      "src": "../assets/images/locations/Senior-Moving-Regina.jpg",
+      "localPublicPath": "/assets/images/locations/Senior-Moving-Regina.jpg",
+      "alt": "Galaxy Movers Professional Services",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-alice-beach/local-movers-alice-beach-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-alice-beach/local-movers-alice-beach-galaxy-movers.jpeg",
+      "alt": "Local Movers Alice Beach",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-alice-beach/long-distance-moving-and-packing-alice-beach-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-alice-beach/long-distance-moving-and-packing-alice-beach-galaxy-movers.jpeg",
+      "alt": "Long Distance Moving And Packing Alice Beach",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-alice-beach/movers-in-alice-beach-galaxy-movers (1).jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-alice-beach/movers-in-alice-beach-galaxy-movers (1).jpeg",
+      "alt": "Movers In Alice Beach  (1)",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-alice-beach/movers-in-alice-beach-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-alice-beach/movers-in-alice-beach-galaxy-movers.jpeg",
+      "alt": "Movers In Alice Beach",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-alice-beach/moving-company-alice-beach-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-alice-beach/moving-company-alice-beach-galaxy-movers.jpeg",
+      "alt": "Moving Company Alice Beach",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-alice-beach/packing-and-moving-services-alice-beach-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-alice-beach/packing-and-moving-services-alice-beach-galaxy-movers.jpeg",
+      "alt": "Packing And Moving Services Alice Beach",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-alice-beach/professional-moving-services-alice-beach-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-alice-beach/professional-moving-services-alice-beach-galaxy-movers.jpeg",
+      "alt": "Professional Moving Services Alice Beach",
+      "width": null,
+      "height": null,
+      "className": null
+    }
+  ],
+  "links": {
+    "internal": [],
+    "external": [],
+    "tel": [],
+    "mailto": [
+      "mailto:info@galaxymoversregina.ca"
+    ]
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5",
+      "../assets/css/alice-beach.css"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Make Moving Less Hectic in Winter With Professional Guidance and Services Your Trusted Cold-Weather Relocation Team"
+        }
+      ],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Movers in Alice Beach Make Moving Less Hectic in Winter With Professional Guidance and Services Your Trusted Cold-Weather Relocation Team Expert strategies, safe winter transit, and professional handling to protect your belongings from harsh weather conditions. A"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Stress-Free Winter Moving Guidance"
+        }
+      ],
+      "paragraphs": [
+        "Moving in winter comes with unique setbacks. Changes in weather can make travel difficult, fragile items are more prone to cold damage, and snow-blocked roads can lengthen transit times. Successfully relocating during winter requires choosing your dates wisely, preparing your home pathways, and engaging experienced professionals.",
+        "Jagminder Bhangu and his expert team are well-trained to handle various items in different types of winter conditions, ensuring a convenient and transparent moving experience from start to finish."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "../assets/images/locations/Senior-Moving-Regina.jpg",
+          "localPublicPath": "/assets/images/locations/Senior-Moving-Regina.jpg",
+          "alt": "Galaxy Movers Professional Services",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "Galaxy Movers Alice Beach Stress-Free Winter Moving Guidance Moving in winter comes with unique setbacks. Changes in weather can make travel difficult, fragile items are more prone to cold damage, and snow-blocked roads can lengthen transit times. Successfully relocating during winter requires choosing your dates wisely, preparing your home pathways, and engaging experienced professionals. Jagminder Bhangu and his expert team are well-trained to handle various items in different types of winter conditions, ensuring a convenient and transparent moving experience from start to finish."
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Essential Tips to Make Winter Relocations Less Hectic"
+        },
+        {
+          "level": "h3",
+          "text": "Choose Your Date Wisely"
+        },
+        {
+          "level": "h3",
+          "text": "Prepare Your Home Pathways"
+        }
+      ],
+      "paragraphs": [
+        "Cautions and proactive planning ahead of time ensure your moving schedule remains flexible and secure against weather disruptions.",
+        "Keep a close eye on weather forecasts and ensure your moving dates are flexible. Rescheduling avoids severe storms and treacherous road conditions, preventing accidents and cargo damage.",
+        "Clear snow and ice from walkways and parking spaces prior to moving day. Lay down tarps or old rugs to protect floors from snow and mud while preventing slips and falls."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Essential Tips to Make Winter Relocations Less Hectic Cautions and proactive planning ahead of time ensure your moving schedule remains flexible and secure against weather disruptions. Choose Your Date Wisely Keep a close eye on weather forecasts and ensure your moving dates are flexible. Rescheduling avoids severe storms and treacherous road conditions, preventing accidents and cargo damage. Prepare Your Home Pathways Clear snow and ice from walkways and parking spaces prior to moving day. Lay down tarps or old rugs to protect floors from snow and mud while preventing slips and falls."
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Advanced Winter Protection & Expert Logistics"
+        },
+        {
+          "level": "h3",
+          "text": "Winter-Conditon Packing"
+        },
+        {
+          "level": "h3",
+          "text": "Professional Winter Movers"
+        },
+        {
+          "level": "h3",
+          "text": "Flexible Contingency Planning"
+        }
+      ],
+      "paragraphs": [
+        "Safeguard fragile goods, glassware, and electronics against extreme cold contraction and brittleness.",
+        "Use extra padding, insulating packing materials, plastic beans instead of cardboard, and waterproof shrink wrap to shield items from moisture and freezing temperatures.",
+        "Avoid winter moving burdens by hiring trained professionals who manage heavy lifting, logistics, and secure transport while you focus on other tasks.",
+        "Expect minor weather delays and bumpy roads with an open schedule, backed by Jagminder Bhangu and his dedicated team for a seamless move."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Advanced Winter Protection & Expert Logistics Safeguard fragile goods, glassware, and electronics against extreme cold contraction and brittleness. Winter-Conditon Packing Use extra padding, insulating packing materials, plastic beans instead of cardboard, and waterproof shrink wrap to shield items from moisture and freezing temperatures. Professional Winter Movers Avoid winter moving burdens by hiring trained professionals who manage heavy lifting, logistics, and secure transport while you focus on other tasks. Flexible Contingency Planning Expect minor weather delays and bumpy roads with an open schedule, backed by Jagminder Bhangu and his dedicated team for a seamless move."
+    },
+    {
+      "index": 4,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": "h3",
+          "text": "How can I protect items from cold and moisture?"
+        },
+        {
+          "level": "h3",
+          "text": "How should I handle a severe snowstorm during a move?"
+        },
+        {
+          "level": "h2",
+          "text": "Ready for a Convenient Winter Move in Alice Beach?"
+        }
+      ],
+      "paragraphs": [
+        "Quick answers to common questions about moving in Alice Beach during winter.",
+        "Use insulating and waterproofing packing materials such as plastic beans instead of cardboard, wrap furniture in plastic shrink wrap, and seal boxes with industrial tape.",
+        "Plan ahead of time to keep your schedule flexible for date changes, and always prioritize safety over strict adherence to original timetables.",
+        "Contact Jagminder Bhangu and his expert team today to request your free quote!"
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [
+        {
+          "question": "How can I protect items from cold and moisture?",
+          "answer": "Use insulating and waterproofing packing materials such as plastic beans instead of cardboard, wrap furniture in plastic shrink wrap, and seal boxes with industrial tape."
+        },
+        {
+          "question": "How should I handle a severe snowstorm during a move?",
+          "answer": "Plan ahead of time to keep your schedule flexible for date changes, and always prioritize safety over strict adherence to original timetables."
+        }
+      ],
+      "textContent": "Frequently Asked Questions Quick answers to common questions about moving in Alice Beach during winter. How can I protect items from cold and moisture? Use insulating and waterproofing packing materials such as plastic beans instead of cardboard, wrap furniture in plastic shrink wrap, and seal boxes with industrial tape. How should I handle a severe snowstorm during a move? Plan ahead of time to keep your schedule flexible for date changes, and always prioritize safety over strict adherence to original timetables. Ready for a Convenient Winter Move in Alice Beach? Contact Jagminder Bhangu and his expert team today to request your free quote! Contact Us Today"
+    },
+    {
+      "index": 5,
+      "tag": "section",
+      "id": null,
+      "className": "service-gallery",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Our Recent Work"
+        }
+      ],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "/assets/images/locations/movers-in-alice-beach/local-movers-alice-beach-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-alice-beach/local-movers-alice-beach-galaxy-movers.jpeg",
+          "alt": "Local Movers Alice Beach",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-alice-beach/long-distance-moving-and-packing-alice-beach-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-alice-beach/long-distance-moving-and-packing-alice-beach-galaxy-movers.jpeg",
+          "alt": "Long Distance Moving And Packing Alice Beach",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-alice-beach/movers-in-alice-beach-galaxy-movers (1).jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-alice-beach/movers-in-alice-beach-galaxy-movers (1).jpeg",
+          "alt": "Movers In Alice Beach  (1)",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-alice-beach/movers-in-alice-beach-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-alice-beach/movers-in-alice-beach-galaxy-movers.jpeg",
+          "alt": "Movers In Alice Beach",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-alice-beach/moving-company-alice-beach-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-alice-beach/moving-company-alice-beach-galaxy-movers.jpeg",
+          "alt": "Moving Company Alice Beach",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-alice-beach/packing-and-moving-services-alice-beach-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-alice-beach/packing-and-moving-services-alice-beach-galaxy-movers.jpeg",
+          "alt": "Packing And Moving Services Alice Beach",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-alice-beach/professional-moving-services-alice-beach-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-alice-beach/professional-moving-services-alice-beach-galaxy-movers.jpeg",
+          "alt": "Professional Moving Services Alice Beach",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "Our Recent Work 7 photos ← → ↗ ↗ ↗ ↗ ↗ ↗ ↗ Click any image to view it full screen × ← →"
+    }
+  ],
+  "mainHtml": "<!-- Hero Section -->\n    <section class=\"hero\">\n        <div class=\"container\">\n            <div class=\"hero-content\">\n                <div class=\"hero-text-area\">\n                    <span class=\"hero-subtitle\">Movers in Alice Beach</span>\n                    <h1>\n                        Make Moving Less Hectic in Winter With Professional Guidance and Services\n                        <span class=\"highlight-text\">Your Trusted Cold-Weather Relocation Team</span>\n                    </h1>\n                    <div class=\"hero-footer-text\">Expert strategies, safe winter transit, and professional handling to protect your belongings from harsh weather conditions.</div>\n                </div>\n                <div class=\"hero-badge-wrapper\">\n                    <div class=\"hero-badge-circle\">\n                        <span class=\"hero-badge-letter\">A</span>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Overview Section -->\n    <section class=\"section-padding\">\n        <div class=\"container\">\n            <div class=\"intro-grid\">\n                <div>\n                    <span style=\"font-family: 'DM Sans', sans-serif; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--primary); display: block; margin-bottom: 0.5rem;\">Galaxy Movers Alice Beach</span>\n                    <h2 style=\"font-size: 2.8rem; margin-top: 0.5rem;\">Stress-Free Winter Moving Guidance</h2>\n                    <p style=\"color: var(--muted); font-size: 1.05rem; margin-bottom: 1.5rem;\">Moving in winter comes with unique setbacks. Changes in weather can make travel difficult, fragile items are more prone to cold damage, and snow-blocked roads can lengthen transit times. Successfully relocating during winter requires choosing your dates wisely, preparing your home pathways, and engaging experienced professionals.</p>\n                    <p style=\"color: var(--muted); font-size: 1.05rem; margin: 0;\">Jagminder Bhangu and his expert team are well-trained to handle various items in different types of winter conditions, ensuring a convenient and transparent moving experience from start to finish.</p>\n                </div>\n                <div>\n                    <img src=\"../assets/images/locations/Senior-Moving-Regina.jpg\" alt=\"Galaxy Movers Professional Services\" style=\"width: 100%; box-shadow: 0 15px 35px rgba(0,0,0,0.08); border: 1px solid var(--border);\">\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Redesigned Section 1: Winter Moving Tips Grid -->\n    <section class=\"section-padding\" style=\"background-color: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Essential Tips to Make Winter Relocations Less Hectic</h2>\n                <p>Cautions and proactive planning ahead of time ensure your moving schedule remains flexible and secure against weather disruptions.</p>\n            </div>\n\n            <div class=\"alicebeach-tips-grid\">\n                <div class=\"alicebeach-tip-card\">\n                    <h3>Choose Your Date Wisely</h3>\n                    <p>Keep a close eye on weather forecasts and ensure your moving dates are flexible. Rescheduling avoids severe storms and treacherous road conditions, preventing accidents and cargo damage.</p>\n                </div>\n                <div class=\"alicebeach-tip-card\">\n                    <h3>Prepare Your Home Pathways</h3>\n                    <p>Clear snow and ice from walkways and parking spaces prior to moving day. Lay down tarps or old rugs to protect floors from snow and mud while preventing slips and falls.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Redesigned Section 2: Winter Preparation & Professional Handling Bento Grid -->\n    <section class=\"section-padding\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Advanced Winter Protection &amp; Expert Logistics</h2>\n                <p>Safeguard fragile goods, glassware, and electronics against extreme cold contraction and brittleness.</p>\n            </div>\n\n            <div class=\"alicebeach-bento-grid\">\n                <div class=\"alicebeach-bento-card\">\n                    <h3>Winter-Conditon Packing</h3>\n                    <p>Use extra padding, insulating packing materials, plastic beans instead of cardboard, and waterproof shrink wrap to shield items from moisture and freezing temperatures.</p>\n                </div>\n                <div class=\"alicebeach-bento-card\">\n                    <h3>Professional Winter Movers</h3>\n                    <p>Avoid winter moving burdens by hiring trained professionals who manage heavy lifting, logistics, and secure transport while you focus on other tasks.</p>\n                </div>\n                <div class=\"alicebeach-bento-card\">\n                    <h3>Flexible Contingency Planning</h3>\n                    <p>Expect minor weather delays and bumpy roads with an open schedule, backed by Jagminder Bhangu and his dedicated team for a seamless move.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Frequently Asked Questions -->\n    <section class=\"section-padding\" style=\"background-color: var(--surface); border-top: 1px solid var(--border);\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Frequently Asked Questions</h2>\n                <p>Quick answers to common questions about moving in Alice Beach during winter.</p>\n            </div>\n\n            <div class=\"faq-grid\">\n                <div class=\"faq-card\">\n                    <h3>How can I protect items from cold and moisture?</h3>\n                    <p>Use insulating and waterproofing packing materials such as plastic beans instead of cardboard, wrap furniture in plastic shrink wrap, and seal boxes with industrial tape.</p>\n                </div>\n                <div class=\"faq-card\">\n                    <h3>How should I handle a severe snowstorm during a move?</h3>\n                    <p>Plan ahead of time to keep your schedule flexible for date changes, and always prioritize safety over strict adherence to original timetables.</p>\n                </div>\n            </div>\n\n            <!-- CTA Banner -->\n            <div class=\"cta-banner\" id=\"contact\">\n                <div>\n                    <h2>Ready for a Convenient Winter Move in Alice Beach?</h2>\n                    <p>Contact Jagminder Bhangu and his expert team today to request your free quote!</p>\n                </div>\n                <a href=\"mailto:info@galaxymoversregina.ca\" class=\"btn-primary\" style=\"background: #FFFFFF; color: var(--heading);\">Contact Us Today</a>\n            </div>\n        </div>\n    </section>\n\n\n\n\n\n<section class=\"service-gallery\" style=\"padding-top: 10px; margin-top: 0px;\">\n    <div class=\"site-container\">\n\n        <div class=\"service-gallery__heading\" style=\"margin-top: 0;\">\n            <div>\n               \n                <h2>Our Recent Work</h2>\n            </div>\n        </div>\n\n            <div class=\"media-gallery\" data-gallery=\"\">\n        <div class=\"media-gallery__toolbar\">\n            <span class=\"media-gallery__count\">7 photos</span>\n            <div class=\"media-gallery__controls\">\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-prev=\"\" aria-label=\"Previous gallery image\" disabled=\"\">←</button>\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-next=\"\" aria-label=\"Next gallery image\">→</button>\n            </div>\n        </div>\n\n        <div class=\"media-gallery__viewport\">\n            <div class=\"media-gallery__track\" data-gallery-track=\"\">\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"0\" data-gallery-src=\"/assets/images/locations/movers-in-alice-beach/local-movers-alice-beach-galaxy-movers.jpeg\" data-gallery-alt=\"Local Movers Alice Beach\" aria-label=\"Open Local Movers Alice Beach\">\n                        <img src=\"/assets/images/locations/movers-in-alice-beach/local-movers-alice-beach-galaxy-movers.jpeg\" alt=\"Local Movers Alice Beach\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"1\" data-gallery-src=\"/assets/images/locations/movers-in-alice-beach/long-distance-moving-and-packing-alice-beach-galaxy-movers.jpeg\" data-gallery-alt=\"Long Distance Moving And Packing Alice Beach\" aria-label=\"Open Long Distance Moving And Packing Alice Beach\">\n                        <img src=\"/assets/images/locations/movers-in-alice-beach/long-distance-moving-and-packing-alice-beach-galaxy-movers.jpeg\" alt=\"Long Distance Moving And Packing Alice Beach\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"2\" data-gallery-src=\"/assets/images/locations/movers-in-alice-beach/movers-in-alice-beach-galaxy-movers (1).jpeg\" data-gallery-alt=\"Movers In Alice Beach  (1)\" aria-label=\"Open Movers In Alice Beach  (1)\">\n                        <img src=\"/assets/images/locations/movers-in-alice-beach/movers-in-alice-beach-galaxy-movers (1).jpeg\" alt=\"Movers In Alice Beach  (1)\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"3\" data-gallery-src=\"/assets/images/locations/movers-in-alice-beach/movers-in-alice-beach-galaxy-movers.jpeg\" data-gallery-alt=\"Movers In Alice Beach\" aria-label=\"Open Movers In Alice Beach\">\n                        <img src=\"/assets/images/locations/movers-in-alice-beach/movers-in-alice-beach-galaxy-movers.jpeg\" alt=\"Movers In Alice Beach\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"4\" data-gallery-src=\"/assets/images/locations/movers-in-alice-beach/moving-company-alice-beach-galaxy-movers.jpeg\" data-gallery-alt=\"Moving Company Alice Beach\" aria-label=\"Open Moving Company Alice Beach\">\n                        <img src=\"/assets/images/locations/movers-in-alice-beach/moving-company-alice-beach-galaxy-movers.jpeg\" alt=\"Moving Company Alice Beach\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"5\" data-gallery-src=\"/assets/images/locations/movers-in-alice-beach/packing-and-moving-services-alice-beach-galaxy-movers.jpeg\" data-gallery-alt=\"Packing And Moving Services Alice Beach\" aria-label=\"Open Packing And Moving Services Alice Beach\">\n                        <img src=\"/assets/images/locations/movers-in-alice-beach/packing-and-moving-services-alice-beach-galaxy-movers.jpeg\" alt=\"Packing And Moving Services Alice Beach\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"6\" data-gallery-src=\"/assets/images/locations/movers-in-alice-beach/professional-moving-services-alice-beach-galaxy-movers.jpeg\" data-gallery-alt=\"Professional Moving Services Alice Beach\" aria-label=\"Open Professional Moving Services Alice Beach\">\n                        <img src=\"/assets/images/locations/movers-in-alice-beach/professional-moving-services-alice-beach-galaxy-movers.jpeg\" alt=\"Professional Moving Services Alice Beach\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                            </div>\n        </div>\n\n        <div class=\"media-gallery__hint\">Click any image to view it full screen</div>\n\n        <div class=\"media-lightbox\" data-gallery-lightbox=\"\" hidden=\"\">\n            <div class=\"media-lightbox__backdrop\" data-gallery-close=\"\"></div>\n            <div class=\"media-lightbox__dialog\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Commercial moving image viewer\">\n                <button class=\"media-lightbox__close\" type=\"button\" data-gallery-close=\"\" aria-label=\"Close image viewer\">×</button>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--prev\" type=\"button\" data-gallery-lightbox-prev=\"\" aria-label=\"Previous image\">←</button>\n                <figure class=\"media-lightbox__figure\">\n                    <img data-gallery-lightbox-image=\"\" src=\"\" alt=\"\">\n                    <figcaption data-gallery-lightbox-caption=\"\"></figcaption>\n                </figure>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--next\" type=\"button\" data-gallery-lightbox-next=\"\" aria-label=\"Next image\">→</button>\n            </div>\n        </div>\n    </div>\n\n    </div>\n</section>"
+}

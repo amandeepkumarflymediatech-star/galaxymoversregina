@@ -1,0 +1,671 @@
+{
+  "url": "https://galaxymoversregina.ca/blog/?category=Moving+Tips",
+  "requestedUrl": "https://galaxymoversregina.ca/blog/?category=Moving+Tips",
+  "route": "/blog?category=Moving+Tips",
+  "slug": "blog__category-moving-tips",
+  "pageType": "blog-category",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/blog__category_Moving_Tips/index.html",
+  "inSitemap": false,
+  "sitemap": null,
+  "seo": {
+    "title": "Blog | Your Ultimate Moving Guide - Galaxy Movers",
+    "metaDescription": "Visit the Galaxy Movers blog for helpful moving tips, packing solutions, and step-by-step guides to make your relocation seamless.",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/blog/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "Blog | Your Ultimate Moving Guide - Galaxy Movers",
+      "og:description": "Visit the Galaxy Movers blog for helpful moving tips, packing solutions, and step-by-step guides to make your relocation seamless.",
+      "og:url": "https://galaxymoversregina.ca/blog/?category=Moving+Tips",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Visit the Galaxy Movers blog for helpful moving tips, packing solutions, and step-by-step guides to make your relocation seamless."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Blog | Your Ultimate Moving Guide - Galaxy Movers"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Visit the Galaxy Movers blog for helpful moving tips, packing solutions, and step-by-step guides to make your relocation seamless."
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/blog/?category=Moving+Tips"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "Moving Insights & Expert Advice"
+    ],
+    "h2": [
+      "Moving From Regina To Calgary: Safety Tips You Need To Know For Moving Heavy Machinery",
+      "Pre-Move Floor Plan & Furniture Measurement For Senior Moving: Will Your Furniture Actually Fit?",
+      "How to move heavy items with ease?",
+      "Student Moving In Regina: Everything You Need For A Dorm Or Apartment",
+      "Moving From Regina to Winnipeg: What Changes in the Plan?",
+      "What Do Long-Distance Movers Charge For A Move To Regina? Let’s Find Out!",
+      "Top 10 Trusted Regina Movers",
+      "Are You Looking For Reliable Packers And Movers? Read Out To Find About Them",
+      "Stressed About Your Move? Use This Effective Moving Checklist",
+      "Moving From Regina To Edmonton? Here’s What You Need To Update In Your Moving Strategy",
+      "How To Prepare For The Long-Distance Move From Regina to Calgary?",
+      "Are You Planning On Hiring Professional Movers? Here Are Some Questions You Can Ask To Ensure A Smooth Move",
+      "What Is The Secret Behind The Stress-Free Relocation By The Professional Movers?",
+      "Wondering What’s Included In Professional Moving Services? Read To Know",
+      "What Is The Procedure To Book Professional Movers In Regina?"
+    ],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 826,
+  "faqs": [],
+  "forms": [
+    {
+      "id": null,
+      "className": "blog-search-box",
+      "action": "/blog/",
+      "method": "GET",
+      "submitText": "Search",
+      "hiddenFields": {
+        "category": "Moving Tips"
+      },
+      "fields": [
+        {
+          "name": "q",
+          "id": null,
+          "type": "text",
+          "label": null,
+          "placeholder": "Search moving guides...",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "src": "/assets/images/blog/1794489536-305c01285ff3.png",
+      "localPublicPath": "/assets/images/blog/1794489536-305c01285ff3.png",
+      "alt": "Moving From Regina To Calgary: Safety Tips You Need To Know For Moving Heavy Machinery",
+      "width": null,
+      "height": null,
+      "className": "blog-card__image"
+    },
+    {
+      "src": "/assets/images/blog/1794312589-ffee03469221.png",
+      "localPublicPath": "/assets/images/blog/1794312589-ffee03469221.png",
+      "alt": "Pre-Move Floor Plan & Furniture Measurement For Senior Moving: Will Your Furniture Actually Fit?",
+      "width": null,
+      "height": null,
+      "className": "blog-card__image"
+    },
+    {
+      "src": "/assets/images/blog/1793615384-5fb68b7e936b.png",
+      "localPublicPath": "/assets/images/blog/1793615384-5fb68b7e936b.png",
+      "alt": "How to move heavy items with ease?",
+      "width": null,
+      "height": null,
+      "className": "blog-card__image"
+    },
+    {
+      "src": "/assets/images/blog/1792217620-339dd0b48477.png",
+      "localPublicPath": "/assets/images/blog/1792217620-339dd0b48477.png",
+      "alt": "Student Moving In Regina: Everything You Need For A Dorm Or Apartment",
+      "width": null,
+      "height": null,
+      "className": "blog-card__image"
+    },
+    {
+      "src": "/assets/images/blog/1792217094-f49603bb04ce.png",
+      "localPublicPath": "/assets/images/blog/1792217094-f49603bb04ce.png",
+      "alt": "Moving From Regina to Winnipeg: What Changes in the Plan?",
+      "width": null,
+      "height": null,
+      "className": "blog-card__image"
+    },
+    {
+      "src": "/assets/images/blog/1790760648-9c0fa7de67e3.jpg",
+      "localPublicPath": "/assets/images/blog/1790760648-9c0fa7de67e3.jpg",
+      "alt": "What Do Long-Distance Movers Charge For A Move To Regina? Let’s Find Out!",
+      "width": null,
+      "height": null,
+      "className": "blog-card__image"
+    },
+    {
+      "src": "/assets/images/blog/1790760506-fa1733cca807.jpg",
+      "localPublicPath": "/assets/images/blog/1790760506-fa1733cca807.jpg",
+      "alt": "Top 10 Trusted Regina Movers",
+      "width": null,
+      "height": null,
+      "className": "blog-card__image"
+    },
+    {
+      "src": "/assets/images/blog/1790760204-767be529a51b.jpg",
+      "localPublicPath": "/assets/images/blog/1790760204-767be529a51b.jpg",
+      "alt": "Are You Looking For Reliable Packers And Movers? Read Out To Find About Them",
+      "width": null,
+      "height": null,
+      "className": "blog-card__image"
+    },
+    {
+      "src": "/assets/images/blog/1790760145-e0899dfc6376.jpg",
+      "localPublicPath": "/assets/images/blog/1790760145-e0899dfc6376.jpg",
+      "alt": "Stressed About Your Move? Use This Effective Moving Checklist",
+      "width": null,
+      "height": null,
+      "className": "blog-card__image"
+    },
+    {
+      "src": "/assets/images/blog/1790760087-8390106fa626.png",
+      "localPublicPath": "/assets/images/blog/1790760087-8390106fa626.png",
+      "alt": "Moving From Regina To Edmonton? Here’s What You Need To Update In Your Moving Strategy",
+      "width": null,
+      "height": null,
+      "className": "blog-card__image"
+    },
+    {
+      "src": "/assets/images/blog/1790759976-9ddd710d8ba5.png",
+      "localPublicPath": "/assets/images/blog/1790759976-9ddd710d8ba5.png",
+      "alt": "How To Prepare For The Long-Distance Move From Regina to Calgary?",
+      "width": null,
+      "height": null,
+      "className": "blog-card__image"
+    },
+    {
+      "src": "/assets/images/blog/1790761101-bdf191bbad66.jpg",
+      "localPublicPath": "/assets/images/blog/1790761101-bdf191bbad66.jpg",
+      "alt": "Are You Planning On Hiring Professional Movers? Here Are Some Questions You Can Ask To Ensure A Smooth Move",
+      "width": null,
+      "height": null,
+      "className": "blog-card__image"
+    },
+    {
+      "src": "/assets/images/blog/1790762132-07c79118173d.jpg",
+      "localPublicPath": "/assets/images/blog/1790762132-07c79118173d.jpg",
+      "alt": "What Is The Secret Behind The Stress-Free Relocation By The Professional Movers?",
+      "width": null,
+      "height": null,
+      "className": "blog-card__image"
+    },
+    {
+      "src": "/assets/images/blog/1790762229-82cc74cf497f.jpg",
+      "localPublicPath": "/assets/images/blog/1790762229-82cc74cf497f.jpg",
+      "alt": "Wondering What’s Included In Professional Moving Services? Read To Know",
+      "width": null,
+      "height": null,
+      "className": "blog-card__image"
+    },
+    {
+      "src": "/assets/images/blog/1790762290-f9b10fa15ca6.jpg",
+      "localPublicPath": "/assets/images/blog/1790762290-f9b10fa15ca6.jpg",
+      "alt": "What Is The Procedure To Book Professional Movers In Regina?",
+      "width": null,
+      "height": null,
+      "className": "blog-card__image"
+    }
+  ],
+  "links": {
+    "internal": [
+      "/blog/",
+      "/blog/?category=Commercial+Relocation",
+      "/blog/?category=Junk+Removal",
+      "/blog/?category=Long+Distance+Moving",
+      "/blog/?category=Moving+Tips",
+      "/blog/?category=Packing+%26+Specialty+Moving",
+      "/blog/?category=Residential+Moving",
+      "/moving-from-regina-to-calgary-safety-tips-you-need-to-know-for-moving-heavy-machinery",
+      "/pre-move-floor-plan-furniture-measurement-for-senior-moving-will-your-furniture-actually-fit",
+      "/how-to-move-heavy-items-with-ease",
+      "/student-moving-in-regina-everything-you-need-for-a-dorm-or-apartment",
+      "/moving-from-regina-to-winnipeg-what-changes-in-the-plan",
+      "/what-do-long-distance-movers-charge-for-a-move-to-regina-lets-find-out",
+      "/top-10-trusted-regina-movers",
+      "/are-you-looking-for-reliable-packers-and-movers-read-out-to-find-about-them",
+      "/stressed-about-your-move-use-this-effective-moving-checklist",
+      "/moving-from-regina-to-edmonton-heres-what-you-need-to-update-in-your-moving-strategy",
+      "/how-to-prepare-for-the-long-distance-move-from-regina-to-calgary",
+      "/are-you-planning-on-hiring-professional-movers-here-are-some-questions-you-can-ask-to-ensure-a-smoot",
+      "/what-is-the-secret-behind-the-stress-free-relocation-by-the-professional-movers",
+      "/wondering-whats-included-in-professional-moving-services-read-to-know",
+      "/what-is-the-procedure-to-book-professional-movers-in-regina"
+    ],
+    "external": [],
+    "tel": [],
+    "mailto": []
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "blog-hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Moving Insights & Expert Advice"
+        }
+      ],
+      "paragraphs": [
+        "Explore professional packing strategies, cost-saving relocation guides, and local Saskatchewan moving tips written by experienced moving professionals."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Galaxy Movers Blog & Guides Moving Insights & Expert Advice Explore professional packing strategies, cost-saving relocation guides, and local Saskatchewan moving tips written by experienced moving professionals."
+    },
+    {
+      "index": 1,
+      "tag": "div",
+      "id": null,
+      "className": "site-container",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Moving From Regina To Calgary: Safety Tips You Need To Know For Moving Heavy Machinery"
+        },
+        {
+          "level": "h2",
+          "text": "Pre-Move Floor Plan & Furniture Measurement For Senior Moving: Will Your Furniture Actually Fit?"
+        },
+        {
+          "level": "h2",
+          "text": "How to move heavy items with ease?"
+        },
+        {
+          "level": "h2",
+          "text": "Student Moving In Regina: Everything You Need For A Dorm Or Apartment"
+        },
+        {
+          "level": "h2",
+          "text": "Moving From Regina to Winnipeg: What Changes in the Plan?"
+        },
+        {
+          "level": "h2",
+          "text": "What Do Long-Distance Movers Charge For A Move To Regina? Let’s Find Out!"
+        },
+        {
+          "level": "h2",
+          "text": "Top 10 Trusted Regina Movers"
+        },
+        {
+          "level": "h2",
+          "text": "Are You Looking For Reliable Packers And Movers? Read Out To Find About Them"
+        },
+        {
+          "level": "h2",
+          "text": "Stressed About Your Move? Use This Effective Moving Checklist"
+        },
+        {
+          "level": "h2",
+          "text": "Moving From Regina To Edmonton? Here’s What You Need To Update In Your Moving Strategy"
+        },
+        {
+          "level": "h2",
+          "text": "How To Prepare For The Long-Distance Move From Regina to Calgary?"
+        },
+        {
+          "level": "h2",
+          "text": "Are You Planning On Hiring Professional Movers? Here Are Some Questions You Can Ask To Ensure A Smooth Move"
+        },
+        {
+          "level": "h2",
+          "text": "What Is The Secret Behind The Stress-Free Relocation By The Professional Movers?"
+        },
+        {
+          "level": "h2",
+          "text": "Wondering What’s Included In Professional Moving Services? Read To Know"
+        },
+        {
+          "level": "h2",
+          "text": "What Is The Procedure To Book Professional Movers In Regina?"
+        }
+      ],
+      "paragraphs": [
+        "Transportation of heavy machinery can be dangerous if not done in the proper way. In 2023, the total workplace injury rate is 3.95 per 100 workers. The numbers are at risk of increasing if the proper safety tips are not followed when moving heavy machinery.",
+        "Learn how seniors can measure rooms, doorways and furniture, sort belongings and downsize before moving to reduce clutter, delays and moving costs.",
+        "Learn practical ways to move heavy furniture and bulky items using safer lifting techniques, packing materials, sliders and proper planning.",
+        "Moving into a college apartment or dorm can be an exciting time for every student, as you are going to start a new chapter of independence and personal growth.",
+        "Moving to a new city can be exciting, maybe because you find a new job or change of environment, but moving your belongings safely needs proper preparation.",
+        "Understand what factors influence long-distance moving costs to Regina, from distance and load size to services and timing.",
+        "Explore the top 10 trusted movers in Regina known for reliable packing, secure transport, and stress-free moving services.",
+        "Discover how to find trustworthy packers and movers for safe packing, secure transport, and a hassle-free relocation experience.",
+        "Don't wait until the last minute! Use this step-by-step 8-week moving checklist to stay organized. Trust Galaxy Movers Regina for a seamless, hassle-free move.",
+        "Planning a move from Regina to Edmonton? Learn key moving strategy updates, including packing, budgeting, timelines, logistics, and choosing the right movers.",
+        "Prepare for a Regina-to-Calgary move with early planning, budgeting, packing, storage, utility changes and protection for valuable belongings.",
+        "Before you hire professional movers, ensure you make thorough inquiries about the company and its services. You would have to know what their services cover, th...",
+        "Have you ever wondered about the magic in the hands of professional movers that can simplify your relocation process? If not, then you have come to the right pl...",
+        "Carrying heavy and bulky items while relocating to a new place can be a challenging and exhausting task. This is where professional moving services came into pl...",
+        "When you are looking to transfer your goods from one place to another in your city, it is important to choose the best moving company in Regina. Movers make the..."
+      ],
+      "lists": [],
+      "buttons": [
+        {
+          "text": "Search",
+          "href": null
+        }
+      ],
+      "images": [
+        {
+          "src": "/assets/images/blog/1794489536-305c01285ff3.png",
+          "localPublicPath": "/assets/images/blog/1794489536-305c01285ff3.png",
+          "alt": "Moving From Regina To Calgary: Safety Tips You Need To Know For Moving Heavy Machinery",
+          "width": null,
+          "height": null,
+          "className": "blog-card__image"
+        },
+        {
+          "src": "/assets/images/blog/1794312589-ffee03469221.png",
+          "localPublicPath": "/assets/images/blog/1794312589-ffee03469221.png",
+          "alt": "Pre-Move Floor Plan & Furniture Measurement For Senior Moving: Will Your Furniture Actually Fit?",
+          "width": null,
+          "height": null,
+          "className": "blog-card__image"
+        },
+        {
+          "src": "/assets/images/blog/1793615384-5fb68b7e936b.png",
+          "localPublicPath": "/assets/images/blog/1793615384-5fb68b7e936b.png",
+          "alt": "How to move heavy items with ease?",
+          "width": null,
+          "height": null,
+          "className": "blog-card__image"
+        },
+        {
+          "src": "/assets/images/blog/1792217620-339dd0b48477.png",
+          "localPublicPath": "/assets/images/blog/1792217620-339dd0b48477.png",
+          "alt": "Student Moving In Regina: Everything You Need For A Dorm Or Apartment",
+          "width": null,
+          "height": null,
+          "className": "blog-card__image"
+        },
+        {
+          "src": "/assets/images/blog/1792217094-f49603bb04ce.png",
+          "localPublicPath": "/assets/images/blog/1792217094-f49603bb04ce.png",
+          "alt": "Moving From Regina to Winnipeg: What Changes in the Plan?",
+          "width": null,
+          "height": null,
+          "className": "blog-card__image"
+        },
+        {
+          "src": "/assets/images/blog/1790760648-9c0fa7de67e3.jpg",
+          "localPublicPath": "/assets/images/blog/1790760648-9c0fa7de67e3.jpg",
+          "alt": "What Do Long-Distance Movers Charge For A Move To Regina? Let’s Find Out!",
+          "width": null,
+          "height": null,
+          "className": "blog-card__image"
+        },
+        {
+          "src": "/assets/images/blog/1790760506-fa1733cca807.jpg",
+          "localPublicPath": "/assets/images/blog/1790760506-fa1733cca807.jpg",
+          "alt": "Top 10 Trusted Regina Movers",
+          "width": null,
+          "height": null,
+          "className": "blog-card__image"
+        },
+        {
+          "src": "/assets/images/blog/1790760204-767be529a51b.jpg",
+          "localPublicPath": "/assets/images/blog/1790760204-767be529a51b.jpg",
+          "alt": "Are You Looking For Reliable Packers And Movers? Read Out To Find About Them",
+          "width": null,
+          "height": null,
+          "className": "blog-card__image"
+        },
+        {
+          "src": "/assets/images/blog/1790760145-e0899dfc6376.jpg",
+          "localPublicPath": "/assets/images/blog/1790760145-e0899dfc6376.jpg",
+          "alt": "Stressed About Your Move? Use This Effective Moving Checklist",
+          "width": null,
+          "height": null,
+          "className": "blog-card__image"
+        },
+        {
+          "src": "/assets/images/blog/1790760087-8390106fa626.png",
+          "localPublicPath": "/assets/images/blog/1790760087-8390106fa626.png",
+          "alt": "Moving From Regina To Edmonton? Here’s What You Need To Update In Your Moving Strategy",
+          "width": null,
+          "height": null,
+          "className": "blog-card__image"
+        },
+        {
+          "src": "/assets/images/blog/1790759976-9ddd710d8ba5.png",
+          "localPublicPath": "/assets/images/blog/1790759976-9ddd710d8ba5.png",
+          "alt": "How To Prepare For The Long-Distance Move From Regina to Calgary?",
+          "width": null,
+          "height": null,
+          "className": "blog-card__image"
+        },
+        {
+          "src": "/assets/images/blog/1790761101-bdf191bbad66.jpg",
+          "localPublicPath": "/assets/images/blog/1790761101-bdf191bbad66.jpg",
+          "alt": "Are You Planning On Hiring Professional Movers? Here Are Some Questions You Can Ask To Ensure A Smooth Move",
+          "width": null,
+          "height": null,
+          "className": "blog-card__image"
+        },
+        {
+          "src": "/assets/images/blog/1790762132-07c79118173d.jpg",
+          "localPublicPath": "/assets/images/blog/1790762132-07c79118173d.jpg",
+          "alt": "What Is The Secret Behind The Stress-Free Relocation By The Professional Movers?",
+          "width": null,
+          "height": null,
+          "className": "blog-card__image"
+        },
+        {
+          "src": "/assets/images/blog/1790762229-82cc74cf497f.jpg",
+          "localPublicPath": "/assets/images/blog/1790762229-82cc74cf497f.jpg",
+          "alt": "Wondering What’s Included In Professional Moving Services? Read To Know",
+          "width": null,
+          "height": null,
+          "className": "blog-card__image"
+        },
+        {
+          "src": "/assets/images/blog/1790762290-f9b10fa15ca6.jpg",
+          "localPublicPath": "/assets/images/blog/1790762290-f9b10fa15ca6.jpg",
+          "alt": "What Is The Procedure To Book Professional Movers In Regina?",
+          "width": null,
+          "height": null,
+          "className": "blog-card__image"
+        }
+      ],
+      "faqs": [],
+      "textContent": "All Guides (15) Commercial Relocation (3) Junk Removal (1) Long Distance Moving (1) Moving Tips (15) Packing & Specialty Moving (4) Residential Moving (3) Search Moving Tips 4 min read • Nov 12, 2026 Moving From Regina To Calgary: Safety Tips You Need To Know For Moving Heavy Machinery Transportation of heavy machinery can be dangerous if not done in the proper way. In 2023, the total workplace injury rate is 3.95 per 100 workers. The numbers are at risk of increasing if the proper safety tips are not followed when moving heavy machinery. G Galaxy Movers Read Guide → Moving Tips 6 min read • Nov 10, 2026 Pre-Move Floor Plan & Furniture Measurement For Senior Moving: Will Your Furniture Actually Fit? Learn how seniors can measure rooms, doorways and furniture, sort belongings and downsize before moving to reduce clutter, delays and moving costs. G Galaxy Movers Read Guide → Moving Tips 5 min read • Nov 2, 2026 How to move heavy items with ease? Learn practical ways to move heavy furniture and bulky items using safer lifting techniques, packing materials, sliders and proper planning. G Galaxy Movers Read Guide → Moving Tips 4 min read • Oct 17, 2026 Student Moving In Regina: Everything You Need For A Dorm Or Apartment Moving into a college apartment or dorm can be an exciting time for every student, as you are going to start a new chapter of independence and personal growth. G Galaxy Movers Read Guide → Moving Tips 5 min read • Oct 17, 2026 Moving From Regina to Winnipeg: What Changes in the Plan? Moving to a new city can be exciting, maybe because you find a new job or change of environment, but moving your belongings safely needs proper preparation. G Galaxy Movers Read Guide → Moving Tips 4 min read • Sep 30, 2026 What Do Long-Distance Movers Charge For A Move To Regina? Let’s Find Out! Understand what factors influence long-distance moving costs to Regina, from distance and load size to services and timing. G Galaxy Movers Read Guide → Moving Tips 3 min read • Sep 30, 2026 Top 10 Trusted Regina Movers Explore the top 10 trusted movers in Regina known for reliable packing, secure transport, and stress-free moving services. G Galaxy Movers Read Guide → Moving Tips 4 min read • Sep 30, 2026 Are You Looking For Reliable Packers And Movers? Read Out To Find About Them Discover how to find trustworthy packers and movers for safe packing, secure transport, and a hassle-free relocation experience. G Galaxy Movers Read Guide → Moving Tips 4 min read • Sep 30, 2026 Stressed About Your Move? Use This Effective Moving Checklist Don't wait until the last minute! Use this step-by-step 8-week moving checklist to stay organized. Trust Galaxy Movers Regina for a seamless, hassle-free move. G Galaxy Movers Read Guide → Moving Tips 5 min read • Sep 30, 2026 Moving From Regina To Edmonton? Here’s What You Need To Update In Your Moving Strategy Planning a move from Regina to Edmonton? Learn key moving strategy updates, including packing, budgeting, timelines, logistics, and choosing the right movers. G Galaxy Movers Read Guide → Moving Tips 6 min read • Sep 30, 2026 How To Prepare For The Long-Distance Move From Regina to Calgary? Prepare for a Regina-to-Calgary move with early planning, budgeting, packing, storage, utility changes and protection for valuable belongings. G Galaxy Movers Read Guide → Moving Tips 4 min read • Apr 10, 2026 Are You Planning On Hiring Professional Movers? Here Are Some Questions You Can Ask To Ensure A Smooth Move Before you hire professional movers, ensure you make thorough inquiries about the company and its services. You would have to know what their services cover, th... G Galaxy Movers Read Guide → Moving Tips 4 min read • Apr 6, 2026 What Is The Secret Behind The Stress-Free Relocation By The Professional Movers? Have you ever wondered about the magic in the hands of professional movers that can simplify your relocation process? If not, then you have come to the right pl... G Galaxy Movers Read Guide → Moving Tips 4 min read • Feb 24, 2026 Wondering What’s Included In Professional Moving Services? Read To Know Carrying heavy and bulky items while relocating to a new place can be a challenging and exhausting task. This is where professional moving services came into pl... G Galaxy Movers Read Guide → Moving Tips 4 min read • Feb 14, 2026 What Is The Procedure To Book Professional Movers In Regina? When you are looking to transfer your goods from one place to another in your city, it is important to choose the best moving company in Regina. Movers make the... G Galaxy Movers Read Guide →"
+    }
+  ],
+  "mainHtml": "<!-- Hero Banner -->\n    <section class=\"blog-hero\">\n        <div class=\"site-container\">\n            <div class=\"blog-hero__badge\">\n                <svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"></path><polyline points=\"14 2 14 8 20 8\"></polyline><line x1=\"16\" y1=\"13\" x2=\"8\" y2=\"13\"></line><line x1=\"16\" y1=\"17\" x2=\"8\" y2=\"17\"></line></svg>\n                Galaxy Movers Blog &amp; Guides\n            </div>\n            <h1 class=\"blog-hero__title\">\n                Moving Insights &amp; <span>Expert Advice</span>\n            </h1>\n            <p class=\"blog-hero__lead\">\n                Explore professional packing strategies, cost-saving relocation guides, and local Saskatchewan moving tips written by experienced moving professionals.\n            </p>\n        </div>\n    </section>\n\n    <!-- Toolbar: Categories & Search -->\n    <div class=\"site-container\">\n        <div class=\"blog-toolbar\">\n            <!-- Category Pills -->\n            <div class=\"blog-pills\">\n                <a class=\"blog-pill blog-pill--inactive\" href=\"/blog/\">\n                    All Guides (15)\n                </a>\n                                                            <a class=\"blog-pill blog-pill--inactive\" href=\"/blog/?category=Commercial+Relocation\">\n                            Commercial Relocation (3)\n                        </a>\n                                            <a class=\"blog-pill blog-pill--inactive\" href=\"/blog/?category=Junk+Removal\">\n                            Junk Removal (1)\n                        </a>\n                                            <a class=\"blog-pill blog-pill--inactive\" href=\"/blog/?category=Long+Distance+Moving\">\n                            Long Distance Moving (1)\n                        </a>\n                                            <a class=\"blog-pill blog-pill--active\" href=\"/blog/?category=Moving+Tips\">\n                            Moving Tips (15)\n                        </a>\n                                            <a class=\"blog-pill blog-pill--inactive\" href=\"/blog/?category=Packing+%26+Specialty+Moving\">\n                            Packing &amp; Specialty Moving (4)\n                        </a>\n                                            <a class=\"blog-pill blog-pill--inactive\" href=\"/blog/?category=Residential+Moving\">\n                            Residential Moving (3)\n                        </a>\n                                                </div>\n\n            <!-- Search Form -->\n            <form class=\"blog-search-box\" action=\"/blog/\" method=\"GET\">\n                                    <input type=\"hidden\" name=\"category\" value=\"Moving Tips\">\n                                <input class=\"blog-search-input\" type=\"text\" name=\"q\" value=\"\" placeholder=\"Search moving guides...\">\n                <button class=\"blog-search-submit\" type=\"submit\">Search</button>\n            </form>\n        </div>\n\n        <!-- Articles Grid -->\n        <div class=\"blog-grid\">\n                                            <a class=\"blog-card\" href=\"/moving-from-regina-to-calgary-safety-tips-you-need-to-know-for-moving-heavy-machinery\">\n                    <div class=\"blog-card__image-wrap\">\n                        <img class=\"blog-card__image\" src=\"/assets/images/blog/1794489536-305c01285ff3.png\" alt=\"Moving From Regina To Calgary: Safety Tips You Need To Know For Moving Heavy Machinery\" loading=\"lazy\">\n                        <span class=\"blog-card__category\">Moving Tips</span>\n                    </div>\n                    <div class=\"blog-card__body\">\n                        <div class=\"blog-card__meta\">\n                            <span class=\"blog-card__meta-item\">\n                                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                                4 min read\n                            </span>\n                            <span>•</span>\n                            <span class=\"blog-card__meta-item\">\n                                Nov 12, 2026                            </span>\n                        </div>\n                        <h2 class=\"blog-card__title\">\n                            Moving From Regina To Calgary: Safety Tips You Need To Know For Moving Heavy Machinery                        </h2>\n                        <p class=\"blog-card__excerpt\">\n                            Transportation of heavy machinery can be dangerous if not done in the proper way. In 2023, the total workplace injury rate is 3.95 per 100 workers. The numbers are at risk of increasing if the proper safety tips are not followed when moving heavy machinery.                        </p>\n                        <div class=\"blog-card__footer\">\n                            <div class=\"blog-card__author\">\n                                <div class=\"blog-card__avatar\">G</div>\n                                <span class=\"blog-card__author-name\">Galaxy Movers</span>\n                            </div>\n                            <span class=\"blog-card__readmore\">\n                                Read Guide →\n                            </span>\n                        </div>\n                    </div>\n                </a>\n                                            <a class=\"blog-card\" href=\"/pre-move-floor-plan-furniture-measurement-for-senior-moving-will-your-furniture-actually-fit\">\n                    <div class=\"blog-card__image-wrap\">\n                        <img class=\"blog-card__image\" src=\"/assets/images/blog/1794312589-ffee03469221.png\" alt=\"Pre-Move Floor Plan &amp; Furniture Measurement For Senior Moving: Will Your Furniture Actually Fit?\" loading=\"lazy\">\n                        <span class=\"blog-card__category\">Moving Tips</span>\n                    </div>\n                    <div class=\"blog-card__body\">\n                        <div class=\"blog-card__meta\">\n                            <span class=\"blog-card__meta-item\">\n                                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                                6 min read\n                            </span>\n                            <span>•</span>\n                            <span class=\"blog-card__meta-item\">\n                                Nov 10, 2026                            </span>\n                        </div>\n                        <h2 class=\"blog-card__title\">\n                            Pre-Move Floor Plan &amp; Furniture Measurement For Senior Moving: Will Your Furniture Actually Fit?                        </h2>\n                        <p class=\"blog-card__excerpt\">\n                            Learn how seniors can measure rooms, doorways and furniture, sort belongings and downsize before moving to reduce clutter, delays and moving costs.                        </p>\n                        <div class=\"blog-card__footer\">\n                            <div class=\"blog-card__author\">\n                                <div class=\"blog-card__avatar\">G</div>\n                                <span class=\"blog-card__author-name\">Galaxy Movers</span>\n                            </div>\n                            <span class=\"blog-card__readmore\">\n                                Read Guide →\n                            </span>\n                        </div>\n                    </div>\n                </a>\n                                            <a class=\"blog-card\" href=\"/how-to-move-heavy-items-with-ease\">\n                    <div class=\"blog-card__image-wrap\">\n                        <img class=\"blog-card__image\" src=\"/assets/images/blog/1793615384-5fb68b7e936b.png\" alt=\"How to move heavy items with ease?\" loading=\"lazy\">\n                        <span class=\"blog-card__category\">Moving Tips</span>\n                    </div>\n                    <div class=\"blog-card__body\">\n                        <div class=\"blog-card__meta\">\n                            <span class=\"blog-card__meta-item\">\n                                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                                5 min read\n                            </span>\n                            <span>•</span>\n                            <span class=\"blog-card__meta-item\">\n                                Nov 2, 2026                            </span>\n                        </div>\n                        <h2 class=\"blog-card__title\">\n                            How to move heavy items with ease?                        </h2>\n                        <p class=\"blog-card__excerpt\">\n                            Learn practical ways to move heavy furniture and bulky items using safer lifting techniques, packing materials, sliders and proper planning.                        </p>\n                        <div class=\"blog-card__footer\">\n                            <div class=\"blog-card__author\">\n                                <div class=\"blog-card__avatar\">G</div>\n                                <span class=\"blog-card__author-name\">Galaxy Movers</span>\n                            </div>\n                            <span class=\"blog-card__readmore\">\n                                Read Guide →\n                            </span>\n                        </div>\n                    </div>\n                </a>\n                                            <a class=\"blog-card\" href=\"/student-moving-in-regina-everything-you-need-for-a-dorm-or-apartment\">\n                    <div class=\"blog-card__image-wrap\">\n                        <img class=\"blog-card__image\" src=\"/assets/images/blog/1792217620-339dd0b48477.png\" alt=\"Student Moving In Regina: Everything You Need For A Dorm Or Apartment\" loading=\"lazy\">\n                        <span class=\"blog-card__category\">Moving Tips</span>\n                    </div>\n                    <div class=\"blog-card__body\">\n                        <div class=\"blog-card__meta\">\n                            <span class=\"blog-card__meta-item\">\n                                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                                4 min read\n                            </span>\n                            <span>•</span>\n                            <span class=\"blog-card__meta-item\">\n                                Oct 17, 2026                            </span>\n                        </div>\n                        <h2 class=\"blog-card__title\">\n                            Student Moving In Regina: Everything You Need For A Dorm Or Apartment                        </h2>\n                        <p class=\"blog-card__excerpt\">\n                            Moving into a college apartment or dorm can be an exciting time for every student, as you are going to start a new chapter of independence and personal growth.                        </p>\n                        <div class=\"blog-card__footer\">\n                            <div class=\"blog-card__author\">\n                                <div class=\"blog-card__avatar\">G</div>\n                                <span class=\"blog-card__author-name\">Galaxy Movers</span>\n                            </div>\n                            <span class=\"blog-card__readmore\">\n                                Read Guide →\n                            </span>\n                        </div>\n                    </div>\n                </a>\n                                            <a class=\"blog-card\" href=\"/moving-from-regina-to-winnipeg-what-changes-in-the-plan\">\n                    <div class=\"blog-card__image-wrap\">\n                        <img class=\"blog-card__image\" src=\"/assets/images/blog/1792217094-f49603bb04ce.png\" alt=\"Moving From Regina to Winnipeg: What Changes in the Plan?\" loading=\"lazy\">\n                        <span class=\"blog-card__category\">Moving Tips</span>\n                    </div>\n                    <div class=\"blog-card__body\">\n                        <div class=\"blog-card__meta\">\n                            <span class=\"blog-card__meta-item\">\n                                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                                5 min read\n                            </span>\n                            <span>•</span>\n                            <span class=\"blog-card__meta-item\">\n                                Oct 17, 2026                            </span>\n                        </div>\n                        <h2 class=\"blog-card__title\">\n                            Moving From Regina to Winnipeg: What Changes in the Plan?                        </h2>\n                        <p class=\"blog-card__excerpt\">\n                            Moving to a new city can be exciting, maybe because you find a new job or change of environment, but moving your belongings safely needs proper preparation.                        </p>\n                        <div class=\"blog-card__footer\">\n                            <div class=\"blog-card__author\">\n                                <div class=\"blog-card__avatar\">G</div>\n                                <span class=\"blog-card__author-name\">Galaxy Movers</span>\n                            </div>\n                            <span class=\"blog-card__readmore\">\n                                Read Guide →\n                            </span>\n                        </div>\n                    </div>\n                </a>\n                                            <a class=\"blog-card\" href=\"/what-do-long-distance-movers-charge-for-a-move-to-regina-lets-find-out\">\n                    <div class=\"blog-card__image-wrap\">\n                        <img class=\"blog-card__image\" src=\"/assets/images/blog/1790760648-9c0fa7de67e3.jpg\" alt=\"What Do Long-Distance Movers Charge For A Move To Regina? Let’s Find Out!\" loading=\"lazy\">\n                        <span class=\"blog-card__category\">Moving Tips</span>\n                    </div>\n                    <div class=\"blog-card__body\">\n                        <div class=\"blog-card__meta\">\n                            <span class=\"blog-card__meta-item\">\n                                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                                4 min read\n                            </span>\n                            <span>•</span>\n                            <span class=\"blog-card__meta-item\">\n                                Sep 30, 2026                            </span>\n                        </div>\n                        <h2 class=\"blog-card__title\">\n                            What Do Long-Distance Movers Charge For A Move To Regina? Let’s Find Out!                        </h2>\n                        <p class=\"blog-card__excerpt\">\n                            Understand what factors influence long-distance moving costs to Regina, from distance and load size to services and timing.                        </p>\n                        <div class=\"blog-card__footer\">\n                            <div class=\"blog-card__author\">\n                                <div class=\"blog-card__avatar\">G</div>\n                                <span class=\"blog-card__author-name\">Galaxy Movers</span>\n                            </div>\n                            <span class=\"blog-card__readmore\">\n                                Read Guide →\n                            </span>\n                        </div>\n                    </div>\n                </a>\n                                            <a class=\"blog-card\" href=\"/top-10-trusted-regina-movers\">\n                    <div class=\"blog-card__image-wrap\">\n                        <img class=\"blog-card__image\" src=\"/assets/images/blog/1790760506-fa1733cca807.jpg\" alt=\"Top 10 Trusted Regina Movers\" loading=\"lazy\">\n                        <span class=\"blog-card__category\">Moving Tips</span>\n                    </div>\n                    <div class=\"blog-card__body\">\n                        <div class=\"blog-card__meta\">\n                            <span class=\"blog-card__meta-item\">\n                                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                                3 min read\n                            </span>\n                            <span>•</span>\n                            <span class=\"blog-card__meta-item\">\n                                Sep 30, 2026                            </span>\n                        </div>\n                        <h2 class=\"blog-card__title\">\n                            Top 10 Trusted Regina Movers                        </h2>\n                        <p class=\"blog-card__excerpt\">\n                            Explore the top 10 trusted movers in Regina known for reliable packing, secure transport, and stress-free moving services.                        </p>\n                        <div class=\"blog-card__footer\">\n                            <div class=\"blog-card__author\">\n                                <div class=\"blog-card__avatar\">G</div>\n                                <span class=\"blog-card__author-name\">Galaxy Movers</span>\n                            </div>\n                            <span class=\"blog-card__readmore\">\n                                Read Guide →\n                            </span>\n                        </div>\n                    </div>\n                </a>\n                                            <a class=\"blog-card\" href=\"/are-you-looking-for-reliable-packers-and-movers-read-out-to-find-about-them\">\n                    <div class=\"blog-card__image-wrap\">\n                        <img class=\"blog-card__image\" src=\"/assets/images/blog/1790760204-767be529a51b.jpg\" alt=\"Are You Looking For Reliable Packers And Movers? Read Out To Find About Them\" loading=\"lazy\">\n                        <span class=\"blog-card__category\">Moving Tips</span>\n                    </div>\n                    <div class=\"blog-card__body\">\n                        <div class=\"blog-card__meta\">\n                            <span class=\"blog-card__meta-item\">\n                                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                                4 min read\n                            </span>\n                            <span>•</span>\n                            <span class=\"blog-card__meta-item\">\n                                Sep 30, 2026                            </span>\n                        </div>\n                        <h2 class=\"blog-card__title\">\n                            Are You Looking For Reliable Packers And Movers? Read Out To Find About Them                        </h2>\n                        <p class=\"blog-card__excerpt\">\n                            Discover how to find trustworthy packers and movers for safe packing, secure transport, and a hassle-free relocation experience.                        </p>\n                        <div class=\"blog-card__footer\">\n                            <div class=\"blog-card__author\">\n                                <div class=\"blog-card__avatar\">G</div>\n                                <span class=\"blog-card__author-name\">Galaxy Movers</span>\n                            </div>\n                            <span class=\"blog-card__readmore\">\n                                Read Guide →\n                            </span>\n                        </div>\n                    </div>\n                </a>\n                                            <a class=\"blog-card\" href=\"/stressed-about-your-move-use-this-effective-moving-checklist\">\n                    <div class=\"blog-card__image-wrap\">\n                        <img class=\"blog-card__image\" src=\"/assets/images/blog/1790760145-e0899dfc6376.jpg\" alt=\"Stressed About Your Move? Use This Effective Moving Checklist\" loading=\"lazy\">\n                        <span class=\"blog-card__category\">Moving Tips</span>\n                    </div>\n                    <div class=\"blog-card__body\">\n                        <div class=\"blog-card__meta\">\n                            <span class=\"blog-card__meta-item\">\n                                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                                4 min read\n                            </span>\n                            <span>•</span>\n                            <span class=\"blog-card__meta-item\">\n                                Sep 30, 2026                            </span>\n                        </div>\n                        <h2 class=\"blog-card__title\">\n                            Stressed About Your Move? Use This Effective Moving Checklist                        </h2>\n                        <p class=\"blog-card__excerpt\">\n                            Don't wait until the last minute! Use this step-by-step 8-week moving checklist to stay organized. Trust Galaxy Movers Regina for a seamless, hassle-free move.                        </p>\n                        <div class=\"blog-card__footer\">\n                            <div class=\"blog-card__author\">\n                                <div class=\"blog-card__avatar\">G</div>\n                                <span class=\"blog-card__author-name\">Galaxy Movers</span>\n                            </div>\n                            <span class=\"blog-card__readmore\">\n                                Read Guide →\n                            </span>\n                        </div>\n                    </div>\n                </a>\n                                            <a class=\"blog-card\" href=\"/moving-from-regina-to-edmonton-heres-what-you-need-to-update-in-your-moving-strategy\">\n                    <div class=\"blog-card__image-wrap\">\n                        <img class=\"blog-card__image\" src=\"/assets/images/blog/1790760087-8390106fa626.png\" alt=\"Moving From Regina To Edmonton? Here’s What You Need To Update In Your Moving Strategy\" loading=\"lazy\">\n                        <span class=\"blog-card__category\">Moving Tips</span>\n                    </div>\n                    <div class=\"blog-card__body\">\n                        <div class=\"blog-card__meta\">\n                            <span class=\"blog-card__meta-item\">\n                                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                                5 min read\n                            </span>\n                            <span>•</span>\n                            <span class=\"blog-card__meta-item\">\n                                Sep 30, 2026                            </span>\n                        </div>\n                        <h2 class=\"blog-card__title\">\n                            Moving From Regina To Edmonton? Here’s What You Need To Update In Your Moving Strategy                        </h2>\n                        <p class=\"blog-card__excerpt\">\n                            Planning a move from Regina to Edmonton? Learn key moving strategy updates, including packing, budgeting, timelines, logistics, and choosing the right movers.                        </p>\n                        <div class=\"blog-card__footer\">\n                            <div class=\"blog-card__author\">\n                                <div class=\"blog-card__avatar\">G</div>\n                                <span class=\"blog-card__author-name\">Galaxy Movers</span>\n                            </div>\n                            <span class=\"blog-card__readmore\">\n                                Read Guide →\n                            </span>\n                        </div>\n                    </div>\n                </a>\n                                            <a class=\"blog-card\" href=\"/how-to-prepare-for-the-long-distance-move-from-regina-to-calgary\">\n                    <div class=\"blog-card__image-wrap\">\n                        <img class=\"blog-card__image\" src=\"/assets/images/blog/1790759976-9ddd710d8ba5.png\" alt=\"How To Prepare For The Long-Distance Move From Regina to Calgary?\" loading=\"lazy\">\n                        <span class=\"blog-card__category\">Moving Tips</span>\n                    </div>\n                    <div class=\"blog-card__body\">\n                        <div class=\"blog-card__meta\">\n                            <span class=\"blog-card__meta-item\">\n                                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                                6 min read\n                            </span>\n                            <span>•</span>\n                            <span class=\"blog-card__meta-item\">\n                                Sep 30, 2026                            </span>\n                        </div>\n                        <h2 class=\"blog-card__title\">\n                            How To Prepare For The Long-Distance Move From Regina to Calgary?                        </h2>\n                        <p class=\"blog-card__excerpt\">\n                            Prepare for a Regina-to-Calgary move with early planning, budgeting, packing, storage, utility changes and protection for valuable belongings.                        </p>\n                        <div class=\"blog-card__footer\">\n                            <div class=\"blog-card__author\">\n                                <div class=\"blog-card__avatar\">G</div>\n                                <span class=\"blog-card__author-name\">Galaxy Movers</span>\n                            </div>\n                            <span class=\"blog-card__readmore\">\n                                Read Guide →\n                            </span>\n                        </div>\n                    </div>\n                </a>\n                                            <a class=\"blog-card\" href=\"/are-you-planning-on-hiring-professional-movers-here-are-some-questions-you-can-ask-to-ensure-a-smoot\">\n                    <div class=\"blog-card__image-wrap\">\n                        <img class=\"blog-card__image\" src=\"/assets/images/blog/1790761101-bdf191bbad66.jpg\" alt=\"Are You Planning On Hiring Professional Movers? Here Are Some Questions You Can Ask To Ensure A Smooth Move\" loading=\"lazy\">\n                        <span class=\"blog-card__category\">Moving Tips</span>\n                    </div>\n                    <div class=\"blog-card__body\">\n                        <div class=\"blog-card__meta\">\n                            <span class=\"blog-card__meta-item\">\n                                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                                4 min read\n                            </span>\n                            <span>•</span>\n                            <span class=\"blog-card__meta-item\">\n                                Apr 10, 2026                            </span>\n                        </div>\n                        <h2 class=\"blog-card__title\">\n                            Are You Planning On Hiring Professional Movers? Here Are Some Questions You Can Ask To Ensure A Smooth Move                        </h2>\n                        <p class=\"blog-card__excerpt\">\n                            Before you hire professional movers, ensure you make thorough inquiries about the company and its services. You would have to know what their services cover, th...                        </p>\n                        <div class=\"blog-card__footer\">\n                            <div class=\"blog-card__author\">\n                                <div class=\"blog-card__avatar\">G</div>\n                                <span class=\"blog-card__author-name\">Galaxy Movers</span>\n                            </div>\n                            <span class=\"blog-card__readmore\">\n                                Read Guide →\n                            </span>\n                        </div>\n                    </div>\n                </a>\n                                            <a class=\"blog-card\" href=\"/what-is-the-secret-behind-the-stress-free-relocation-by-the-professional-movers\">\n                    <div class=\"blog-card__image-wrap\">\n                        <img class=\"blog-card__image\" src=\"/assets/images/blog/1790762132-07c79118173d.jpg\" alt=\"What Is The Secret Behind The Stress-Free Relocation By The Professional Movers?\" loading=\"lazy\">\n                        <span class=\"blog-card__category\">Moving Tips</span>\n                    </div>\n                    <div class=\"blog-card__body\">\n                        <div class=\"blog-card__meta\">\n                            <span class=\"blog-card__meta-item\">\n                                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                                4 min read\n                            </span>\n                            <span>•</span>\n                            <span class=\"blog-card__meta-item\">\n                                Apr 6, 2026                            </span>\n                        </div>\n                        <h2 class=\"blog-card__title\">\n                            What Is The Secret Behind The Stress-Free Relocation By The Professional Movers?                        </h2>\n                        <p class=\"blog-card__excerpt\">\n                            Have you ever wondered about the magic in the hands of professional movers that can simplify your relocation process? If not, then you have come to the right pl...                        </p>\n                        <div class=\"blog-card__footer\">\n                            <div class=\"blog-card__author\">\n                                <div class=\"blog-card__avatar\">G</div>\n                                <span class=\"blog-card__author-name\">Galaxy Movers</span>\n                            </div>\n                            <span class=\"blog-card__readmore\">\n                                Read Guide →\n                            </span>\n                        </div>\n                    </div>\n                </a>\n                                            <a class=\"blog-card\" href=\"/wondering-whats-included-in-professional-moving-services-read-to-know\">\n                    <div class=\"blog-card__image-wrap\">\n                        <img class=\"blog-card__image\" src=\"/assets/images/blog/1790762229-82cc74cf497f.jpg\" alt=\"Wondering What’s Included In Professional Moving Services? Read To Know\" loading=\"lazy\">\n                        <span class=\"blog-card__category\">Moving Tips</span>\n                    </div>\n                    <div class=\"blog-card__body\">\n                        <div class=\"blog-card__meta\">\n                            <span class=\"blog-card__meta-item\">\n                                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                                4 min read\n                            </span>\n                            <span>•</span>\n                            <span class=\"blog-card__meta-item\">\n                                Feb 24, 2026                            </span>\n                        </div>\n                        <h2 class=\"blog-card__title\">\n                            Wondering What’s Included In Professional Moving Services? Read To Know                        </h2>\n                        <p class=\"blog-card__excerpt\">\n                            Carrying heavy and bulky items while relocating to a new place can be a challenging and exhausting task. This is where professional moving services came into pl...                        </p>\n                        <div class=\"blog-card__footer\">\n                            <div class=\"blog-card__author\">\n                                <div class=\"blog-card__avatar\">G</div>\n                                <span class=\"blog-card__author-name\">Galaxy Movers</span>\n                            </div>\n                            <span class=\"blog-card__readmore\">\n                                Read Guide →\n                            </span>\n                        </div>\n                    </div>\n                </a>\n                                            <a class=\"blog-card\" href=\"/what-is-the-procedure-to-book-professional-movers-in-regina\">\n                    <div class=\"blog-card__image-wrap\">\n                        <img class=\"blog-card__image\" src=\"/assets/images/blog/1790762290-f9b10fa15ca6.jpg\" alt=\"What Is The Procedure To Book Professional Movers In Regina?\" loading=\"lazy\">\n                        <span class=\"blog-card__category\">Moving Tips</span>\n                    </div>\n                    <div class=\"blog-card__body\">\n                        <div class=\"blog-card__meta\">\n                            <span class=\"blog-card__meta-item\">\n                                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                                4 min read\n                            </span>\n                            <span>•</span>\n                            <span class=\"blog-card__meta-item\">\n                                Feb 14, 2026                            </span>\n                        </div>\n                        <h2 class=\"blog-card__title\">\n                            What Is The Procedure To Book Professional Movers In Regina?                        </h2>\n                        <p class=\"blog-card__excerpt\">\n                            When you are looking to transfer your goods from one place to another in your city, it is important to choose the best moving company in Regina. Movers make the...                        </p>\n                        <div class=\"blog-card__footer\">\n                            <div class=\"blog-card__author\">\n                                <div class=\"blog-card__avatar\">G</div>\n                                <span class=\"blog-card__author-name\">Galaxy Movers</span>\n                            </div>\n                            <span class=\"blog-card__readmore\">\n                                Read Guide →\n                            </span>\n                        </div>\n                    </div>\n                </a>\n                    </div>\n    </div>"
+}

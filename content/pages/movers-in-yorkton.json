@@ -1,0 +1,581 @@
+{
+  "url": "https://galaxymoversregina.ca/movers-in-yorkton/",
+  "requestedUrl": "https://galaxymoversregina.ca/movers-in-yorkton/",
+  "route": "/movers-in-yorkton",
+  "slug": "movers-in-yorkton",
+  "pageType": "location",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/movers-in-yorkton/index.html",
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://galaxymoversregina.ca/movers-in-yorkton/",
+    "lastmod": "2026-11-30",
+    "changefreq": "monthly",
+    "priority": "0.75"
+  },
+  "seo": {
+    "title": "Best Movers in Yorkton | Affordable Commercial & Long Distance Moving",
+    "metaDescription": "Looking for the best movers in Yorkton? Galaxy Movers delivers affordable house, commercial, and long-distance moving services with expert packing, secure transport, and reliable on-time delivery.",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/movers-in-yorkton/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "Best Movers in Yorkton | Affordable Commercial & Long Distance Moving",
+      "og:description": "Looking for the best movers in Yorkton? Galaxy Movers delivers affordable house, commercial, and long-distance moving services with expert packing, secure transport, and reliable on-time delivery.",
+      "og:url": "https://galaxymoversregina.ca/movers-in-yorkton/",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Looking for the best movers in Yorkton? Galaxy Movers delivers affordable house, commercial, and long-distance moving services with expert packing, secure transport, and reliable on-time delivery."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Best Movers in Yorkton | Affordable Commercial & Long Distance Moving"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Looking for the best movers in Yorkton? Galaxy Movers delivers affordable house, commercial, and long-distance moving services with expert packing, secure transport, and reliable on-time delivery."
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/movers-in-yorkton/"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "Worried That Your Stuff Won’t Survive The Trip? Relax, We Pack Like It’s Our Own"
+    ],
+    "h2": [
+      "Moving Across The Cities Without Stress",
+      "request a free quote",
+      "Service Offered By Galaxy Movers Regina",
+      "Why Galaxy Movers Regina Is the Right Choice For You?",
+      "Frequently Asked Questions"
+    ],
+    "h3": [
+      "Packing And Moving:",
+      "Loading And Unloading:",
+      "Transport Service:",
+      "During shifting, should I empty my drawers?",
+      "How does your team handle fragile items?",
+      "Does your team dismantle or assemble furniture?"
+    ],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 621,
+  "faqs": [
+    {
+      "question": "During shifting, should I empty my drawers?",
+      "answer": "Yes, lighter furniture pieces are easy to move and protected from any damage, as it is safer to empty drawers and cabinets during shifting."
+    },
+    {
+      "question": "How does your team handle fragile items?",
+      "answer": "Fragile items such as glassware and electronic items are wrapped in multi-layered bubble wrap and foam sheets to reach safely at your destination safely."
+    },
+    {
+      "question": "Does your team dismantle or assemble furniture?",
+      "answer": "Yes, our experienced team dismantles large beds, wardrobes, and other furniture to reach their destinations safely and then assembles them again."
+    }
+  ],
+  "forms": [
+    {
+      "id": null,
+      "className": "service-form yorkton-quote-form",
+      "action": "/api/quote-form.php",
+      "method": "POST",
+      "submitText": "request a free quote",
+      "hiddenFields": {
+        "service_name": "Movers in Yorkton"
+      },
+      "fields": [
+        {
+          "name": "full_name",
+          "id": "yorkton-full-name",
+          "type": "text",
+          "label": "Full Name",
+          "placeholder": null,
+          "required": true
+        },
+        {
+          "name": "email",
+          "id": "yorkton-email",
+          "type": "email",
+          "label": "Enter Email",
+          "placeholder": null,
+          "required": true
+        },
+        {
+          "name": "mobile",
+          "id": "yorkton-mobile",
+          "type": "tel",
+          "label": "Mobile",
+          "placeholder": null,
+          "required": true
+        },
+        {
+          "name": "move_type",
+          "id": "yorkton-move-type",
+          "type": "select",
+          "label": "Select Move Type",
+          "placeholder": null,
+          "required": true,
+          "options": [
+            {
+              "value": "",
+              "label": "Select Move Type",
+              "disabled": true
+            },
+            {
+              "value": "house-shifting",
+              "label": "House Shifting",
+              "disabled": false
+            },
+            {
+              "value": "commercial-shifting",
+              "label": "Commercial Shifting",
+              "disabled": false
+            },
+            {
+              "value": "long-distance",
+              "label": "Long Distance",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "name": "pickup_address",
+          "id": "yorkton-pickup",
+          "type": "text",
+          "label": "Pickup Address",
+          "placeholder": null,
+          "required": true
+        },
+        {
+          "name": "dropoff_address",
+          "id": "yorkton-dropoff",
+          "type": "text",
+          "label": "Drop-off Address",
+          "placeholder": null,
+          "required": true
+        },
+        {
+          "name": "moving_date",
+          "id": "yorkton-moving-date",
+          "type": "text",
+          "label": "mm/dd/yyyy",
+          "placeholder": "mm/dd/yyyy",
+          "required": false
+        },
+        {
+          "name": "comments",
+          "id": "yorkton-comments",
+          "type": "textarea",
+          "label": "Comments",
+          "placeholder": null,
+          "required": false
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "src": "/assets/images/locations/close-up-courier-delivering-pack-1024x683.jpg",
+      "localPublicPath": "/assets/images/locations/close-up-courier-delivering-pack-1024x683.jpg",
+      "alt": "Galaxy Movers Yorkton Moving Team",
+      "width": null,
+      "height": null,
+      "className": null
+    }
+  ],
+  "links": {
+    "internal": [],
+    "external": [],
+    "tel": [],
+    "mailto": []
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5",
+      "/assets/css/location/yorkton.css"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Worried That Your Stuff Won’t Survive The Trip? Relax, We Pack Like It’s Our Own"
+        }
+      ],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Movers in Yorkton Worried That Your Stuff Won’t Survive The Trip? Relax, We Pack Like It’s Our Own"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding yorkton-intro",
+      "headings": [],
+      "paragraphs": [
+        "Choosing the best movers in Yorkton means choosing safe and reliable packers, as we take pride in delivering the best house shifting service and commercial shifting service at the most affordable prices. If you want trustworthy commercial movers in Yorkton who can safely shift your important items at prices that are easy on your pockets, our experienced team is always there to serve you.",
+        "Shifting your home or office can be the most challenging event of your life, and if you shift your household items or commercial things on your own, you can end up with many problems. The best movers in Yorkton have earned the trust and confidence of our clients through our hard work, and we always make sure that our clients are satisfied and stay stress-free with our packing and moving services."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "/assets/images/locations/close-up-courier-delivering-pack-1024x683.jpg",
+          "localPublicPath": "/assets/images/locations/close-up-courier-delivering-pack-1024x683.jpg",
+          "alt": "Galaxy Movers Yorkton Moving Team",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "Choosing the best movers in Yorkton means choosing safe and reliable packers, as we take pride in delivering the best house shifting service and commercial shifting service at the most affordable prices. If you want trustworthy commercial movers in Yorkton who can safely shift your important items at prices that are easy on your pockets, our experienced team is always there to serve you. Shifting your home or office can be the most challenging event of your life, and if you shift your household items or commercial things on your own, you can end up with many problems. The best movers in Yorkton have earned the trust and confidence of our clients through our hard work, and we always make sure that our clients are satisfied and stay stress-free with our packing and moving services."
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding yorkton-long-distance",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Moving Across The Cities Without Stress"
+        }
+      ],
+      "paragraphs": [
+        "If you are moving your house a long distance, then you do not have to worry about your fragile items as well. Long Distance Movers in Yorkton provide trained and experienced teams to pack your stuff carefully and move it over long distances. With four important steps, we offer you our services, namely: book your order, pack your things, move your things and deliver your things. You do not even need transportation service, as our agency provides all covered body trucks, mini trucks, cargo trucks, and container moving platform trucks to relocate your stuff. To keep your precious items safe and secure, our agency hires experienced drivers who have in-depth knowledge of city routes."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Moving Across The Cities Without Stress If you are moving your house a long distance, then you do not have to worry about your fragile items as well. Long Distance Movers in Yorkton provide trained and experienced teams to pack your stuff carefully and move it over long distances. With four important steps, we offer you our services, namely: book your order, pack your things, move your things and deliver your things. You do not even need transportation service, as our agency provides all covered body trucks, mini trucks, cargo trucks, and container moving platform trucks to relocate your stuff. To keep your precious items safe and secure, our agency hires experienced drivers who have in-depth knowledge of city routes."
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "id": "quote",
+      "className": "section-padding yorkton-quote-section",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "request a free quote"
+        }
+      ],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [
+        {
+          "text": "request a free quote",
+          "href": null
+        }
+      ],
+      "images": [],
+      "faqs": [],
+      "textContent": "request a free quote Leave this field blank Full Name Enter Email Mobile Select Move Type Select Move Type House Shifting Commercial Shifting Long Distance Pickup Address Drop-off Address Comments request a free quote"
+    },
+    {
+      "index": 4,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding yorkton-services-section",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Service Offered By Galaxy Movers Regina"
+        },
+        {
+          "level": "h3",
+          "text": "Packing And Moving:"
+        },
+        {
+          "level": "h3",
+          "text": "Loading And Unloading:"
+        },
+        {
+          "level": "h3",
+          "text": "Transport Service:"
+        }
+      ],
+      "paragraphs": [
+        "Our company provides the best packing and moving services, as our team uses high-quality materials for packing and multilayered packing for fragile items to make sure that the goods are delivered safely.",
+        "The best movers in Yorkton provide loading and unloading services by providing safe and timely delivery services. Our team is well trained in how to properly load and unload your things safely using the best materials, as clients’ satisfaction matters.",
+        "From packing to loading your things and then transportation service also provided by us, our experienced and well-trained drivers make sure your stuff reaches its destination safely. The truck is not just a truck to you; there are numerous memories attached to it, and it is a vehicle that is always there for you whenever you want to move to different places."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Service Offered By Galaxy Movers Regina Packing And Moving: Our company provides the best packing and moving services, as our team uses high-quality materials for packing and multilayered packing for fragile items to make sure that the goods are delivered safely. Loading And Unloading: The best movers in Yorkton provide loading and unloading services by providing safe and timely delivery services. Our team is well trained in how to properly load and unload your things safely using the best materials, as clients’ satisfaction matters. Transport Service: From packing to loading your things and then transportation service also provided by us, our experienced and well-trained drivers make sure your stuff reaches its destination safely. The truck is not just a truck to you; there are numerous memories attached to it, and it is a vehicle that is always there for you whenever you want to move to different places."
+    },
+    {
+      "index": 5,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding yorkton-choice-section",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Why Galaxy Movers Regina Is the Right Choice For You?"
+        }
+      ],
+      "paragraphs": [
+        "Our name has become a brand for professionalism, reliability, and commitment to customer satisfaction as we provide a well-experienced and trained team to serve you. Whether you are shifting across the street or across the city, our skilled team is ready to handle your belongings with the utmost care. Moreover, our experts use modern techniques and fully equipped logistics to transport your stuff."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Why Galaxy Movers Regina Is the Right Choice For You? Our name has become a brand for professionalism, reliability, and commitment to customer satisfaction as we provide a well-experienced and trained team to serve you. Whether you are shifting across the street or across the city, our skilled team is ready to handle your belongings with the utmost care. Moreover, our experts use modern techniques and fully equipped logistics to transport your stuff."
+    },
+    {
+      "index": 6,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding yorkton-faq-section",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": "h3",
+          "text": "During shifting, should I empty my drawers?"
+        },
+        {
+          "level": "h3",
+          "text": "How does your team handle fragile items?"
+        },
+        {
+          "level": "h3",
+          "text": "Does your team dismantle or assemble furniture?"
+        }
+      ],
+      "paragraphs": [
+        "Yes, lighter furniture pieces are easy to move and protected from any damage, as it is safer to empty drawers and cabinets during shifting.",
+        "Fragile items such as glassware and electronic items are wrapped in multi-layered bubble wrap and foam sheets to reach safely at your destination safely.",
+        "Yes, our experienced team dismantles large beds, wardrobes, and other furniture to reach their destinations safely and then assembles them again."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [
+        {
+          "question": "During shifting, should I empty my drawers?",
+          "answer": "Yes, lighter furniture pieces are easy to move and protected from any damage, as it is safer to empty drawers and cabinets during shifting."
+        },
+        {
+          "question": "How does your team handle fragile items?",
+          "answer": "Fragile items such as glassware and electronic items are wrapped in multi-layered bubble wrap and foam sheets to reach safely at your destination safely."
+        },
+        {
+          "question": "Does your team dismantle or assemble furniture?",
+          "answer": "Yes, our experienced team dismantles large beds, wardrobes, and other furniture to reach their destinations safely and then assembles them again."
+        }
+      ],
+      "textContent": "Frequently Asked Questions During shifting, should I empty my drawers? Yes, lighter furniture pieces are easy to move and protected from any damage, as it is safer to empty drawers and cabinets during shifting. How does your team handle fragile items? Fragile items such as glassware and electronic items are wrapped in multi-layered bubble wrap and foam sheets to reach safely at your destination safely. Does your team dismantle or assemble furniture? Yes, our experienced team dismantles large beds, wardrobes, and other furniture to reach their destinations safely and then assembles them again."
+    }
+  ],
+  "mainHtml": "<section class=\"hero\">\n        <div class=\"container\">\n            <div class=\"hero-content\">\n                <div class=\"hero-text-area\">\n                    <span class=\"hero-subtitle\">Movers in Yorkton</span>\n                    <h1>Worried That Your Stuff Won’t Survive The Trip? <span class=\"highlight-text\">Relax, We Pack Like It’s Our Own</span></h1>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"section-padding yorkton-intro\">\n        <div class=\"container\">\n            <div class=\"intro-grid\">\n                <div class=\"yorkton-intro-copy\">\n                    <p>Choosing the best movers in Yorkton means choosing safe and reliable packers, as we take pride in delivering the best house shifting service and commercial shifting service at the most affordable prices. If you want trustworthy commercial movers in Yorkton who can safely shift your important items at prices that are easy on your pockets, our experienced team is always there to serve you.</p>\n                    <p>Shifting your home or office can be the most challenging event of your life, and if you shift your household items or commercial things on your own, you can end up with many problems. The best movers in Yorkton have earned the trust and confidence of our clients through our hard work, and we always make sure that our clients are satisfied and stay stress-free with our packing and moving services.</p>\n                </div>\n                <div>\n                    <img src=\"/assets/images/locations/close-up-courier-delivering-pack-1024x683.jpg\" alt=\"Galaxy Movers Yorkton Moving Team\" style=\"width: 100%; box-shadow: 0 15px 35px rgba(0,0,0,0.08); border: 1px solid var(--border);\">\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"section-padding yorkton-long-distance\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Moving Across The Cities Without Stress</h2>\n                <p>If you are moving your house a long distance, then you do not have to worry about your fragile items as well. Long Distance Movers in Yorkton provide trained and experienced teams to pack your stuff carefully and move it over long distances. With four important steps, we offer you our services, namely: book your order, pack your things, move your things and deliver your things. You do not even need transportation service, as our agency provides all covered body trucks, mini trucks, cargo trucks, and container moving platform trucks to relocate your stuff. To keep your precious items safe and secure, our agency hires experienced drivers who have in-depth knowledge of city routes.</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"section-padding yorkton-quote-section\" id=\"quote\">\n        <div class=\"container\">\n            <div class=\"service-form-card yorkton-quote-card\">\n                <h2>request a free quote</h2>\n                <form class=\"service-form yorkton-quote-form\" action=\"/api/quote-form.php\" method=\"post\">\n                        <!-- Anti-Spam Security Shield -->\n<input type=\"hidden\" name=\"sp_token\" value=\"MTc5NjcxMzUxNnwxMDYuMjE5LjY1fDQ5YTU5MDc3NDVjZDg5ODQzNzVjYjk4NjAxOWZkNWUzOGQyMTBkMDBiOTExOGI4ODc5NTU4NDA5NjhhYzZkNDI=\">\n<div class=\"website-meta-field\" style=\"display:none !important; visibility:hidden !important; position:absolute !important; left:-9999px !important; top:-9999px !important; width:0 !important; height:0 !important; opacity:0 !important; pointer-events:none !important;\" aria-hidden=\"true\" tabindex=\"-1\">\n    <label>Leave this field blank</label>\n    <input type=\"text\" name=\"form_website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n    <input type=\"text\" name=\"business_tax_id\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n    <input type=\"text\" name=\"extra_notes_empty\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n</div>                    <input type=\"hidden\" name=\"service_name\" value=\"Movers in Yorkton\">\n                    <div class=\"service-form__field\">\n                        <label for=\"yorkton-full-name\">Full Name</label>\n                        <input id=\"yorkton-full-name\" name=\"full_name\" type=\"text\" autocomplete=\"name\" required=\"\">\n                    </div>\n                    <div class=\"service-form__field\">\n                        <label for=\"yorkton-email\">Enter Email</label>\n                        <input id=\"yorkton-email\" name=\"email\" type=\"email\" autocomplete=\"email\" required=\"\">\n                    </div>\n                    <div class=\"service-form__field\">\n                        <label for=\"yorkton-mobile\">Mobile</label>\n                        <input id=\"yorkton-mobile\" name=\"mobile\" type=\"tel\" autocomplete=\"tel\" required=\"\">\n                    </div>\n                    <div class=\"service-form__field\">\n                        <label for=\"yorkton-move-type\">Select Move Type</label>\n                        <select id=\"yorkton-move-type\" name=\"move_type\" required=\"\">\n                            <option value=\"\" selected=\"\" disabled=\"\">Select Move Type</option>\n                            <option value=\"house-shifting\">House Shifting</option>\n                            <option value=\"commercial-shifting\">Commercial Shifting</option>\n                            <option value=\"long-distance\">Long Distance</option>\n                        </select>\n                    </div>\n                    <div class=\"service-form__field\">\n                        <label for=\"yorkton-pickup\">Pickup Address</label>\n                        <input id=\"yorkton-pickup\" name=\"pickup_address\" type=\"text\" autocomplete=\"street-address\" required=\"\">\n                    </div>\n                    <div class=\"service-form__field\">\n                        <label for=\"yorkton-dropoff\">Drop-off Address</label>\n                        <input id=\"yorkton-dropoff\" name=\"dropoff_address\" type=\"text\" required=\"\">\n                    </div>\n                    <div class=\"service-form__field\">\n                        <input id=\"yorkton-moving-date\" name=\"moving_date\" type=\"text\" placeholder=\"mm/dd/yyyy\" aria-label=\"mm/dd/yyyy\" inputmode=\"numeric\">\n                    </div>\n                    <div class=\"service-form__field yorkton-quote-field--wide\">\n                        <label for=\"yorkton-comments\">Comments</label>\n                        <textarea id=\"yorkton-comments\" name=\"comments\" rows=\"4\"></textarea>\n                    </div>\n                    <button class=\"faq-button faq-button--solid service-form__submit\" type=\"submit\">request a free quote</button>\n                </form>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"section-padding yorkton-services-section\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Service Offered By Galaxy Movers Regina</h2>\n            </div>\n            <div class=\"yorkton-service-grid\">\n                <article class=\"design-card\">\n                    <h3>Packing And Moving:</h3>\n                    <p>Our company provides the best packing and moving services, as our team uses high-quality materials for packing and multilayered packing for fragile items to make sure that the goods are delivered safely.</p>\n                </article>\n                <article class=\"design-card\">\n                    <h3>Loading And Unloading:</h3>\n                    <p>The best movers in Yorkton provide loading and unloading services by providing safe and timely delivery services. Our team is well trained in how to properly load and unload your things safely using the best materials, as clients’ satisfaction matters.</p>\n                </article>\n                <article class=\"design-card\">\n                    <h3>Transport Service:</h3>\n                    <p>From packing to loading your things and then transportation service also provided by us, our experienced and well-trained drivers make sure your stuff reaches its destination safely. The truck is not just a truck to you; there are numerous memories attached to it, and it is a vehicle that is always there for you whenever you want to move to different places.</p>\n                </article>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"section-padding yorkton-choice-section\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Why Galaxy Movers Regina Is the Right Choice For You?</h2>\n                <p>Our name has become a brand for professionalism, reliability, and commitment to customer satisfaction as we provide a well-experienced and trained team to serve you. Whether you are shifting across the street or across the city, our skilled team is ready to handle your belongings with the utmost care. Moreover, our experts use modern techniques and fully equipped logistics to transport your stuff.</p>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"section-padding yorkton-faq-section\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Frequently Asked Questions</h2>\n            </div>\n            <div class=\"faq-grid\">\n                <div class=\"faq-card\">\n                    <h3>During shifting, should I empty my drawers?</h3>\n                    <p>Yes, lighter furniture pieces are easy to move and protected from any damage, as it is safer to empty drawers and cabinets during shifting.</p>\n                </div>\n                <div class=\"faq-card\">\n                    <h3>How does your team handle fragile items?</h3>\n                    <p>Fragile items such as glassware and electronic items are wrapped in multi-layered bubble wrap and foam sheets to reach safely at your destination safely.</p>\n                </div>\n                <div class=\"faq-card\">\n                    <h3>Does your team dismantle or assemble furniture?</h3>\n                    <p>Yes, our experienced team dismantles large beds, wardrobes, and other furniture to reach their destinations safely and then assembles them again.</p>\n                </div>\n            </div>\n        </div>\n    </section>"
+}

@@ -1,0 +1,395 @@
+{
+  "url": "https://galaxymoversregina.ca/blog/?category=Residential+Moving",
+  "requestedUrl": "https://galaxymoversregina.ca/blog/?category=Residential+Moving",
+  "route": "/blog?category=Residential+Moving",
+  "slug": "blog__category-residential-moving",
+  "pageType": "blog-category",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/blog__category_Residential_Moving/index.html",
+  "inSitemap": false,
+  "sitemap": null,
+  "seo": {
+    "title": "Blog | Your Ultimate Moving Guide - Galaxy Movers",
+    "metaDescription": "Visit the Galaxy Movers blog for helpful moving tips, packing solutions, and step-by-step guides to make your relocation seamless.",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/blog/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "Blog | Your Ultimate Moving Guide - Galaxy Movers",
+      "og:description": "Visit the Galaxy Movers blog for helpful moving tips, packing solutions, and step-by-step guides to make your relocation seamless.",
+      "og:url": "https://galaxymoversregina.ca/blog/?category=Residential+Moving",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Visit the Galaxy Movers blog for helpful moving tips, packing solutions, and step-by-step guides to make your relocation seamless."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Blog | Your Ultimate Moving Guide - Galaxy Movers"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Visit the Galaxy Movers blog for helpful moving tips, packing solutions, and step-by-step guides to make your relocation seamless."
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/blog/?category=Residential+Moving"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "Moving Insights & Expert Advice"
+    ],
+    "h2": [
+      "What Are the Most Cost-Effective Tips for House Moving?",
+      "What’s The Best Way to Find Local Movers You Can Trust?",
+      "Things to keep in mind before opting for local moving company"
+    ],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 215,
+  "faqs": [],
+  "forms": [
+    {
+      "id": null,
+      "className": "blog-search-box",
+      "action": "/blog/",
+      "method": "GET",
+      "submitText": "Search",
+      "hiddenFields": {
+        "category": "Residential Moving"
+      },
+      "fields": [
+        {
+          "name": "q",
+          "id": null,
+          "type": "text",
+          "label": null,
+          "placeholder": "Search moving guides...",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "src": "/assets/images/blog/1790762353-d8cbf2f650f8.jpg",
+      "localPublicPath": "/assets/images/blog/1790762353-d8cbf2f650f8.jpg",
+      "alt": "What Are the Most Cost-Effective Tips for House Moving?",
+      "width": null,
+      "height": null,
+      "className": "blog-card__image"
+    },
+    {
+      "src": "/assets/images/blog/1790762455-40b36c92e5ea.jpg",
+      "localPublicPath": "/assets/images/blog/1790762455-40b36c92e5ea.jpg",
+      "alt": "What’s The Best Way to Find Local Movers You Can Trust?",
+      "width": null,
+      "height": null,
+      "className": "blog-card__image"
+    },
+    {
+      "src": "/assets/images/blog/1790762501-0a1084afa03c.jpg",
+      "localPublicPath": "/assets/images/blog/1790762501-0a1084afa03c.jpg",
+      "alt": "Things to keep in mind before opting for local moving company",
+      "width": null,
+      "height": null,
+      "className": "blog-card__image"
+    }
+  ],
+  "links": {
+    "internal": [
+      "/blog/",
+      "/blog/?category=Commercial+Relocation",
+      "/blog/?category=Junk+Removal",
+      "/blog/?category=Long+Distance+Moving",
+      "/blog/?category=Moving+Tips",
+      "/blog/?category=Packing+%26+Specialty+Moving",
+      "/blog/?category=Residential+Moving",
+      "/what-are-the-most-cost-effective-tips-for-house-moving",
+      "/whats-the-best-way-to-find-local-movers-you-can-trust",
+      "/things-to-keep-in-mind-before-opting-for-local-moving-company"
+    ],
+    "external": [],
+    "tel": [],
+    "mailto": []
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "blog-hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Moving Insights & Expert Advice"
+        }
+      ],
+      "paragraphs": [
+        "Explore professional packing strategies, cost-saving relocation guides, and local Saskatchewan moving tips written by experienced moving professionals."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Galaxy Movers Blog & Guides Moving Insights & Expert Advice Explore professional packing strategies, cost-saving relocation guides, and local Saskatchewan moving tips written by experienced moving professionals."
+    },
+    {
+      "index": 1,
+      "tag": "div",
+      "id": null,
+      "className": "site-container",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "What Are the Most Cost-Effective Tips for House Moving?"
+        },
+        {
+          "level": "h2",
+          "text": "What’s The Best Way to Find Local Movers You Can Trust?"
+        },
+        {
+          "level": "h2",
+          "text": "Things to keep in mind before opting for local moving company"
+        }
+      ],
+      "paragraphs": [
+        "Moving is not only stressful but a costly affair, too. Apart from that, it kills your energy and time. However, while you hire professional house movers, it sav...",
+        "Relocating is never easy, especially when you plan to do things all by yourself. However, this can be made easy by picking the appropriate moving company. They ...",
+        "If you are thinking about relocating from one place to another, then there are a number of challenges that you might have to face. So when you are hiring a movi..."
+      ],
+      "lists": [],
+      "buttons": [
+        {
+          "text": "Search",
+          "href": null
+        }
+      ],
+      "images": [
+        {
+          "src": "/assets/images/blog/1790762353-d8cbf2f650f8.jpg",
+          "localPublicPath": "/assets/images/blog/1790762353-d8cbf2f650f8.jpg",
+          "alt": "What Are the Most Cost-Effective Tips for House Moving?",
+          "width": null,
+          "height": null,
+          "className": "blog-card__image"
+        },
+        {
+          "src": "/assets/images/blog/1790762455-40b36c92e5ea.jpg",
+          "localPublicPath": "/assets/images/blog/1790762455-40b36c92e5ea.jpg",
+          "alt": "What’s The Best Way to Find Local Movers You Can Trust?",
+          "width": null,
+          "height": null,
+          "className": "blog-card__image"
+        },
+        {
+          "src": "/assets/images/blog/1790762501-0a1084afa03c.jpg",
+          "localPublicPath": "/assets/images/blog/1790762501-0a1084afa03c.jpg",
+          "alt": "Things to keep in mind before opting for local moving company",
+          "width": null,
+          "height": null,
+          "className": "blog-card__image"
+        }
+      ],
+      "faqs": [],
+      "textContent": "All Guides (3) Commercial Relocation (3) Junk Removal (1) Long Distance Moving (1) Moving Tips (15) Packing & Specialty Moving (4) Residential Moving (3) Search Residential Moving 3 min read • Dec 1, 2025 What Are the Most Cost-Effective Tips for House Moving? Moving is not only stressful but a costly affair, too. Apart from that, it kills your energy and time. However, while you hire professional house movers, it sav... G Galaxy Movers Read Guide → Residential Moving 3 min read • Oct 1, 2025 What’s The Best Way to Find Local Movers You Can Trust? Relocating is never easy, especially when you plan to do things all by yourself. However, this can be made easy by picking the appropriate moving company. They ... G Galaxy Movers Read Guide → Residential Moving 3 min read • Aug 29, 2025 Things to keep in mind before opting for local moving company If you are thinking about relocating from one place to another, then there are a number of challenges that you might have to face. So when you are hiring a movi... G Galaxy Movers Read Guide →"
+    }
+  ],
+  "mainHtml": "<!-- Hero Banner -->\n    <section class=\"blog-hero\">\n        <div class=\"site-container\">\n            <div class=\"blog-hero__badge\">\n                <svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><path d=\"M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z\"></path><polyline points=\"14 2 14 8 20 8\"></polyline><line x1=\"16\" y1=\"13\" x2=\"8\" y2=\"13\"></line><line x1=\"16\" y1=\"17\" x2=\"8\" y2=\"17\"></line></svg>\n                Galaxy Movers Blog &amp; Guides\n            </div>\n            <h1 class=\"blog-hero__title\">\n                Moving Insights &amp; <span>Expert Advice</span>\n            </h1>\n            <p class=\"blog-hero__lead\">\n                Explore professional packing strategies, cost-saving relocation guides, and local Saskatchewan moving tips written by experienced moving professionals.\n            </p>\n        </div>\n    </section>\n\n    <!-- Toolbar: Categories & Search -->\n    <div class=\"site-container\">\n        <div class=\"blog-toolbar\">\n            <!-- Category Pills -->\n            <div class=\"blog-pills\">\n                <a class=\"blog-pill blog-pill--inactive\" href=\"/blog/\">\n                    All Guides (3)\n                </a>\n                                                            <a class=\"blog-pill blog-pill--inactive\" href=\"/blog/?category=Commercial+Relocation\">\n                            Commercial Relocation (3)\n                        </a>\n                                            <a class=\"blog-pill blog-pill--inactive\" href=\"/blog/?category=Junk+Removal\">\n                            Junk Removal (1)\n                        </a>\n                                            <a class=\"blog-pill blog-pill--inactive\" href=\"/blog/?category=Long+Distance+Moving\">\n                            Long Distance Moving (1)\n                        </a>\n                                            <a class=\"blog-pill blog-pill--inactive\" href=\"/blog/?category=Moving+Tips\">\n                            Moving Tips (15)\n                        </a>\n                                            <a class=\"blog-pill blog-pill--inactive\" href=\"/blog/?category=Packing+%26+Specialty+Moving\">\n                            Packing &amp; Specialty Moving (4)\n                        </a>\n                                            <a class=\"blog-pill blog-pill--active\" href=\"/blog/?category=Residential+Moving\">\n                            Residential Moving (3)\n                        </a>\n                                                </div>\n\n            <!-- Search Form -->\n            <form class=\"blog-search-box\" action=\"/blog/\" method=\"GET\">\n                                    <input type=\"hidden\" name=\"category\" value=\"Residential Moving\">\n                                <input class=\"blog-search-input\" type=\"text\" name=\"q\" value=\"\" placeholder=\"Search moving guides...\">\n                <button class=\"blog-search-submit\" type=\"submit\">Search</button>\n            </form>\n        </div>\n\n        <!-- Articles Grid -->\n        <div class=\"blog-grid\">\n                                            <a class=\"blog-card\" href=\"/what-are-the-most-cost-effective-tips-for-house-moving\">\n                    <div class=\"blog-card__image-wrap\">\n                        <img class=\"blog-card__image\" src=\"/assets/images/blog/1790762353-d8cbf2f650f8.jpg\" alt=\"What Are the Most Cost-Effective Tips for House Moving?\" loading=\"lazy\">\n                        <span class=\"blog-card__category\">Residential Moving</span>\n                    </div>\n                    <div class=\"blog-card__body\">\n                        <div class=\"blog-card__meta\">\n                            <span class=\"blog-card__meta-item\">\n                                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                                3 min read\n                            </span>\n                            <span>•</span>\n                            <span class=\"blog-card__meta-item\">\n                                Dec 1, 2025                            </span>\n                        </div>\n                        <h2 class=\"blog-card__title\">\n                            What Are the Most Cost-Effective Tips for House Moving?                        </h2>\n                        <p class=\"blog-card__excerpt\">\n                            Moving is not only stressful but a costly affair, too. Apart from that, it kills your energy and time. However, while you hire professional house movers, it sav...                        </p>\n                        <div class=\"blog-card__footer\">\n                            <div class=\"blog-card__author\">\n                                <div class=\"blog-card__avatar\">G</div>\n                                <span class=\"blog-card__author-name\">Galaxy Movers</span>\n                            </div>\n                            <span class=\"blog-card__readmore\">\n                                Read Guide →\n                            </span>\n                        </div>\n                    </div>\n                </a>\n                                            <a class=\"blog-card\" href=\"/whats-the-best-way-to-find-local-movers-you-can-trust\">\n                    <div class=\"blog-card__image-wrap\">\n                        <img class=\"blog-card__image\" src=\"/assets/images/blog/1790762455-40b36c92e5ea.jpg\" alt=\"What’s The Best Way to Find Local Movers You Can Trust?\" loading=\"lazy\">\n                        <span class=\"blog-card__category\">Residential Moving</span>\n                    </div>\n                    <div class=\"blog-card__body\">\n                        <div class=\"blog-card__meta\">\n                            <span class=\"blog-card__meta-item\">\n                                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                                3 min read\n                            </span>\n                            <span>•</span>\n                            <span class=\"blog-card__meta-item\">\n                                Oct 1, 2025                            </span>\n                        </div>\n                        <h2 class=\"blog-card__title\">\n                            What’s The Best Way to Find Local Movers You Can Trust?                        </h2>\n                        <p class=\"blog-card__excerpt\">\n                            Relocating is never easy, especially when you plan to do things all by yourself. However, this can be made easy by picking the appropriate moving company. They ...                        </p>\n                        <div class=\"blog-card__footer\">\n                            <div class=\"blog-card__author\">\n                                <div class=\"blog-card__avatar\">G</div>\n                                <span class=\"blog-card__author-name\">Galaxy Movers</span>\n                            </div>\n                            <span class=\"blog-card__readmore\">\n                                Read Guide →\n                            </span>\n                        </div>\n                    </div>\n                </a>\n                                            <a class=\"blog-card\" href=\"/things-to-keep-in-mind-before-opting-for-local-moving-company\">\n                    <div class=\"blog-card__image-wrap\">\n                        <img class=\"blog-card__image\" src=\"/assets/images/blog/1790762501-0a1084afa03c.jpg\" alt=\"Things to keep in mind before opting for local moving company\" loading=\"lazy\">\n                        <span class=\"blog-card__category\">Residential Moving</span>\n                    </div>\n                    <div class=\"blog-card__body\">\n                        <div class=\"blog-card__meta\">\n                            <span class=\"blog-card__meta-item\">\n                                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n                                3 min read\n                            </span>\n                            <span>•</span>\n                            <span class=\"blog-card__meta-item\">\n                                Aug 29, 2025                            </span>\n                        </div>\n                        <h2 class=\"blog-card__title\">\n                            Things to keep in mind before opting for local moving company                        </h2>\n                        <p class=\"blog-card__excerpt\">\n                            If you are thinking about relocating from one place to another, then there are a number of challenges that you might have to face. So when you are hiring a movi...                        </p>\n                        <div class=\"blog-card__footer\">\n                            <div class=\"blog-card__author\">\n                                <div class=\"blog-card__avatar\">G</div>\n                                <span class=\"blog-card__author-name\">Galaxy Movers</span>\n                            </div>\n                            <span class=\"blog-card__readmore\">\n                                Read Guide →\n                            </span>\n                        </div>\n                    </div>\n                </a>\n                    </div>\n    </div>"
+}

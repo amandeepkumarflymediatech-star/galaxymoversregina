@@ -1,0 +1,440 @@
+{
+  "url": "https://galaxymoversregina.ca/contact-us/",
+  "requestedUrl": "https://galaxymoversregina.ca/contact-us/",
+  "route": "/contact-us",
+  "slug": "contact-us",
+  "pageType": "core",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/contact-us/index.html",
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://galaxymoversregina.ca/contact-us/",
+    "lastmod": "2026-10-28",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  "seo": {
+    "title": "Contact Us - Galaxy Movers Regina",
+    "metaDescription": "Get in touch with Galaxy Movers Regina for professional moving services in your area. Contact us today for relocations across Regina.",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/contact-us/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "Contact Us - Galaxy Movers Regina",
+      "og:description": "Get in touch with Galaxy Movers Regina for professional moving services in your area. Contact us today for relocations across Regina.",
+      "og:url": "https://galaxymoversregina.ca/contact-us/",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Get in touch with Galaxy Movers Regina for professional moving services in your area. Contact us today for relocations across Regina."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Contact Us - Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Get in touch with Galaxy Movers Regina for professional moving services in your area. Contact us today for relocations across Regina."
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/contact-us/"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "Contact Us"
+    ],
+    "h2": [
+      "Speak With Us Today",
+      "Send Us an Inquiry",
+      "Find Galaxy Movers Regina"
+    ],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 156,
+  "faqs": [],
+  "forms": [
+    {
+      "id": null,
+      "className": "contact-form quote-form",
+      "action": "/api/contact-form.php",
+      "method": "POST",
+      "submitText": "Submit Message ↗",
+      "hiddenFields": {},
+      "fields": [
+        {
+          "name": "full_name",
+          "id": "contact-name",
+          "type": "text",
+          "label": "Full Name",
+          "placeholder": "John Doe",
+          "required": true
+        },
+        {
+          "name": "email",
+          "id": "contact-email",
+          "type": "email",
+          "label": "Email Address",
+          "placeholder": "john@example.com",
+          "required": true
+        },
+        {
+          "name": "mobile",
+          "id": "contact-mobile",
+          "type": "tel",
+          "label": "Phone Number",
+          "placeholder": "(306) 555-0199",
+          "required": true
+        },
+        {
+          "name": "subject",
+          "id": "contact-subject",
+          "type": "select",
+          "label": "Inquiry Type / Subject",
+          "placeholder": null,
+          "required": true,
+          "options": [
+            {
+              "value": "General Inquiry",
+              "label": "General Inquiry",
+              "disabled": false
+            },
+            {
+              "value": "Quote Request",
+              "label": "Quote Request",
+              "disabled": false
+            },
+            {
+              "value": "Residential Move",
+              "label": "Residential Move",
+              "disabled": false
+            },
+            {
+              "value": "Commercial Move",
+              "label": "Commercial Move",
+              "disabled": false
+            },
+            {
+              "value": "Long Distance Move",
+              "label": "Long Distance Move",
+              "disabled": false
+            },
+            {
+              "value": "Storage Inquiry",
+              "label": "Storage Inquiry",
+              "disabled": false
+            }
+          ]
+        },
+        {
+          "name": "comments",
+          "id": "contact-message",
+          "type": "textarea",
+          "label": "How can we help you?",
+          "placeholder": "Share your move details, preferred dates, or any special requirements...",
+          "required": true
+        }
+      ]
+    }
+  ],
+  "media": [],
+  "links": {
+    "internal": [],
+    "external": [
+      "https://share.google/i2Qs6NdDdkPJMD1BL",
+      "https://wa.me/13064500708"
+    ],
+    "tel": [
+      "tel:3064500708"
+    ],
+    "mailto": [
+      "mailto:galaxymoversregina@outlook.com"
+    ]
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5",
+      "/../assets/css/content-pages.css"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "contact-hero home-hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Contact Us"
+        }
+      ],
+      "paragraphs": [
+        "Contact Galaxy Movers Regina",
+        "Have questions about your upcoming move or need a custom moving quote? Our friendly team in Regina is ready to help you plan with confidence."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Contact Galaxy Movers Regina Contact Us Have questions about your upcoming move or need a custom moving quote? Our friendly team in Regina is ready to help you plan with confidence."
+    },
+    {
+      "index": 1,
+      "tag": "div",
+      "id": null,
+      "className": "contact-section-break",
+      "headings": [],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": ""
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": null,
+      "className": "contact-details-section home-section quote-section",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Speak With Us Today"
+        },
+        {
+          "level": "h2",
+          "text": "Send Us an Inquiry"
+        }
+      ],
+      "paragraphs": [
+        "Direct assistance",
+        "Call, email or visit us in Regina. We're available 7 days a week to answer your moving questions and provide upfront pricing.",
+        "Send a message"
+      ],
+      "lists": [],
+      "buttons": [
+        {
+          "text": "Submit Message ↗",
+          "href": null
+        }
+      ],
+      "images": [],
+      "faqs": [],
+      "textContent": "Direct assistance Speak With Us Today Call, email or visit us in Regina. We're available 7 days a week to answer your moving questions and provide upfront pricing. ☎ Call us directly 306 450 0708 @ Email our team galaxymoversregina@outlook.com ⌖ Office address 2601 14 Ave unit 8, Regina, SK S4P 2V2 ◉ Chat on WhatsApp +13064500708 Send a message Send Us an Inquiry Leave this field blank Full Name Email Address Phone Number Inquiry Type / Subject General Inquiry Quote Request Residential Move Commercial Move Long Distance Move Storage Inquiry How can we help you? Submit Message ↗"
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "id": null,
+      "className": "contact-map-section",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Find Galaxy Movers Regina"
+        }
+      ],
+      "paragraphs": [
+        "Visit us in Regina",
+        "Our team is ready to help with your next move. Find our Regina office on the map below."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Visit us in Regina Find Galaxy Movers Regina Our team is ready to help with your next move. Find our Regina office on the map below."
+    }
+  ],
+  "mainHtml": "<section class=\"contact-hero home-hero\">\n        <div class=\"site-container\">\n            <p class=\"eyebrow\">Contact Galaxy Movers Regina</p>\n            <h1>Contact <span>Us</span></h1>\n            <p class=\"home-hero__lead\">Have questions about your upcoming move or need a custom moving quote? Our friendly team in Regina is ready to help you plan with confidence.</p>\n        </div>\n    </section>\n\n    <div class=\"contact-section-break\" aria-hidden=\"true\"></div>\n\n    <section class=\"contact-details-section home-section quote-section\">\n        <div class=\"site-container quote-section__grid\">\n            <div class=\"quote-section__intro contact-assistance\">\n                <p class=\"eyebrow\">Direct assistance</p>\n                <h2>Speak With Us Today</h2>\n                <p>Call, email or visit us in Regina. We're available 7 days a week to answer your moving questions and provide upfront pricing.</p>\n\n                <div class=\"contact-details-list\">\n                    <a class=\"contact-detail\" href=\"tel:3064500708\">\n                        <span class=\"contact-detail__icon\" aria-hidden=\"true\">☎</span>\n                        <span class=\"contact-detail__content\">\n                            <span>Call us directly</span>\n                            <strong>306 450 0708</strong>\n                        </span>\n                    </a>\n                    <a class=\"contact-detail\" href=\"mailto:galaxymoversregina@outlook.com\">\n                        <span class=\"contact-detail__icon\" aria-hidden=\"true\">@</span>\n                        <span class=\"contact-detail__content\">\n                            <span>Email our team</span>\n                            <strong>galaxymoversregina@outlook.com</strong>\n                        </span>\n                    </a>\n                    <a class=\"contact-detail\" href=\"https://share.google/i2Qs6NdDdkPJMD1BL\" target=\"_blank\" rel=\"noopener noreferrer\">\n                        <span class=\"contact-detail__icon\" aria-hidden=\"true\">⌖</span>\n                        <span class=\"contact-detail__content\">\n                            <span>Office address</span>\n                            <strong>2601 14 Ave unit 8, Regina, SK S4P 2V2</strong>\n                        </span>\n                    </a>\n                                            <a class=\"contact-detail contact-detail--whatsapp\" href=\"https://wa.me/13064500708\" target=\"_blank\" rel=\"noopener noreferrer\">\n                            <span class=\"contact-detail__icon\" aria-hidden=\"true\">◉</span>\n                            <span class=\"contact-detail__content\">\n                                <span>Chat on WhatsApp</span>\n                                <strong>+13064500708</strong>\n                            </span>\n                        </a>\n                                    </div>\n            </div>\n\n            <div class=\"contact-form-card service-form-card\">\n                <p class=\"eyebrow\">Send a message</p>\n                <h2>Send Us an Inquiry</h2>\n\n                \n                \n                <form class=\"contact-form quote-form\" action=\"/api/contact-form.php\" method=\"post\">\n                    <!-- Anti-Spam Security Shield -->\n<input type=\"hidden\" name=\"sp_token\" value=\"MTc5NjcxMzUxNHwxMDYuMjE5LjY1fGFhNmExMzk4OWQ1YWQ2MTc1ODA1ZGIzN2U3YTY5ZWI3NDk2YzkxOWRlNGZhNWI0ZWEyZTliZTY3ZTY5OWI3YjI=\">\n<div class=\"website-meta-field\" style=\"display:none !important; visibility:hidden !important; position:absolute !important; left:-9999px !important; top:-9999px !important; width:0 !important; height:0 !important; opacity:0 !important; pointer-events:none !important;\" aria-hidden=\"true\" tabindex=\"-1\">\n    <label>Leave this field blank</label>\n    <input type=\"text\" name=\"form_website_url\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n    <input type=\"text\" name=\"business_tax_id\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n    <input type=\"text\" name=\"extra_notes_empty\" value=\"\" autocomplete=\"off\" tabindex=\"-1\">\n</div>                    <div class=\"form-grid\">\n                        <div class=\"form-field\">\n                            <label for=\"contact-name\">Full Name</label>\n                            <input id=\"contact-name\" name=\"full_name\" type=\"text\" autocomplete=\"name\" required=\"\" placeholder=\"John Doe\">\n                        </div>\n                        <div class=\"form-field\">\n                            <label for=\"contact-email\">Email Address</label>\n                            <input id=\"contact-email\" name=\"email\" type=\"email\" autocomplete=\"email\" required=\"\" placeholder=\"john@example.com\">\n                        </div>\n                        <div class=\"form-field\">\n                            <label for=\"contact-mobile\">Phone Number</label>\n                            <input id=\"contact-mobile\" name=\"mobile\" type=\"tel\" autocomplete=\"tel\" required=\"\" placeholder=\"(306) 555-0199\">\n                        </div>\n                        <div class=\"form-field\">\n                            <label for=\"contact-subject\">Inquiry Type / Subject</label>\n                            <select id=\"contact-subject\" name=\"subject\" required=\"\">\n                                <option value=\"General Inquiry\">General Inquiry</option>\n                                <option value=\"Quote Request\">Quote Request</option>\n                                <option value=\"Residential Move\">Residential Move</option>\n                                <option value=\"Commercial Move\">Commercial Move</option>\n                                <option value=\"Long Distance Move\">Long Distance Move</option>\n                                <option value=\"Storage Inquiry\">Storage Inquiry</option>\n                            </select>\n                        </div>\n                        <div class=\"form-field form-field--wide\">\n                            <label for=\"contact-message\">How can we help you?</label>\n                            <textarea id=\"contact-message\" name=\"comments\" rows=\"4\" required=\"\" placeholder=\"Share your move details, preferred dates, or any special requirements...\"></textarea>\n                        </div>\n                    </div>\n                    <button class=\"button button--primary\" type=\"submit\">\n                        Submit Message <span aria-hidden=\"true\">↗</span>\n                    </button>\n                </form>\n            </div>\n        </div>\n    </section>\n\n    <section class=\"contact-map-section\">\n        <div class=\"site-container\">\n            <div class=\"section-heading section-heading--center\">\n                <p class=\"eyebrow\">Visit us in Regina</p>\n                <h2>Find Galaxy Movers Regina</h2>\n                <p>Our team is ready to help with your next move. Find our Regina office on the map below.</p>\n            </div>\n            <div class=\"contact-map-frame\">\n                <iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10163.408286066406!2d-104.63547955209255!3d50.443856!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x531e9f221f4e973b%3A0xe5cb14b9a4135ef8!2sGalaxy%20Movers%20Regina%20Ltd.%20-%20Best%20Packers%20%26%20Movers%20in%20Regina%2C%20Local%20Movers%2C%20Commercial%20Movers%2C%20House%20Movers!5e0!3m2!1sen!2sus!4v1790685808114!5m2!1sen!2sus\" title=\"Galaxy Movers Regina location map\" width=\"600\" height=\"450\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\"></iframe>\n            </div>\n        </div>\n    </section>"
+}

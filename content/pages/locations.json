@@ -1,0 +1,333 @@
+{
+  "url": "https://galaxymoversregina.ca/locations/",
+  "requestedUrl": "https://galaxymoversregina.ca/locations/",
+  "route": "/locations",
+  "slug": "locations",
+  "pageType": "locations-directory",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/locations/index.html",
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://galaxymoversregina.ca/locations/",
+    "lastmod": "2026-10-28",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  "seo": {
+    "title": "Moving Company Locations in Regina and Saskatchewan",
+    "metaDescription": "Find trusted movers in Regina and nearby Saskatchewan. Galaxy Movers Regina offers reliable residential and commercial moving services.",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/locations/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "Moving Company Locations in Regina and Saskatchewan",
+      "og:description": "Find trusted movers in Regina and nearby Saskatchewan. Galaxy Movers Regina offers reliable residential and commercial moving services.",
+      "og:url": "https://galaxymoversregina.ca/locations/",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Find trusted movers in Regina and nearby Saskatchewan. Galaxy Movers Regina offers reliable residential and commercial moving services."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Moving Company Locations in Regina and Saskatchewan"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Find trusted movers in Regina and nearby Saskatchewan. Galaxy Movers Regina offers reliable residential and commercial moving services."
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/locations/"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca",
+      "missing_h1"
+    ]
+  },
+  "headings": {
+    "h1": [],
+    "h2": [
+      "Quick Links",
+      "Popular Services",
+      "Contact"
+    ],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 84,
+  "faqs": [],
+  "forms": [],
+  "media": [],
+  "links": {
+    "internal": [
+      "/movers-in-abbey/",
+      "/movers-in-aberdeen/",
+      "/movers-in-abernethy/",
+      "/movers-in-air-ronge/",
+      "/movers-in-alameda/",
+      "/movers-in-albertville/",
+      "/movers-in-alice-beach/",
+      "/movers-in-alida/",
+      "/movers-in-allan/",
+      "/movers-in-alvena/",
+      "/movers-in-arborfield/",
+      "/movers-in-argyle-park-englewood/",
+      "/movers-in-belle-plaine/",
+      "/movers-in-chamberlain/",
+      "/movers-in-fort-quappelle/",
+      "/movers-in-garden-ridge/",
+      "/movers-in-lakeridge/",
+      "/movers-in-moosomin/",
+      "/movers-in-uplands/",
+      "/movers-in-weyburn/",
+      "/movers-in-white-city/",
+      "/movers-in-yorkton/",
+      "/movers-in-zealandia/",
+      "/movers-in-zelma/",
+      "/movers-in-zenon-park/"
+    ],
+    "external": [],
+    "tel": [],
+    "mailto": []
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5",
+      "/assets/css/locations.css"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "div",
+      "id": null,
+      "className": "site-container",
+      "headings": [],
+      "paragraphs": [],
+      "lists": [
+        {
+          "type": "ul",
+          "items": [
+            "Movers in Abbey",
+            "Movers in Aberdeen",
+            "Movers in Abernethy",
+            "Movers in Air Ronge",
+            "Movers in Alameda",
+            "Movers in Albertville",
+            "Movers in Alice Beach",
+            "Movers in Alida",
+            "Movers in Allan",
+            "Movers in Alvena",
+            "Movers in Arborfield",
+            "Movers in Argyle Park Englewood",
+            "Movers in Belle Plaine",
+            "Movers in Chamberlain",
+            "Movers in Fort Qu’Appelle",
+            "Movers in Garden Ridge",
+            "Movers in Lakeridge",
+            "Movers in Moosomin",
+            "Movers in Uplands",
+            "Movers in Weyburn",
+            "Movers in White City",
+            "Movers in Yorkton",
+            "Movers in Zealandia",
+            "Movers in Zelma",
+            "Movers in Zenon Park"
+          ]
+        }
+      ],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Movers in Abbey Movers in Aberdeen Movers in Abernethy Movers in Air Ronge Movers in Alameda Movers in Albertville Movers in Alice Beach Movers in Alida Movers in Allan Movers in Alvena Movers in Arborfield Movers in Argyle Park Englewood Movers in Belle Plaine Movers in Chamberlain Movers in Fort Qu’Appelle Movers in Garden Ridge Movers in Lakeridge Movers in Moosomin Movers in Uplands Movers in Weyburn Movers in White City Movers in Yorkton Movers in Zealandia Movers in Zelma Movers in Zenon Park"
+    }
+  ],
+  "mainHtml": "<div class=\"site-container\">\n        <ul class=\"locations-index__list\">\n                            <li><a href=\"/movers-in-abbey/\">Movers in Abbey</a></li>\n                            <li><a href=\"/movers-in-aberdeen/\">Movers in Aberdeen</a></li>\n                            <li><a href=\"/movers-in-abernethy/\">Movers in Abernethy</a></li>\n                            <li><a href=\"/movers-in-air-ronge/\">Movers in Air Ronge</a></li>\n                            <li><a href=\"/movers-in-alameda/\">Movers in Alameda</a></li>\n                            <li><a href=\"/movers-in-albertville/\">Movers in Albertville</a></li>\n                            <li><a href=\"/movers-in-alice-beach/\">Movers in Alice Beach</a></li>\n                            <li><a href=\"/movers-in-alida/\">Movers in Alida</a></li>\n                            <li><a href=\"/movers-in-allan/\">Movers in Allan</a></li>\n                            <li><a href=\"/movers-in-alvena/\">Movers in Alvena</a></li>\n                            <li><a href=\"/movers-in-arborfield/\">Movers in Arborfield</a></li>\n                            <li><a href=\"/movers-in-argyle-park-englewood/\">Movers in Argyle Park Englewood</a></li>\n                            <li><a href=\"/movers-in-belle-plaine/\">Movers in Belle Plaine</a></li>\n                            <li><a href=\"/movers-in-chamberlain/\">Movers in Chamberlain</a></li>\n                            <li><a href=\"/movers-in-fort-quappelle/\">Movers in Fort Qu’Appelle</a></li>\n                            <li><a href=\"/movers-in-garden-ridge/\">Movers in Garden Ridge</a></li>\n                            <li><a href=\"/movers-in-lakeridge/\">Movers in Lakeridge</a></li>\n                            <li><a href=\"/movers-in-moosomin/\">Movers in Moosomin</a></li>\n                            <li><a href=\"/movers-in-uplands/\">Movers in Uplands</a></li>\n                            <li><a href=\"/movers-in-weyburn/\">Movers in Weyburn</a></li>\n                            <li><a href=\"/movers-in-white-city/\">Movers in White City</a></li>\n                            <li><a href=\"/movers-in-yorkton/\">Movers in Yorkton</a></li>\n                            <li><a href=\"/movers-in-zealandia/\">Movers in Zealandia</a></li>\n                            <li><a href=\"/movers-in-zelma/\">Movers in Zelma</a></li>\n                            <li><a href=\"/movers-in-zenon-park/\">Movers in Zenon Park</a></li>\n                    </ul>\n    </div>"
+}

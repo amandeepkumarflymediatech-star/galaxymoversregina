@@ -1,0 +1,70 @@
+{
+  "route": "/locations",
+  "slug": "locations",
+  "pageType": "locations-directory",
+  "stylesheets": [
+    "/assets/css/style.css?v=2.5",
+    "/assets/css/header.css?v=2.5",
+    "/assets/css/footer.css?v=2.5",
+    "/assets/css/home.css?v=2.5",
+    "/assets/css/faq.css?v=2.5",
+    "/assets/css/about.css?v=2.5",
+    "/assets/css/content-pages.css?v=2.5",
+    "/assets/css/service-page.css?v=2.5",
+    "/assets/css/blog-single.css?v=2.5",
+    "/assets/css/contact.css?v=2.5",
+    "/assets/css/responsive.css?v=2.5",
+    "/assets/css/locations.css"
+  ],
+  "inlineStyles": [],
+  "metadata": {
+    "title": "Moving Company Locations in Regina and Saskatchewan",
+    "description": "Find trusted movers in Regina and nearby Saskatchewan. Galaxy Movers Regina offers reliable residential and commercial moving services.",
+    "alternates": {
+      "canonical": "https://galaxymoversregina.ca/locations/"
+    },
+    "robots": "index, follow",
+    "openGraph": {
+      "title": "Moving Company Locations in Regina and Saskatchewan",
+      "description": "Find trusted movers in Regina and nearby Saskatchewan. Galaxy Movers Regina offers reliable residential and commercial moving services.",
+      "url": "https://galaxymoversregina.ca/locations/",
+      "siteName": "Galaxy Movers Regina",
+      "type": "website",
+      "images": [
+        {
+          "url": "https://galaxymoversregina.ca/assets/images/social-share.png",
+          "width": 1200,
+          "height": 630
+        }
+      ]
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Galaxy Movers Regina",
+      "description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "images": [
+        "https://galaxymoversregina.ca/assets/images/social-share.png"
+      ]
+    }
+  },
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "MovingCompany",
+      "name": "Galaxy Movers Regina",
+      "url": "https://galaxymoversregina.ca/",
+      "logo": "https://galaxymoversregina.ca/assets/images/common/galaxy-movers-regina-logo.png",
+      "telephone": "306 450 0708",
+      "email": "galaxymoversregina@outlook.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+        "addressLocality": "Regina",
+        "addressRegion": "SK",
+        "addressCountry": "CA"
+      },
+      "priceRange": "$$"
+    }
+  ],
+  "contentHtml": "<main class=\"locations-index\">\n    <div class=\"site-container\">\n        <ul class=\"locations-index__list\">\n                            <li><a href=\"/movers-in-abbey/\">Movers in Abbey</a></li>\n                            <li><a href=\"/movers-in-aberdeen/\">Movers in Aberdeen</a></li>\n                            <li><a href=\"/movers-in-abernethy/\">Movers in Abernethy</a></li>\n                            <li><a href=\"/movers-in-air-ronge/\">Movers in Air Ronge</a></li>\n                            <li><a href=\"/movers-in-alameda/\">Movers in Alameda</a></li>\n                            <li><a href=\"/movers-in-albertville/\">Movers in Albertville</a></li>\n                            <li><a href=\"/movers-in-alice-beach/\">Movers in Alice Beach</a></li>\n                            <li><a href=\"/movers-in-alida/\">Movers in Alida</a></li>\n                            <li><a href=\"/movers-in-allan/\">Movers in Allan</a></li>\n                            <li><a href=\"/movers-in-alvena/\">Movers in Alvena</a></li>\n                            <li><a href=\"/movers-in-arborfield/\">Movers in Arborfield</a></li>\n                            <li><a href=\"/movers-in-argyle-park-englewood/\">Movers in Argyle Park Englewood</a></li>\n                            <li><a href=\"/movers-in-belle-plaine/\">Movers in Belle Plaine</a></li>\n                            <li><a href=\"/movers-in-chamberlain/\">Movers in Chamberlain</a></li>\n                            <li><a href=\"/movers-in-fort-quappelle/\">Movers in Fort Qu’Appelle</a></li>\n                            <li><a href=\"/movers-in-garden-ridge/\">Movers in Garden Ridge</a></li>\n                            <li><a href=\"/movers-in-lakeridge/\">Movers in Lakeridge</a></li>\n                            <li><a href=\"/movers-in-moosomin/\">Movers in Moosomin</a></li>\n                            <li><a href=\"/movers-in-uplands/\">Movers in Uplands</a></li>\n                            <li><a href=\"/movers-in-weyburn/\">Movers in Weyburn</a></li>\n                            <li><a href=\"/movers-in-white-city/\">Movers in White City</a></li>\n                            <li><a href=\"/movers-in-yorkton/\">Movers in Yorkton</a></li>\n                            <li><a href=\"/movers-in-zealandia/\">Movers in Zealandia</a></li>\n                            <li><a href=\"/movers-in-zelma/\">Movers in Zelma</a></li>\n                            <li><a href=\"/movers-in-zenon-park/\">Movers in Zenon Park</a></li>\n                    </ul>\n    </div>\n</main>"
+}

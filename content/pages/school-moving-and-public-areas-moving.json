@@ -1,0 +1,808 @@
+{
+  "url": "https://galaxymoversregina.ca/school-moving-and-public-areas-moving/",
+  "requestedUrl": "https://galaxymoversregina.ca/school-moving-and-public-areas-moving/",
+  "route": "/school-moving-and-public-areas-moving",
+  "slug": "school-moving-and-public-areas-moving",
+  "pageType": "service",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/school-moving-and-public-areas-moving/index.html",
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://galaxymoversregina.ca/school-moving-and-public-areas-moving/",
+    "lastmod": "2026-10-28",
+    "changefreq": "weekly",
+    "priority": "0.85"
+  },
+  "seo": {
+    "title": "School & Public Area Moving Service Regina, Saskatchewan",
+    "metaDescription": "We provide professional school and public area moving services in Regina. Trust Galaxy Movers experienced team for safe, efficient, and organized relocations.",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/school-moving-and-public-areas-moving/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "School & Public Area Moving Service Regina, Saskatchewan",
+      "og:description": "We provide professional school and public area moving services in Regina. Trust Galaxy Movers experienced team for safe, efficient, and organized relocations.",
+      "og:url": "https://galaxymoversregina.ca/school-moving-and-public-areas-moving/",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "We provide professional school and public area moving services in Regina. Trust Galaxy Movers experienced team for safe, efficient, and organized relocations."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "School & Public Area Moving Service Regina, Saskatchewan"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "We provide professional school and public area moving services in Regina. Trust Galaxy Movers experienced team for safe, efficient, and organized relocations."
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/school-moving-and-public-areas-moving/"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "School and Public Area Moving Service Regina"
+    ],
+    "h2": [
+      "Professional School and Public Area Moving Services in Regina, SK",
+      "Why hire us for School and Public Area Moving Services in Regina, SK?",
+      "Secure School and Public Area Moving Services in Regina, SK"
+    ],
+    "h3": [
+      "Experienced Professionals:",
+      "Attention to Detail:",
+      "Disruption is Minimized:",
+      "Reliable Service:"
+    ],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 393,
+  "faqs": [],
+  "forms": [],
+  "media": [
+    {
+      "src": "/assets/images/services/commercial/image_1790595291977.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595291977.png",
+      "alt": "Galaxy Movers Regina team handling a public area move",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595072626.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595072626.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 1",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595075811.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595075811.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 2",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595082620.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595082620.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 3",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595192821.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595192821.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 4",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595199233.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595199233.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 5",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595209494.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595209494.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 6",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595212939.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595212939.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 7",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595217508.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595217508.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 8",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595220744.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595220744.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 9",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595224618.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595224618.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 10",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595227627.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595227627.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 11",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595235241.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595235241.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 12",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595238365.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595238365.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 13",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595257909.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595257909.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 14",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595262014.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595262014.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 15",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595271378.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595271378.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 16",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595280260.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595280260.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 17",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595288279.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595288279.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 18",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595291977.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595291977.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 19",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595296436.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595296436.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 20",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595333002.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595333002.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 21",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595338665.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595338665.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 22",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595349134.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595349134.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 23",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595352631.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595352631.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 24",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595361342.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595361342.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 25",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595365797.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595365797.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 26",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595368950.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595368950.png",
+      "alt": "Galaxy Movers Regina school and public area moving service photo 27",
+      "width": null,
+      "height": null,
+      "className": null
+    }
+  ],
+  "links": {
+    "internal": [
+      "/contact-us/"
+    ],
+    "external": [],
+    "tel": [],
+    "mailto": []
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "faq-hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "School and Public Area Moving Service Regina"
+        }
+      ],
+      "paragraphs": [
+        "School and Public Area Moving Service Regina",
+        "Professional School and Public Area Moving Services in Regina, SK"
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "School and Public Area Moving Service Regina School and Public Area Moving Service Regina Professional School and Public Area Moving Services in Regina, SK S"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "school-public-body",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Professional School and Public Area Moving Services in Regina, SK"
+        },
+        {
+          "level": "h2",
+          "text": "Why hire us for School and Public Area Moving Services in Regina, SK?"
+        },
+        {
+          "level": "h3",
+          "text": "Experienced Professionals:"
+        },
+        {
+          "level": "h3",
+          "text": "Attention to Detail:"
+        },
+        {
+          "level": "h3",
+          "text": "Disruption is Minimized:"
+        },
+        {
+          "level": "h3",
+          "text": "Reliable Service:"
+        },
+        {
+          "level": "h2",
+          "text": "Secure School and Public Area Moving Services in Regina, SK"
+        }
+      ],
+      "paragraphs": [
+        "Organized facility moves",
+        "At Galaxy Movers Regina, we truly understand that moving public areas and school can be a very daunting task. Thus, we provide our customers with comprehensive moving services such that libraries, schools as well as all other public facilities can be relocated efficiently and quickly.",
+        "We are equipped with experienced movers who can efficiently handle all your moving aspects such as transportation, packing, installation and setup. Also, we would work alongside with you such that a customized moving plan can be created for moving library, school or any other kind of public facility.",
+        "Why hire us",
+        "Our team is equipped with experienced professionals who would assist you in school and public area moving in and around the Regina, SK area.",
+        "We pay great attention to detail and make sure each of the item is handled with precision. In this way, you are bound to have an efficient and safe move.",
+        "With our meticulous planning downtime and disruption in day to day activities would be reduced.",
+        "You can bank upon us that the moving services would be provided within your budget and time.",
+        "Secure relocation support",
+        "We at Galaxy Movers Regina understand that minimizing the downtime is important for public areas and schools. Hence, we work in an efficient manner such that relocation can be done seamlessly. Also, we use specialized techniques and equipment such that all your valuable assets can be handled efficiently. So, when you opt for our services, then you can be rest assured that you are in safe hands. Thus, connect with us right away to know how we can help making your move a success."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "/assets/images/services/commercial/image_1790595291977.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595291977.png",
+          "alt": "Galaxy Movers Regina team handling a public area move",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "Public Move Ready Organized facility moves Professional School and Public Area Moving Services in Regina, SK At Galaxy Movers Regina, we truly understand that moving public areas and school can be a very daunting task. Thus, we provide our customers with comprehensive moving services such that libraries, schools as well as all other public facilities can be relocated efficiently and quickly. We are equipped with experienced movers who can efficiently handle all your moving aspects such as transportation, packing, installation and setup. Also, we would work alongside with you such that a customized moving plan can be created for moving library, school or any other kind of public facility. Why hire us Why hire us for School and Public Area Moving Services in Regina, SK? 01 Experienced Professionals: Our team is equipped with experienced professionals who would assist you in school and public area moving in and around the Regina, SK area. 02 Attention to Detail: We pay great attention to detail and make sure each of the item is handled with precision. In this way, you are bound to have an efficient and safe move. 03 Disruption is Minimized: With our meticulous planning downtime and disruption in day to day activities would be reduced. 04 Reliable Service: You can bank upon us that the moving services would be provided within your budget and time. Secure relocation support 04 Secure School and Public Area Moving Services in Regina, SK We at Galaxy Movers Regina understand that minimizing the downtime is important for public areas and schools. Hence, we work in an efficient manner such that relocation can be done seamlessly. Also, we use specialized techniques and equipment such that all your valuable assets can be handled efficiently. So, when you opt for our services, then you can be rest assured that you are in safe hands. Thus, connect with us right away to know how we can help making your move a success. Contact Us ↗"
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": "school-public-gallery",
+      "className": "service-gallery school-public-gallery",
+      "headings": [],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "/assets/images/services/commercial/image_1790595072626.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595072626.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 1",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595075811.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595075811.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 2",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595082620.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595082620.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 3",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595192821.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595192821.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 4",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595199233.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595199233.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 5",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595209494.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595209494.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 6",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595212939.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595212939.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 7",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595217508.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595217508.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 8",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595220744.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595220744.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 9",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595224618.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595224618.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 10",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595227627.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595227627.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 11",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595235241.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595235241.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 12",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595238365.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595238365.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 13",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595257909.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595257909.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 14",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595262014.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595262014.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 15",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595271378.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595271378.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 16",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595280260.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595280260.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 17",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595288279.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595288279.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 18",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595291977.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595291977.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 19",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595296436.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595296436.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 20",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595333002.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595333002.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 21",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595338665.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595338665.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 22",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595349134.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595349134.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 23",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595352631.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595352631.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 24",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595361342.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595361342.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 25",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595365797.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595365797.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 26",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595368950.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595368950.png",
+          "alt": "Galaxy Movers Regina school and public area moving service photo 27",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "27 photos ← → ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ Click any image to view it full screen × ← →"
+    }
+  ],
+  "mainHtml": "<section class=\"faq-hero\">\n        <div class=\"site-container faq-hero__inner\">\n            <div class=\"faq-hero__content\">\n                <p class=\"faq-eyebrow\">School and Public Area Moving Service Regina</p>\n                <h1>School and Public Area <span>Moving Service Regina</span></h1>\n                <p>Professional School and Public Area Moving Services in Regina, SK</p>\n            </div>\n            <div class=\"faq-hero__mark\" aria-hidden=\"true\"><span>S</span></div>\n        </div>\n    </section>\n\n    <section class=\"school-public-body\">\n        <div class=\"site-container\">\n            <div class=\"school-public-intro\">\n                <div class=\"school-public-intro__visual\">\n                    <img src=\"/assets/images/services/commercial/image_1790595291977.png\" alt=\"Galaxy Movers Regina team handling a public area move\">\n                    <div class=\"school-public-intro__badge\" aria-hidden=\"true\">\n                        <span>Public</span>\n                        <strong>Move</strong>\n                        <span>Ready</span>\n                    </div>\n                </div>\n                <div class=\"school-public-intro__copy\">\n                    <p class=\"faq-eyebrow\">Organized facility moves</p>\n                    <h2>Professional School and Public Area Moving Services in Regina, SK</h2>\n                    <p class=\"school-public-intro__lead\">At Galaxy Movers Regina, we truly understand that moving public areas and school can be a very daunting task. Thus, we provide our customers with comprehensive moving services such that libraries, schools as well as all other public facilities can be relocated efficiently and quickly.</p>\n                    <p class=\"school-public-intro__detail\">We are equipped with experienced movers who can efficiently handle all your moving aspects such as transportation, packing, installation and setup. Also, we would work alongside with you such that a customized moving plan can be created for moving library, school or any other kind of public facility.</p>\n                </div>\n            </div>\n\n            <section class=\"school-public-reasons\">\n                <div class=\"school-public-reasons__heading\">\n                    <p class=\"faq-eyebrow\">Why hire us</p>\n                    <h2>Why hire us for School and Public Area Moving Services in Regina, SK?</h2>\n                </div>\n\n                <div class=\"school-public-reasons__grid\">\n                    <article class=\"school-public-reason\">\n                        <span class=\"school-public-reason__number\">01</span>\n                        <h3>Experienced Professionals:</h3>\n                        <p>Our team is equipped with experienced professionals who would assist you in school and public area moving in and around the Regina, SK area.</p>\n                    </article>\n                    <article class=\"school-public-reason school-public-reason--dark\">\n                        <span class=\"school-public-reason__number\">02</span>\n                        <h3>Attention to Detail:</h3>\n                        <p>We pay great attention to detail and make sure each of the item is handled with precision. In this way, you are bound to have an efficient and safe move.</p>\n                    </article>\n                    <article class=\"school-public-reason\">\n                        <span class=\"school-public-reason__number\">03</span>\n                        <h3>Disruption is Minimized:</h3>\n                        <p>With our meticulous planning downtime and disruption in day to day activities would be reduced.</p>\n                    </article>\n                    <article class=\"school-public-reason\">\n                        <span class=\"school-public-reason__number\">04</span>\n                        <h3>Reliable Service:</h3>\n                        <p>You can bank upon us that the moving services would be provided within your budget and time.</p>\n                    </article>\n                </div>\n            </section>\n\n            <div class=\"school-public-contact\">\n                <div class=\"school-public-contact__label\">\n                    <p class=\"faq-eyebrow\">Secure relocation support</p>\n                    <span aria-hidden=\"true\">04</span>\n                </div>\n                <div>\n                    <h2>Secure School and Public Area Moving Services in Regina, SK</h2>\n                    <p>We at Galaxy Movers Regina understand that minimizing the downtime is important for public areas and schools. Hence, we work in an efficient manner such that relocation can be done seamlessly. Also, we use specialized techniques and equipment such that all your valuable assets can be handled efficiently. So, when you opt for our services, then you can be rest assured that you are in safe hands. Thus, connect with us right away to know how we can help making your move a success.</p>\n                    <a class=\"faq-button faq-button--solid\" href=\"/contact-us/\">Contact Us <span aria-hidden=\"true\">↗</span></a>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <section id=\"school-public-gallery\" class=\"service-gallery school-public-gallery\">\n        <div class=\"site-container\">\n                <div class=\"media-gallery\" data-gallery=\"\">\n        <div class=\"media-gallery__toolbar\">\n            <span class=\"media-gallery__count\">27 photos</span>\n            <div class=\"media-gallery__controls\">\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-prev=\"\" aria-label=\"Previous gallery image\" disabled=\"\">←</button>\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-next=\"\" aria-label=\"Next gallery image\">→</button>\n            </div>\n        </div>\n\n        <div class=\"media-gallery__viewport\">\n            <div class=\"media-gallery__track\" data-gallery-track=\"\">\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"0\" data-gallery-src=\"/assets/images/services/commercial/image_1790595072626.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 1\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 1\">\n                        <img src=\"/assets/images/services/commercial/image_1790595072626.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 1\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"1\" data-gallery-src=\"/assets/images/services/commercial/image_1790595075811.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 2\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 2\">\n                        <img src=\"/assets/images/services/commercial/image_1790595075811.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 2\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"2\" data-gallery-src=\"/assets/images/services/commercial/image_1790595082620.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 3\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 3\">\n                        <img src=\"/assets/images/services/commercial/image_1790595082620.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 3\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"3\" data-gallery-src=\"/assets/images/services/commercial/image_1790595192821.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 4\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 4\">\n                        <img src=\"/assets/images/services/commercial/image_1790595192821.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 4\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"4\" data-gallery-src=\"/assets/images/services/commercial/image_1790595199233.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 5\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 5\">\n                        <img src=\"/assets/images/services/commercial/image_1790595199233.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 5\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"5\" data-gallery-src=\"/assets/images/services/commercial/image_1790595209494.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 6\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 6\">\n                        <img src=\"/assets/images/services/commercial/image_1790595209494.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 6\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"6\" data-gallery-src=\"/assets/images/services/commercial/image_1790595212939.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 7\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 7\">\n                        <img src=\"/assets/images/services/commercial/image_1790595212939.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 7\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"7\" data-gallery-src=\"/assets/images/services/commercial/image_1790595217508.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 8\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 8\">\n                        <img src=\"/assets/images/services/commercial/image_1790595217508.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 8\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"8\" data-gallery-src=\"/assets/images/services/commercial/image_1790595220744.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 9\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 9\">\n                        <img src=\"/assets/images/services/commercial/image_1790595220744.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 9\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"9\" data-gallery-src=\"/assets/images/services/commercial/image_1790595224618.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 10\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 10\">\n                        <img src=\"/assets/images/services/commercial/image_1790595224618.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 10\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"10\" data-gallery-src=\"/assets/images/services/commercial/image_1790595227627.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 11\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 11\">\n                        <img src=\"/assets/images/services/commercial/image_1790595227627.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 11\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"11\" data-gallery-src=\"/assets/images/services/commercial/image_1790595235241.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 12\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 12\">\n                        <img src=\"/assets/images/services/commercial/image_1790595235241.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 12\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"12\" data-gallery-src=\"/assets/images/services/commercial/image_1790595238365.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 13\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 13\">\n                        <img src=\"/assets/images/services/commercial/image_1790595238365.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 13\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"13\" data-gallery-src=\"/assets/images/services/commercial/image_1790595257909.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 14\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 14\">\n                        <img src=\"/assets/images/services/commercial/image_1790595257909.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 14\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"14\" data-gallery-src=\"/assets/images/services/commercial/image_1790595262014.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 15\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 15\">\n                        <img src=\"/assets/images/services/commercial/image_1790595262014.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 15\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"15\" data-gallery-src=\"/assets/images/services/commercial/image_1790595271378.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 16\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 16\">\n                        <img src=\"/assets/images/services/commercial/image_1790595271378.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 16\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"16\" data-gallery-src=\"/assets/images/services/commercial/image_1790595280260.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 17\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 17\">\n                        <img src=\"/assets/images/services/commercial/image_1790595280260.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 17\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"17\" data-gallery-src=\"/assets/images/services/commercial/image_1790595288279.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 18\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 18\">\n                        <img src=\"/assets/images/services/commercial/image_1790595288279.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 18\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"18\" data-gallery-src=\"/assets/images/services/commercial/image_1790595291977.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 19\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 19\">\n                        <img src=\"/assets/images/services/commercial/image_1790595291977.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 19\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"19\" data-gallery-src=\"/assets/images/services/commercial/image_1790595296436.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 20\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 20\">\n                        <img src=\"/assets/images/services/commercial/image_1790595296436.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 20\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"20\" data-gallery-src=\"/assets/images/services/commercial/image_1790595333002.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 21\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 21\">\n                        <img src=\"/assets/images/services/commercial/image_1790595333002.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 21\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"21\" data-gallery-src=\"/assets/images/services/commercial/image_1790595338665.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 22\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 22\">\n                        <img src=\"/assets/images/services/commercial/image_1790595338665.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 22\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"22\" data-gallery-src=\"/assets/images/services/commercial/image_1790595349134.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 23\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 23\">\n                        <img src=\"/assets/images/services/commercial/image_1790595349134.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 23\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"23\" data-gallery-src=\"/assets/images/services/commercial/image_1790595352631.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 24\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 24\">\n                        <img src=\"/assets/images/services/commercial/image_1790595352631.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 24\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"24\" data-gallery-src=\"/assets/images/services/commercial/image_1790595361342.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 25\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 25\">\n                        <img src=\"/assets/images/services/commercial/image_1790595361342.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 25\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"25\" data-gallery-src=\"/assets/images/services/commercial/image_1790595365797.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 26\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 26\">\n                        <img src=\"/assets/images/services/commercial/image_1790595365797.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 26\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"26\" data-gallery-src=\"/assets/images/services/commercial/image_1790595368950.png\" data-gallery-alt=\"Galaxy Movers Regina school and public area moving service photo 27\" aria-label=\"Open Galaxy Movers Regina school and public area moving service photo 27\">\n                        <img src=\"/assets/images/services/commercial/image_1790595368950.png\" alt=\"Galaxy Movers Regina school and public area moving service photo 27\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                            </div>\n        </div>\n\n        <div class=\"media-gallery__hint\">Click any image to view it full screen</div>\n\n        <div class=\"media-lightbox\" data-gallery-lightbox=\"\" hidden=\"\">\n            <div class=\"media-lightbox__backdrop\" data-gallery-close=\"\"></div>\n            <div class=\"media-lightbox__dialog\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Commercial moving image viewer\">\n                <button class=\"media-lightbox__close\" type=\"button\" data-gallery-close=\"\" aria-label=\"Close image viewer\">×</button>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--prev\" type=\"button\" data-gallery-lightbox-prev=\"\" aria-label=\"Previous image\">←</button>\n                <figure class=\"media-lightbox__figure\">\n                    <img data-gallery-lightbox-image=\"\" src=\"\" alt=\"\">\n                    <figcaption data-gallery-lightbox-caption=\"\"></figcaption>\n                </figure>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--next\" type=\"button\" data-gallery-lightbox-next=\"\" aria-label=\"Next image\">→</button>\n            </div>\n        </div>\n    </div>\n        </div>\n    </section>"
+}

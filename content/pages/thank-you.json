@@ -1,0 +1,298 @@
+{
+  "url": "https://galaxymoversregina.ca/thank-you/",
+  "requestedUrl": "https://galaxymoversregina.ca/thank-you/",
+  "route": "/thank-you",
+  "slug": "thank-you",
+  "pageType": "core",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/thank-you/index.html",
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://galaxymoversregina.ca/thank-you/",
+    "lastmod": "2026-10-28",
+    "changefreq": "yearly",
+    "priority": "0.5"
+  },
+  "seo": {
+    "title": "Thank You! - GalaxyMoversRegina",
+    "metaDescription": "Thank you! for choosing Galaxy Movers Regina. Your trust drives our commitment to safe, reliable, and stress-free moves. We look forward to making your next relocation an exceptional experience.",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/thank-you/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "Thank You! - GalaxyMoversRegina",
+      "og:description": "Thank you! for choosing Galaxy Movers Regina. Your trust drives our commitment to safe, reliable, and stress-free moves. We look forward to making your next relocation an exceptional experience.",
+      "og:url": "https://galaxymoversregina.ca/thank-you/",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Thank you! for choosing Galaxy Movers Regina. Your trust drives our commitment to safe, reliable, and stress-free moves. We look forward to making your next relocation an exceptional experience."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Thank You! - GalaxyMoversRegina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Thank you! for choosing Galaxy Movers Regina. Your trust drives our commitment to safe, reliable, and stress-free moves. We look forward to making your next relocation an exceptional experience."
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/thank-you/"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "Thank You for ChoosingGalaxy Movers Regina"
+    ],
+    "h2": [
+      "Quick Links",
+      "Popular Services",
+      "Contact"
+    ],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 49,
+  "faqs": [],
+  "forms": [],
+  "media": [],
+  "links": {
+    "internal": [
+      "/"
+    ],
+    "external": [],
+    "tel": [
+      "tel:3064500708"
+    ],
+    "mailto": []
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "home-hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Thank You for ChoosingGalaxy Movers Regina"
+        }
+      ],
+      "paragraphs": [
+        "Submission Received",
+        "Thank you! Your inquiry has been submitted successfully.",
+        "Our moving specialists are currently reviewing your moving details. We will contact you shortly by phone or email with a customized quote and scheduling information."
+      ],
+      "lists": [],
+      "buttons": [
+        {
+          "text": "Return to Homepage →",
+          "href": "/"
+        },
+        {
+          "text": "Call 306 450 0708",
+          "href": "tel:3064500708"
+        }
+      ],
+      "images": [],
+      "faqs": [],
+      "textContent": "Submission Received Thank You for ChoosingGalaxy Movers Regina Thank you! Your inquiry has been submitted successfully. Our moving specialists are currently reviewing your moving details. We will contact you shortly by phone or email with a customized quote and scheduling information. Return to Homepage → Call 306 450 0708"
+    }
+  ],
+  "mainHtml": "<section class=\"home-hero\" style=\"padding: 100px 0 80px 0; text-align: center;\">\n        <div class=\"site-container\" style=\"max-width: 680px; margin: 0 auto;\">\n            <div style=\"width: 70px; height: 70px; background: rgba(22, 163, 74, 0.12); border: 2px solid rgba(22, 163, 74, 0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px auto; color: #16a34a;\">\n                <svg viewBox=\"0 0 24 24\" width=\"36\" height=\"36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n            </div>\n            <p class=\"eyebrow\">Submission Received</p>\n            <h1 style=\"  color: white;\">Thank You for Choosing<br><span>Galaxy Movers Regina</span></h1>\n            <p class=\"home-hero__lead\" style=\"margin: 18px auto 30px auto;\">Thank you! Your inquiry has been submitted successfully.</p>\n            <p style=\"color: var(--color-muted); font-size: 15px; margin-bottom: 30px;\">\n                Our moving specialists are currently reviewing your moving details. We will contact you shortly by phone or email with a customized quote and scheduling information.\n            </p>\n\n            <div class=\"button-row\" style=\"justify-content: center;\">\n                <a class=\"button button--primary\" href=\"/\">Return to Homepage <span aria-hidden=\"true\">→</span></a>\n                <a style=\"\n    color: white;\n\" class=\"button button--outline\" href=\"tel:3064500708\">Call 306 450 0708</a>\n            </div>\n        </div>\n    </section>"
+}

@@ -1,0 +1,78 @@
+import type { Metadata } from 'next';
+import Script from 'next/script';
+import GlobalBodyScripts from '@/components/GlobalBodyScripts';
+import GlobalScriptsHead from '@/components/GlobalScriptsHead';
+import SiteChrome from '@/components/SiteChrome';
+import { getGlobalScripts } from '@/lib/global-scripts';
+import { getSiteGlobalsAsync } from '@/lib/global-settings';
+import './globals.css';
+
+export const dynamic = 'force-dynamic';
+
+export const metadata: Metadata = {
+  metadataBase: new URL('https://galaxymoversregina.ca'),
+  title: {
+    default: 'Packers and Movers Regina | #1 Moving Company Saskatchewan',
+    template: '%s',
+  },
+  description:
+    'Are you looking for the best moving company in Regina? Galaxy Movers offers professional packers & movers services, including house or office moving with care.',
+  icons: {
+    icon: '/assets/images/common/galaxy-movers-regina-logo.png',
+  },
+};
+
+export default async function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  const gaId = process.env.NEXT_PUBLIC_GA_ID || 'G-4EYNH2W5T4';
+  const envTsKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
+  const tsSiteKey =
+    envTsKey === 'disabled' || envTsKey === 'none'
+      ? ''
+      : envTsKey || '0x4AAAAAAGhDFeKEsUoPWhNj';
+  const [globalScripts, siteGlobals] = await Promise.all([
+    getGlobalScripts(),
+    getSiteGlobalsAsync(),
+  ]);
+
+  return (
+    <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap"
+        />
+        <GlobalScriptsHead html={globalScripts.headScripts} />
+      </head>
+      <body>
+        <GlobalBodyScripts id="global-body-top-scripts" html={globalScripts.bodyTopScripts} />
+        <SiteChrome siteGlobals={siteGlobals}>{children}</SiteChrome>
+        <GlobalBodyScripts id="global-footer-scripts" html={globalScripts.footerScripts} />
+
+        {gaId && (
+          <>
+            <Script
+              src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}
+              strategy="afterInteractive"
+            />
+            <Script id="google-analytics" strategy="afterInteractive">
+              {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', '${gaId}');`}
+            </Script>
+          </>
+        )}
+
+        {tsSiteKey && (
+          <Script
+            src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+            strategy="afterInteractive"
+          />
+        )}
+      </body>
+    </html>
+  );
+}

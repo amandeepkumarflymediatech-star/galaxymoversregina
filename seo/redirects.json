@@ -1,0 +1,37 @@
+[
+  {
+    "source": "/belle-plaine",
+    "destination": "/movers-in-belle-plaine",
+    "permanent": true,
+    "originalUrl": "https://galaxymoversregina.ca/belle-plaine/",
+    "finalUrl": "https://galaxymoversregina.ca/movers-in-belle-plaine/"
+  },
+  {
+    "source": "/cross-country-moving/contact-us",
+    "destination": "/cross-country-moving",
+    "permanent": true,
+    "originalUrl": "https://galaxymoversregina.ca/cross-country-moving/contact-us/",
+    "finalUrl": "https://galaxymoversregina.ca/cross-country-moving/"
+  },
+  {
+    "source": "/employee-relocation/contact-us",
+    "destination": "/employee-relocation",
+    "permanent": true,
+    "originalUrl": "https://galaxymoversregina.ca/employee-relocation/contact-us/",
+    "finalUrl": "https://galaxymoversregina.ca/employee-relocation/"
+  },
+  {
+    "source": "/long-distance-moving-and-packing/contact-us",
+    "destination": "/long-distance-moving-and-packing",
+    "permanent": true,
+    "originalUrl": "https://galaxymoversregina.ca/long-distance-moving-and-packing/contact-us/",
+    "finalUrl": "https://galaxymoversregina.ca/long-distance-moving-and-packing/"
+  },
+  {
+    "source": "/interprovincial-moving/contact-us",
+    "destination": "/interprovincial-moving",
+    "permanent": true,
+    "originalUrl": "https://galaxymoversregina.ca/interprovincial-moving/contact-us/",
+    "finalUrl": "https://galaxymoversregina.ca/interprovincial-moving/"
+  }
+]

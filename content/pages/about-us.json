@@ -1,0 +1,605 @@
+{
+  "url": "https://galaxymoversregina.ca/about-us/",
+  "requestedUrl": "https://galaxymoversregina.ca/about-us/",
+  "route": "/about-us",
+  "slug": "about-us",
+  "pageType": "core",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/about-us/index.html",
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://galaxymoversregina.ca/about-us/",
+    "lastmod": "2026-10-28",
+    "changefreq": "monthly",
+    "priority": "0.8"
+  },
+  "seo": {
+    "title": "Best Moving Company in Canada | Packer & Movers Near Me",
+    "metaDescription": "Find the best moving company in Canada where Galaxy Movers offers moving services across Canada at affordable prices. Call Now!",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/about-us/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "Best Moving Company in Canada | Packer & Movers Near Me",
+      "og:description": "Find the best moving company in Canada where Galaxy Movers offers moving services across Canada at affordable prices. Call Now!",
+      "og:url": "https://galaxymoversregina.ca/about-us/",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Find the best moving company in Canada where Galaxy Movers offers moving services across Canada at affordable prices. Call Now!"
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Best Moving Company in Canada | Packer & Movers Near Me"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Find the best moving company in Canada where Galaxy Movers offers moving services across Canada at affordable prices. Call Now!"
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/about-us/"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "Moving with care.Every step of the way."
+    ],
+    "h2": [
+      "Simple, relaxing moves built around you.",
+      "Experience you can feel from start to end.",
+      "Start Your Regina Moving Company Journey With Us Today.",
+      "Frequently Asked Questions",
+      "Ready to make your move?"
+    ],
+    "h3": [
+      "How do you safely load our belongings during relocation? +",
+      "Is it costly to opt for long-distance moving services? +",
+      "How much do your residential moving services cost in Regina? +",
+      "Do your professionals carry important documents during relocation? +",
+      "Which high-quality packing materials are used? +",
+      "What is included in your student move services? +",
+      "How do you help load belongings into the truck? +",
+      "Can you provide storage if our new home is not ready? +",
+      "What is a sign of a reputable moving company? +",
+      "What is your strategy for moving heavy furniture? +"
+    ],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 689,
+  "faqs": [
+    {
+      "question": "How do you safely load our belongings during relocation? +",
+      "answer": "Our team of professional packers and movers in Regina uses proven strategies to protect your belongings from damage. We carefully pack your items in specialized boxes and load them strategically, placing heavier items at the bottom and lighter items on top to ensure everything remains secure throughout the move."
+    },
+    {
+      "question": "Is it costly to opt for long-distance moving services? +",
+      "answer": "Generally, the cost of long-distance moving services can be much higher than other moving services, as the cost of moving services is determined according to the distance and volume of your belongings. Contact us for a thorough analysis of our price structure for long-distance moving services."
+    },
+    {
+      "question": "How much do your residential moving services cost in Regina? +",
+      "answer": "Residential moving costs in Regina can vary depending on the size and requirements of your move. Prices generally start at around $1,600. You can get better guidance regarding the price structure of residential moving services in Regina by contacting us directly."
+    },
+    {
+      "question": "Do your professionals carry important documents during relocation? +",
+      "answer": "No, our professional movers and packers do not carry your important documents during the relocation process, as this is associated with your safety. Please carry important documents yourself so they remain secure."
+    },
+    {
+      "question": "Which high-quality packing materials are used? +",
+      "answer": "Our experienced crew carefully selects corrugated cartons, bubble wrap, moving blankets and sturdy wooden crates based on the type and fragility of each item, helping keep your possessions secure during the move."
+    },
+    {
+      "question": "What is included in your student move services? +",
+      "answer": "Student moving services include a stress-free moving process with careful handling of belongings. We can pack, load, unload and unpack your things carefully to provide a hassle-free move to your new place."
+    },
+    {
+      "question": "How do you help load belongings into the truck? +",
+      "answer": "With specific loading strategies, we load your items into trucks with precision and accuracy. We take extra care when loading heavy furniture to help prevent damage."
+    },
+    {
+      "question": "Can you provide storage if our new home is not ready? +",
+      "answer": "Yes, we provide storage solutions when your new home is not ready. Your belongings can remain protected in a secure place during long-term storage."
+    },
+    {
+      "question": "What is a sign of a reputable moving company? +",
+      "answer": "Signs of a reputable moving company include a specific physical address and positive reviews on the internet, helping simplify the process of choosing the right moving company."
+    },
+    {
+      "question": "What is your strategy for moving heavy furniture? +",
+      "answer": "Our professional team analyzes your home or office structure and uses careful strategies to move heavy furniture. We can also disassemble pieces for easier transit without causing damage."
+    }
+  ],
+  "forms": [],
+  "media": [
+    {
+      "src": "/assets/images/images/imgi_13_06-600x400-1.jpg",
+      "localPublicPath": "/assets/images/images/imgi_13_06-600x400-1.jpg",
+      "alt": "Woman smiling while preparing moving boxes in a home",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/images/local-movers-chamberlain-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/images/local-movers-chamberlain-galaxy-movers.jpeg",
+      "alt": "Moving truck ready for a relocation in Regina",
+      "width": null,
+      "height": null,
+      "className": null
+    }
+  ],
+  "links": {
+    "internal": [
+      "/contact-us/"
+    ],
+    "external": [],
+    "tel": [
+      "tel:3064500708"
+    ],
+    "mailto": []
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "about-hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Moving with care.Every step of the way."
+        }
+      ],
+      "paragraphs": [
+        "About Galaxy Movers Regina",
+        "One of the best moving companies for residents of Regina, SK and nearby areas is Galaxy Movers Regina."
+      ],
+      "lists": [],
+      "buttons": [
+        {
+          "text": "Click here to get a quote ↗",
+          "href": "/contact-us/"
+        },
+        {
+          "text": "View More ↓",
+          "href": "#why-choose-us"
+        }
+      ],
+      "images": [
+        {
+          "src": "/assets/images/images/imgi_13_06-600x400-1.jpg",
+          "localPublicPath": "/assets/images/images/imgi_13_06-600x400-1.jpg",
+          "alt": "Woman smiling while preparing moving boxes in a home",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "About Galaxy Movers Regina Moving with care.Every step of the way. One of the best moving companies for residents of Regina, SK and nearby areas is Galaxy Movers Regina. Click here to get a quote ↗ View More ↓ Professional moving services in Regina. Local care. Long-distance confidence."
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "about-story home-section",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Simple, relaxing moves built around you."
+        }
+      ],
+      "paragraphs": [
+        "A better way to move",
+        "Our goal is providing individual, honest, quick, and secure moving services. We offer a variety of services like residential, commercial, student moves, senior moves, and junk removal services.",
+        "We ensure that every move is simple and relaxing with a staff of skilled, qualified, fast, and polite folks."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "A better way to move Simple, relaxing moves built around you. Our goal is providing individual, honest, quick, and secure moving services. We offer a variety of services like residential, commercial, student moves, senior moves, and junk removal services. We ensure that every move is simple and relaxing with a staff of skilled, qualified, fast, and polite folks. Discover why residents choose us ↗"
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": "why-choose-us",
+      "className": "about-values home-section",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Experience you can feel from start to end."
+        }
+      ],
+      "paragraphs": [
+        "Why residents choose us",
+        "Galaxy Movers promote client satisfaction and privacy. Being an expert moving company in Regina and nearby regions, we have a track record for offering superior services."
+      ],
+      "lists": [
+        {
+          "type": "ul",
+          "items": [
+            "Secure packing, careful handling and prompt delivery services",
+            "Fairly priced as per customer demands",
+            "Local and long-distance moving solutions",
+            "A skilled, licensed, and specialised moving crew",
+            "Customer satisfaction policy from start to end"
+          ]
+        }
+      ],
+      "buttons": [],
+      "images": [
+        {
+          "src": "/assets/images/images/local-movers-chamberlain-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/images/local-movers-chamberlain-galaxy-movers.jpeg",
+          "alt": "Moving truck ready for a relocation in Regina",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "Regina Moving with care Why residents choose us Experience you can feel from start to end. Galaxy Movers promote client satisfaction and privacy. Being an expert moving company in Regina and nearby regions, we have a track record for offering superior services. Secure packing, careful handling and prompt delivery services Fairly priced as per customer demands Local and long-distance moving solutions A skilled, licensed, and specialised moving crew Customer satisfaction policy from start to end"
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "id": null,
+      "className": "about-cta",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Start Your Regina Moving Company Journey With Us Today."
+        }
+      ],
+      "paragraphs": [
+        "Your next chapter starts here",
+        "Book your next movers in Regina now and let our team help make your move easier."
+      ],
+      "lists": [],
+      "buttons": [
+        {
+          "text": "Click here to get a quote ↗",
+          "href": "/contact-us/"
+        }
+      ],
+      "images": [],
+      "faqs": [],
+      "textContent": "Your next chapter starts here Start Your Regina Moving Company Journey With Us Today. Book your next movers in Regina now and let our team help make your move easier. Click here to get a quote ↗"
+    },
+    {
+      "index": 4,
+      "tag": "section",
+      "id": null,
+      "className": "about-faq home-section",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": "h3",
+          "text": "How do you safely load our belongings during relocation? +"
+        },
+        {
+          "level": "h3",
+          "text": "Is it costly to opt for long-distance moving services? +"
+        },
+        {
+          "level": "h3",
+          "text": "How much do your residential moving services cost in Regina? +"
+        },
+        {
+          "level": "h3",
+          "text": "Do your professionals carry important documents during relocation? +"
+        },
+        {
+          "level": "h3",
+          "text": "Which high-quality packing materials are used? +"
+        },
+        {
+          "level": "h3",
+          "text": "What is included in your student move services? +"
+        },
+        {
+          "level": "h3",
+          "text": "How do you help load belongings into the truck? +"
+        },
+        {
+          "level": "h3",
+          "text": "Can you provide storage if our new home is not ready? +"
+        },
+        {
+          "level": "h3",
+          "text": "What is a sign of a reputable moving company? +"
+        },
+        {
+          "level": "h3",
+          "text": "What is your strategy for moving heavy furniture? +"
+        }
+      ],
+      "paragraphs": [
+        "Helpful answers",
+        "Learn more about how our Regina moving team protects, packs and transports your belongings.",
+        "Our team of professional packers and movers in Regina uses proven strategies to protect your belongings from damage. We carefully pack your items in specialized boxes and load them strategically, placing heavier items at the bottom and lighter items on top to ensure everything remains secure throughout the move.",
+        "Generally, the cost of long-distance moving services can be much higher than other moving services, as the cost of moving services is determined according to the distance and volume of your belongings. Contact us for a thorough analysis of our price structure for long-distance moving services.",
+        "Residential moving costs in Regina can vary depending on the size and requirements of your move. Prices generally start at around $1,600. You can get better guidance regarding the price structure of residential moving services in Regina by contacting us directly.",
+        "No, our professional movers and packers do not carry your important documents during the relocation process, as this is associated with your safety. Please carry important documents yourself so they remain secure.",
+        "Our experienced crew carefully selects corrugated cartons, bubble wrap, moving blankets and sturdy wooden crates based on the type and fragility of each item, helping keep your possessions secure during the move.",
+        "Student moving services include a stress-free moving process with careful handling of belongings. We can pack, load, unload and unpack your things carefully to provide a hassle-free move to your new place.",
+        "With specific loading strategies, we load your items into trucks with precision and accuracy. We take extra care when loading heavy furniture to help prevent damage.",
+        "Yes, we provide storage solutions when your new home is not ready. Your belongings can remain protected in a secure place during long-term storage.",
+        "Signs of a reputable moving company include a specific physical address and positive reviews on the internet, helping simplify the process of choosing the right moving company.",
+        "Our professional team analyzes your home or office structure and uses careful strategies to move heavy furniture. We can also disassemble pieces for easier transit without causing damage."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [
+        {
+          "question": "How do you safely load our belongings during relocation? +",
+          "answer": "Our team of professional packers and movers in Regina uses proven strategies to protect your belongings from damage. We carefully pack your items in specialized boxes and load them strategically, placing heavier items at the bottom and lighter items on top to ensure everything remains secure throughout the move."
+        },
+        {
+          "question": "Is it costly to opt for long-distance moving services? +",
+          "answer": "Generally, the cost of long-distance moving services can be much higher than other moving services, as the cost of moving services is determined according to the distance and volume of your belongings. Contact us for a thorough analysis of our price structure for long-distance moving services."
+        },
+        {
+          "question": "How much do your residential moving services cost in Regina? +",
+          "answer": "Residential moving costs in Regina can vary depending on the size and requirements of your move. Prices generally start at around $1,600. You can get better guidance regarding the price structure of residential moving services in Regina by contacting us directly."
+        },
+        {
+          "question": "Do your professionals carry important documents during relocation? +",
+          "answer": "No, our professional movers and packers do not carry your important documents during the relocation process, as this is associated with your safety. Please carry important documents yourself so they remain secure."
+        },
+        {
+          "question": "Which high-quality packing materials are used? +",
+          "answer": "Our experienced crew carefully selects corrugated cartons, bubble wrap, moving blankets and sturdy wooden crates based on the type and fragility of each item, helping keep your possessions secure during the move."
+        },
+        {
+          "question": "What is included in your student move services? +",
+          "answer": "Student moving services include a stress-free moving process with careful handling of belongings. We can pack, load, unload and unpack your things carefully to provide a hassle-free move to your new place."
+        },
+        {
+          "question": "How do you help load belongings into the truck? +",
+          "answer": "With specific loading strategies, we load your items into trucks with precision and accuracy. We take extra care when loading heavy furniture to help prevent damage."
+        },
+        {
+          "question": "Can you provide storage if our new home is not ready? +",
+          "answer": "Yes, we provide storage solutions when your new home is not ready. Your belongings can remain protected in a secure place during long-term storage."
+        },
+        {
+          "question": "What is a sign of a reputable moving company? +",
+          "answer": "Signs of a reputable moving company include a specific physical address and positive reviews on the internet, helping simplify the process of choosing the right moving company."
+        },
+        {
+          "question": "What is your strategy for moving heavy furniture? +",
+          "answer": "Our professional team analyzes your home or office structure and uses careful strategies to move heavy furniture. We can also disassemble pieces for easier transit without causing damage."
+        }
+      ],
+      "textContent": "Helpful answers Frequently Asked Questions Learn more about how our Regina moving team protects, packs and transports your belongings. How do you safely load our belongings during relocation? + Our team of professional packers and movers in Regina uses proven strategies to protect your belongings from damage. We carefully pack your items in specialized boxes and load them strategically, placing heavier items at the bottom and lighter items on top to ensure everything remains secure throughout the move. Is it costly to opt for long-distance moving services? + Generally, the cost of long-distance moving services can be much higher than other moving services, as the cost of moving services is determined according to the distance and volume of your belongings. Contact us for a thorough analysis of our price structure for long-distance moving services. How much do your residential moving services cost in Regina? + Residential moving costs in Regina can vary depending on the size and requirements of your move. Prices generally start at around $1,600. You can get better guidance regarding the price structure of residential moving services in Regina by contacting us directly. Do your professionals carry important documents during relocation? + No, our professional movers and packers do not carry your important documents during the relocation process, as this is associated with your safety. Please carry important documents yourself so they remain secure. Which high-quality packing materials are used? + Our experienced crew carefully selects corrugated cartons, bubble wrap, moving blankets and sturdy wooden crates based on the type and fragility of each item, helping keep your possessions secure during the move. What is included in your student move services? + Student moving services include a stress-free moving process with careful handling of belongings. We can pack, load, unload and unpack your things carefully to provide a hassle-free move to your new place. How do you help load belongings into the truck? + With specific loading strategies, we load your items into trucks with precision and accuracy. We take extra care when loading heavy furniture to help prevent damage. Can you provide storage if our new home is not ready? + Yes, we provide storage solutions when your new home is not ready. Your belongings can remain protected in a secure place during long-term storage. What is a sign of a reputable moving company? + Signs of a reputable moving company include a specific physical address and positive reviews on the internet, helping simplify the process of choosing the right moving company. What is your strategy for moving heavy furniture? + Our professional team analyzes your home or office structure and uses careful strategies to move heavy furniture. We can also disassemble pieces for easier transit without causing damage."
+    },
+    {
+      "index": 5,
+      "tag": "section",
+      "id": null,
+      "className": "final-contact",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Ready to make your move?"
+        }
+      ],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [
+        {
+          "text": "Get a Free Quote ↗",
+          "href": "/contact-us/"
+        },
+        {
+          "text": "Call Now",
+          "href": "tel:3064500708"
+        }
+      ],
+      "images": [],
+      "faqs": [],
+      "textContent": "Ready to make your move? Get a Free Quote ↗ Call Now"
+    }
+  ],
+  "mainHtml": "<section class=\"about-hero\">\n            <div class=\"site-container about-hero__grid\">\n                <div class=\"about-hero__content\">\n                    <p class=\"eyebrow\">About Galaxy Movers Regina</p>\n                    <h1>Moving with care.<br><span>Every step of the way.</span></h1>\n                    <p class=\"about-hero__lead\">One of the best moving companies for residents of Regina, SK and nearby areas is Galaxy Movers Regina.</p>\n                    <div class=\"button-row\">\n                        <a class=\"button button--primary\" href=\"/contact-us/\">Click here to get a quote <span aria-hidden=\"true\">↗</span></a>\n                        <a class=\"button button--text\" href=\"#why-choose-us\">View More <span aria-hidden=\"true\">↓</span></a>\n                    </div>\n                </div>\n                <figure class=\"about-hero__visual\">\n                    <img src=\"/assets/images/images/imgi_13_06-600x400-1.jpg\" alt=\"Woman smiling while preparing moving boxes in a home\">\n                    <figcaption>\n                        <strong>Professional moving services in Regina.</strong>\n                        <span>Local care. Long-distance confidence.</span>\n                    </figcaption>\n                </figure>\n            </div>\n        </section>\n\n        <section class=\"about-story home-section\">\n            <div class=\"site-container about-story__grid\">\n                <div class=\"about-story__intro\">\n                    <p class=\"eyebrow\">A better way to move</p>\n                    <h2>Simple, relaxing moves built around you.</h2>\n                    <span class=\"about-story__line\" aria-hidden=\"true\"></span>\n                </div>\n                <div class=\"about-story__copy\">\n                    <p>Our goal is providing individual, honest, quick, and secure moving services. We offer a variety of services like residential, commercial, student moves, senior moves, and junk removal services.</p>\n                    <p>We ensure that every move is simple and relaxing with a staff of skilled, qualified, fast, and polite folks.</p>\n                    <a class=\"text-link\" href=\"#why-choose-us\">Discover why residents choose us <span aria-hidden=\"true\">↗</span></a>\n                </div>\n            </div>\n        </section>\n\n        <section class=\"about-values home-section\" id=\"why-choose-us\">\n            <div class=\"site-container about-values__grid\">\n                <div class=\"about-values__visual\">\n                    <div class=\"about-values__image\">\n                        <img src=\"/assets/images/images/local-movers-chamberlain-galaxy-movers.jpeg\" alt=\"Moving truck ready for a relocation in Regina\" loading=\"lazy\">\n                    </div>\n                    <div class=\"about-values__badge\">\n                        <span>Regina</span>\n                        <strong>Moving with care</strong>\n                    </div>\n                </div>\n                <div class=\"about-values__content\">\n                    <p class=\"eyebrow\">Why residents choose us</p>\n                    <h2>Experience you can feel from start to end.</h2>\n                    <p>Galaxy Movers promote client satisfaction and privacy. Being an expert moving company in Regina and nearby regions, we have a track record for offering superior services.</p>\n                    <ul class=\"about-check-list\">\n                        <li>Secure packing, careful handling and prompt delivery services</li>\n                        <li>Fairly priced as per customer demands</li>\n                        <li>Local and long-distance moving solutions</li>\n                        <li>A skilled, licensed, and specialised moving crew</li>\n                        <li>Customer satisfaction policy from start to end</li>\n                    </ul>\n                </div>\n            </div>\n        </section>\n\n        <section class=\"about-cta\">\n            <div class=\"site-container about-cta__inner\">\n                <p class=\"eyebrow eyebrow--light\">Your next chapter starts here</p>\n                <h2>Start Your Regina Moving Company Journey With Us Today.</h2>\n                <p>Book your next movers in Regina now and let our team help make your move easier.</p>\n                <a class=\"button button--light\" href=\"/contact-us/\">Click here to get a quote <span aria-hidden=\"true\">↗</span></a>\n            </div>\n        </section>\n\n        <section class=\"about-faq home-section\">\n            <div class=\"site-container\">\n                <div class=\"section-heading section-heading--center\">\n                    <p class=\"eyebrow\">Helpful answers</p>\n                    <h2>Frequently Asked Questions</h2>\n                    <p>Learn more about how our Regina moving team protects, packs and transports your belongings.</p>\n                </div>\n                <div class=\"about-faq-list\" data-faq-list=\"\">\n                                            <div class=\"faq-item is-open\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"true\" aria-controls=\"about-faq-answer-0\" data-faq-toggle=\"\">\n                                    <span>How do you safely load our belongings during relocation?</span>\n                                    <span class=\"faq-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-item__answer\" id=\"about-faq-answer-0\">\n                                <p>Our team of professional packers and movers in Regina uses proven strategies to protect your belongings from damage. We carefully pack your items in specialized boxes and load them strategically, placing heavier items at the bottom and lighter items on top to ensure everything remains secure throughout the move.</p>\n                            </div>\n                        </div>\n                                            <div class=\"faq-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"about-faq-answer-1\" data-faq-toggle=\"\">\n                                    <span>Is it costly to opt for long-distance moving services?</span>\n                                    <span class=\"faq-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-item__answer\" id=\"about-faq-answer-1\" hidden=\"\">\n                                <p>Generally, the cost of long-distance moving services can be much higher than other moving services, as the cost of moving services is determined according to the distance and volume of your belongings. Contact us for a thorough analysis of our price structure for long-distance moving services.</p>\n                            </div>\n                        </div>\n                                            <div class=\"faq-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"about-faq-answer-2\" data-faq-toggle=\"\">\n                                    <span>How much do your residential moving services cost in Regina?</span>\n                                    <span class=\"faq-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-item__answer\" id=\"about-faq-answer-2\" hidden=\"\">\n                                <p>Residential moving costs in Regina can vary depending on the size and requirements of your move. Prices generally start at around $1,600. You can get better guidance regarding the price structure of residential moving services in Regina by contacting us directly.</p>\n                            </div>\n                        </div>\n                                            <div class=\"faq-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"about-faq-answer-3\" data-faq-toggle=\"\">\n                                    <span>Do your professionals carry important documents during relocation?</span>\n                                    <span class=\"faq-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-item__answer\" id=\"about-faq-answer-3\" hidden=\"\">\n                                <p>No, our professional movers and packers do not carry your important documents during the relocation process, as this is associated with your safety. Please carry important documents yourself so they remain secure.</p>\n                            </div>\n                        </div>\n                                            <div class=\"faq-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"about-faq-answer-4\" data-faq-toggle=\"\">\n                                    <span>Which high-quality packing materials are used?</span>\n                                    <span class=\"faq-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-item__answer\" id=\"about-faq-answer-4\" hidden=\"\">\n                                <p>Our experienced crew carefully selects corrugated cartons, bubble wrap, moving blankets and sturdy wooden crates based on the type and fragility of each item, helping keep your possessions secure during the move.</p>\n                            </div>\n                        </div>\n                                            <div class=\"faq-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"about-faq-answer-5\" data-faq-toggle=\"\">\n                                    <span>What is included in your student move services?</span>\n                                    <span class=\"faq-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-item__answer\" id=\"about-faq-answer-5\" hidden=\"\">\n                                <p>Student moving services include a stress-free moving process with careful handling of belongings. We can pack, load, unload and unpack your things carefully to provide a hassle-free move to your new place.</p>\n                            </div>\n                        </div>\n                                            <div class=\"faq-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"about-faq-answer-6\" data-faq-toggle=\"\">\n                                    <span>How do you help load belongings into the truck?</span>\n                                    <span class=\"faq-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-item__answer\" id=\"about-faq-answer-6\" hidden=\"\">\n                                <p>With specific loading strategies, we load your items into trucks with precision and accuracy. We take extra care when loading heavy furniture to help prevent damage.</p>\n                            </div>\n                        </div>\n                                            <div class=\"faq-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"about-faq-answer-7\" data-faq-toggle=\"\">\n                                    <span>Can you provide storage if our new home is not ready?</span>\n                                    <span class=\"faq-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-item__answer\" id=\"about-faq-answer-7\" hidden=\"\">\n                                <p>Yes, we provide storage solutions when your new home is not ready. Your belongings can remain protected in a secure place during long-term storage.</p>\n                            </div>\n                        </div>\n                                            <div class=\"faq-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"about-faq-answer-8\" data-faq-toggle=\"\">\n                                    <span>What is a sign of a reputable moving company?</span>\n                                    <span class=\"faq-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-item__answer\" id=\"about-faq-answer-8\" hidden=\"\">\n                                <p>Signs of a reputable moving company include a specific physical address and positive reviews on the internet, helping simplify the process of choosing the right moving company.</p>\n                            </div>\n                        </div>\n                                            <div class=\"faq-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"about-faq-answer-9\" data-faq-toggle=\"\">\n                                    <span>What is your strategy for moving heavy furniture?</span>\n                                    <span class=\"faq-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-item__answer\" id=\"about-faq-answer-9\" hidden=\"\">\n                                <p>Our professional team analyzes your home or office structure and uses careful strategies to move heavy furniture. We can also disassemble pieces for easier transit without causing damage.</p>\n                            </div>\n                        </div>\n                                    </div>\n            </div>\n        </section>\n\n        <section class=\"final-contact\">\n            <div class=\"site-container final-contact__inner\">\n                <h2>Ready to make your move?</h2>\n                <div class=\"button-row\">\n                    <a class=\"button button--primary\" href=\"/contact-us/\">Get a Free Quote <span aria-hidden=\"true\">↗</span></a>\n                    <a class=\"button button--outline\" href=\"tel:3064500708\">Call Now</a>\n                </div>\n            </div>\n        </section>"
+}

@@ -1,0 +1,69 @@
+{
+  "route": "/thank-you",
+  "slug": "thank-you",
+  "pageType": "core",
+  "stylesheets": [
+    "/assets/css/style.css?v=2.5",
+    "/assets/css/header.css?v=2.5",
+    "/assets/css/footer.css?v=2.5",
+    "/assets/css/home.css?v=2.5",
+    "/assets/css/faq.css?v=2.5",
+    "/assets/css/about.css?v=2.5",
+    "/assets/css/content-pages.css?v=2.5",
+    "/assets/css/service-page.css?v=2.5",
+    "/assets/css/blog-single.css?v=2.5",
+    "/assets/css/contact.css?v=2.5",
+    "/assets/css/responsive.css?v=2.5"
+  ],
+  "inlineStyles": [],
+  "metadata": {
+    "title": "Thank You! - GalaxyMoversRegina",
+    "description": "Thank you! for choosing Galaxy Movers Regina. Your trust drives our commitment to safe, reliable, and stress-free moves. We look forward to making your next relocation an exceptional experience.",
+    "alternates": {
+      "canonical": "https://galaxymoversregina.ca/thank-you/"
+    },
+    "robots": "index, follow",
+    "openGraph": {
+      "title": "Thank You! - GalaxyMoversRegina",
+      "description": "Thank you! for choosing Galaxy Movers Regina. Your trust drives our commitment to safe, reliable, and stress-free moves. We look forward to making your next relocation an exceptional experience.",
+      "url": "https://galaxymoversregina.ca/thank-you/",
+      "siteName": "Galaxy Movers Regina",
+      "type": "website",
+      "images": [
+        {
+          "url": "https://galaxymoversregina.ca/assets/images/social-share.png",
+          "width": 1200,
+          "height": 630
+        }
+      ]
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Galaxy Movers Regina",
+      "description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "images": [
+        "https://galaxymoversregina.ca/assets/images/social-share.png"
+      ]
+    }
+  },
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "MovingCompany",
+      "name": "Galaxy Movers Regina",
+      "url": "https://galaxymoversregina.ca/",
+      "logo": "https://galaxymoversregina.ca/assets/images/common/galaxy-movers-regina-logo.png",
+      "telephone": "306 450 0708",
+      "email": "galaxymoversregina@outlook.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+        "addressLocality": "Regina",
+        "addressRegion": "SK",
+        "addressCountry": "CA"
+      },
+      "priceRange": "$$"
+    }
+  ],
+  "contentHtml": "<main class=\"thank-you-page\">\n    <section class=\"home-hero\" style=\"padding: 100px 0 80px 0; text-align: center;\">\n        <div class=\"site-container\" style=\"max-width: 680px; margin: 0 auto;\">\n            <div style=\"width: 70px; height: 70px; background: rgba(22, 163, 74, 0.12); border: 2px solid rgba(22, 163, 74, 0.3); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px auto; color: #16a34a;\">\n                <svg viewBox=\"0 0 24 24\" width=\"36\" height=\"36\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n            </div>\n            <p class=\"eyebrow\">Submission Received</p>\n            <h1 style=\"  color: white;\">Thank You for Choosing<br><span>Galaxy Movers Regina</span></h1>\n            <p class=\"home-hero__lead\" style=\"margin: 18px auto 30px auto;\">Thank you! Your inquiry has been submitted successfully.</p>\n            <p style=\"color: var(--color-muted); font-size: 15px; margin-bottom: 30px;\">\n                Our moving specialists are currently reviewing your moving details. We will contact you shortly by phone or email with a customized quote and scheduling information.\n            </p>\n\n            <div class=\"button-row\" style=\"justify-content: center;\">\n                <a class=\"button button--primary\" href=\"/\">Return to Homepage <span aria-hidden=\"true\">→</span></a>\n                <a style=\"\n    color: white;\n\" class=\"button button--outline\" href=\"tel:3064500708\">Call 306 450 0708</a>\n            </div>\n        </div>\n    </section>\n</main>"
+}

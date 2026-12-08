@@ -1,0 +1,343 @@
+:root {
+    --primary: #C93632;
+    --primary-dark: #9F2525;
+    --heading: #252321;
+    --text: #46413D;
+    --muted: #655F59;
+    --background: #FFFFFF;
+    --surface: #F9F7F5;
+    --surface-alt: #F2ECE4;
+    --border: #E8E2D9;
+}
+
+.white-city-page h1,
+.white-city-page h2,
+.white-city-page h3,
+.white-city-page h4,
+.white-city-page h5,
+.white-city-page h6 {
+    font-family: "Cormorant Garamond", serif;
+    color: var(--heading);
+    margin-top: 0;
+    font-weight: 600;
+}
+
+.white-city-page img {
+    display: block;
+    max-width: 100%;
+}
+
+.white-city-page .container {
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Hero Section */
+.white-city-page .hero {
+    padding: 3.5rem 0;
+    position: relative;
+    background: #1C1A18;
+    color: #FFFFFF;
+    overflow: hidden;
+    border-bottom: 1px solid var(--border);
+}
+
+.white-city-page .hero::before {
+    content: '';
+    position: absolute;
+    top: -20%;
+    right: -5%;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    z-index: 1;
+}
+
+.white-city-page .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -50px;
+    right: 15%;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    border: 1px solid rgba(201, 54, 50, 0.15);
+    z-index: 1;
+}
+
+.white-city-page .hero-top-border {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--primary);
+    z-index: 3;
+}
+
+.white-city-page .hero-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.white-city-page .hero-text-area {
+    max-width: 850px;
+}
+
+.white-city-page .hero-subtitle {
+    font-family: "DM Sans", sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--primary);
+    margin-bottom: 0.75rem;
+    display: block;
+}
+
+.white-city-page .hero h1 {
+    font-size: 72px;
+    line-height: 1.05;
+    margin-bottom: 0.5rem;
+    color: #FFFFFF;
+    font-weight: 500;
+}
+
+.white-city-page .hero h1 .highlight-text {
+    color: var(--primary);
+    font-style: normal;
+    display: block;
+    font-weight: 500;
+}
+
+.white-city-page .hero-footer-text {
+    font-size: 1rem;
+    color: #A39B93;
+    margin-top: 1rem;
+    font-family: "Manrope", sans-serif;
+}
+
+.white-city-page .hero-right-graphic {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.white-city-page .hero-right-graphic::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.white-city-page .hero-right-graphic::after {
+    content: '';
+    position: absolute;
+    inset: 10px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.white-city-page .hero-right-letter {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 4rem;
+    color: var(--primary);
+    font-weight: 400;
+    line-height: 1;
+}
+
+/* Section styles */
+.white-city-page .section-padding {
+    padding: 4.5rem 0;
+}
+
+.white-city-page .section-header {
+    margin-bottom: 2.5rem;
+    max-width: 800px;
+}
+
+.white-city-page .section-header h2 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 0.6rem;
+}
+
+.white-city-page .section-header p {
+    font-size: 1.05rem;
+    color: var(--muted);
+    margin: 0;
+}
+
+/* Dynamic Layouts */
+.white-city-page .intro-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.white-city-page .dynamic-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+/* Text-only feature cards for House Moving section */
+.white-city-page .feature-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2.2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-top: 4px solid var(--primary);
+}
+
+.white-city-page .feature-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.8rem;
+}
+
+.white-city-page .feature-card p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* Feature Checklists */
+.white-city-page .check-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.white-city-page .check-list li {
+    background: var(--surface-alt);
+    padding: 0.5rem 1rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    font-family: "DM Sans", sans-serif;
+    color: var(--heading);
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.white-city-page .check-list li span {
+    color: var(--primary);
+}
+
+.white-city-page .split-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: stretch;
+}
+
+.white-city-page .split-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 2.2rem;
+    border-radius: 12px;
+}
+
+.white-city-page .split-box h3 {
+    font-size: 1.6rem;
+    margin-bottom: 0.6rem;
+}
+
+.white-city-page .split-box p {
+    color: var(--muted);
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* FAQ & CTA */
+.white-city-page .faq-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+
+.white-city-page .faq-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 1.5rem 1.8rem;
+    border-radius: 10px;
+    border-left: 4px solid var(--primary);
+}
+
+.white-city-page .faq-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+    font-family: "DM Sans", sans-serif;
+}
+
+.white-city-page .faq-card p {
+    color: var(--muted);
+    margin: 0;
+    font-size: 0.93rem;
+}
+
+.white-city-page .cta-banner {
+    background-color: var(--heading);
+    color: #FFFFFF;
+    padding: 3.5rem;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    margin: 3rem 0 2rem;
+}
+
+.white-city-page .cta-banner h2 {
+    color: #FFFFFF;
+    font-size: 2.5rem;
+    margin-bottom: 0.4rem;
+}
+
+.white-city-page .cta-banner p {
+    color: #C2BBB5;
+    margin: 0;
+    font-size: 1rem;
+}
+
+@media (max-width: 1024px) {
+    .white-city-page .hero-content,
+    .white-city-page .intro-grid,
+    .white-city-page .dynamic-grid,
+    .white-city-page .split-row,
+    .white-city-page .faq-grid {
+        flex-direction: column;
+        grid-template-columns: 1fr;
+    }
+
+    .white-city-page .hero h1 {
+        font-size: 45px;
+    }
+
+    .white-city-page .hero-right-graphic {
+        display: none;
+    }
+
+    .white-city-page .cta-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 2.5rem;
+    }
+}

@@ -1,0 +1,566 @@
+[
+  {
+    "route": "/",
+    "slug": "index",
+    "pageType": "home",
+    "runtimeFile": "index.json"
+  },
+  {
+    "route": "/about-us",
+    "slug": "about-us",
+    "pageType": "core",
+    "runtimeFile": "about-us.json"
+  },
+  {
+    "route": "/antique-and-art-moving",
+    "slug": "antique-and-art-moving",
+    "pageType": "service",
+    "runtimeFile": "antique-and-art-moving.json"
+  },
+  {
+    "route": "/appliances-moving",
+    "slug": "appliances-moving",
+    "pageType": "service",
+    "runtimeFile": "appliances-moving.json"
+  },
+  {
+    "route": "/are-you-looking-for-reliable-packers-and-movers-read-out-to-find-about-them",
+    "slug": "are-you-looking-for-reliable-packers-and-movers-read-out-to-find-about-them",
+    "pageType": "blog-post",
+    "runtimeFile": "are-you-looking-for-reliable-packers-and-movers-read-out-to-find-about-them.json"
+  },
+  {
+    "route": "/are-you-planning-on-hiring-professional-movers-here-are-some-questions-you-can-ask-to-ensure-a-smoot",
+    "slug": "are-you-planning-on-hiring-professional-movers-here-are-some-questions-you-can-ask-to-ensure-a-smoot",
+    "pageType": "blog-post",
+    "runtimeFile": "are-you-planning-on-hiring-professional-movers-here-are-some-questions-you-can-ask-to-ensure-a-smoot.json"
+  },
+  {
+    "route": "/are-you-planning-to-relocate-your-commercial-space-consider-hiring-commercial-movers",
+    "slug": "are-you-planning-to-relocate-your-commercial-space-consider-hiring-commercial-movers",
+    "pageType": "blog-post",
+    "runtimeFile": "are-you-planning-to-relocate-your-commercial-space-consider-hiring-commercial-movers.json"
+  },
+  {
+    "route": "/blog",
+    "slug": "blog",
+    "pageType": "blog-index",
+    "runtimeFile": "blog.json"
+  },
+  {
+    "route": "/blog?category=Commercial+Relocation",
+    "slug": "blog__category-commercial-relocation",
+    "pageType": "blog-category",
+    "runtimeFile": "blog__category-commercial-relocation.json"
+  },
+  {
+    "route": "/blog?category=Junk+Removal",
+    "slug": "blog__category-junk-removal",
+    "pageType": "blog-category",
+    "runtimeFile": "blog__category-junk-removal.json"
+  },
+  {
+    "route": "/blog?category=Long+Distance+Moving",
+    "slug": "blog__category-long-distance-moving",
+    "pageType": "blog-category",
+    "runtimeFile": "blog__category-long-distance-moving.json"
+  },
+  {
+    "route": "/blog?category=Moving+Tips",
+    "slug": "blog__category-moving-tips",
+    "pageType": "blog-category",
+    "runtimeFile": "blog__category-moving-tips.json"
+  },
+  {
+    "route": "/blog?category=Packing+%26+Specialty+Moving",
+    "slug": "blog__category-packing-26-specialty-moving",
+    "pageType": "blog-category",
+    "runtimeFile": "blog__category-packing-26-specialty-moving.json"
+  },
+  {
+    "route": "/blog?category=Residential+Moving",
+    "slug": "blog__category-residential-moving",
+    "pageType": "blog-category",
+    "runtimeFile": "blog__category-residential-moving.json"
+  },
+  {
+    "route": "/business-factory-move",
+    "slug": "business-factory-move",
+    "pageType": "service",
+    "runtimeFile": "business-factory-move.json"
+  },
+  {
+    "route": "/commercial-moving",
+    "slug": "commercial-moving",
+    "pageType": "service",
+    "runtimeFile": "commercial-moving.json"
+  },
+  {
+    "route": "/condo-and-apartment-moving",
+    "slug": "condo-and-apartment-moving",
+    "pageType": "service",
+    "runtimeFile": "condo-and-apartment-moving.json"
+  },
+  {
+    "route": "/contact-us",
+    "slug": "contact-us",
+    "pageType": "core",
+    "runtimeFile": "contact-us.json"
+  },
+  {
+    "route": "/cross-country-moving",
+    "slug": "cross-country-moving",
+    "pageType": "service",
+    "runtimeFile": "cross-country-moving.json"
+  },
+  {
+    "route": "/employee-relocation",
+    "slug": "employee-relocation",
+    "pageType": "service",
+    "runtimeFile": "employee-relocation.json"
+  },
+  {
+    "route": "/faqs",
+    "slug": "faqs",
+    "pageType": "core",
+    "runtimeFile": "faqs.json"
+  },
+  {
+    "route": "/furniture-transportation",
+    "slug": "furniture-transportation",
+    "pageType": "service",
+    "runtimeFile": "furniture-transportation.json"
+  },
+  {
+    "route": "/get-a-quote",
+    "slug": "get-a-quote",
+    "pageType": "core",
+    "runtimeFile": "get-a-quote.json"
+  },
+  {
+    "route": "/house-removal",
+    "slug": "house-removal",
+    "pageType": "service",
+    "runtimeFile": "house-removal.json"
+  },
+  {
+    "route": "/how-can-i-safely-pack-stemware-when-moving-read-along-to-find-out",
+    "slug": "how-can-i-safely-pack-stemware-when-moving-read-along-to-find-out",
+    "pageType": "blog-post",
+    "runtimeFile": "how-can-i-safely-pack-stemware-when-moving-read-along-to-find-out.json"
+  },
+  {
+    "route": "/how-does-professional-junk-removal-help-regina-residents-save-time-money",
+    "slug": "how-does-professional-junk-removal-help-regina-residents-save-time-money",
+    "pageType": "blog-post",
+    "runtimeFile": "how-does-professional-junk-removal-help-regina-residents-save-time-money.json"
+  },
+  {
+    "route": "/how-experts-help-in-hassle-free-moving-of-a-refrigerator",
+    "slug": "how-experts-help-in-hassle-free-moving-of-a-refrigerator",
+    "pageType": "blog-post",
+    "runtimeFile": "how-experts-help-in-hassle-free-moving-of-a-refrigerator.json"
+  },
+  {
+    "route": "/how-to-move-heavy-items-with-ease",
+    "slug": "how-to-move-heavy-items-with-ease",
+    "pageType": "blog-post",
+    "runtimeFile": "how-to-move-heavy-items-with-ease.json"
+  },
+  {
+    "route": "/how-to-prepare-for-the-long-distance-move-from-regina-to-calgary",
+    "slug": "how-to-prepare-for-the-long-distance-move-from-regina-to-calgary",
+    "pageType": "blog-post",
+    "runtimeFile": "how-to-prepare-for-the-long-distance-move-from-regina-to-calgary.json"
+  },
+  {
+    "route": "/how-to-safely-move-the-appliances-without-causing-the-damage-during-moving",
+    "slug": "how-to-safely-move-the-appliances-without-causing-the-damage-during-moving",
+    "pageType": "blog-post",
+    "runtimeFile": "how-to-safely-move-the-appliances-without-causing-the-damage-during-moving.json"
+  },
+  {
+    "route": "/installation-and-removal-of-furniture",
+    "slug": "installation-and-removal-of-furniture",
+    "pageType": "service",
+    "runtimeFile": "installation-and-removal-of-furniture.json"
+  },
+  {
+    "route": "/insurance-and-policy-claims",
+    "slug": "insurance-and-policy-claims",
+    "pageType": "core",
+    "runtimeFile": "insurance-and-policy-claims.json"
+  },
+  {
+    "route": "/interprovincial-moving",
+    "slug": "interprovincial-moving",
+    "pageType": "service",
+    "runtimeFile": "interprovincial-moving.json"
+  },
+  {
+    "route": "/it-and-computer-equipment-moving",
+    "slug": "it-and-computer-equipment-moving",
+    "pageType": "service",
+    "runtimeFile": "it-and-computer-equipment-moving.json"
+  },
+  {
+    "route": "/junk-removal",
+    "slug": "junk-removal",
+    "pageType": "service",
+    "runtimeFile": "junk-removal.json"
+  },
+  {
+    "route": "/licensee",
+    "slug": "licensee",
+    "pageType": "core",
+    "runtimeFile": "licensee.json"
+  },
+  {
+    "route": "/locations",
+    "slug": "locations",
+    "pageType": "locations-directory",
+    "runtimeFile": "locations.json"
+  },
+  {
+    "route": "/long-distance-moving-and-packing",
+    "slug": "long-distance-moving-and-packing",
+    "pageType": "service",
+    "runtimeFile": "long-distance-moving-and-packing.json"
+  },
+  {
+    "route": "/manpower-only",
+    "slug": "manpower-only",
+    "pageType": "service",
+    "runtimeFile": "manpower-only.json"
+  },
+  {
+    "route": "/movers-in-abbey",
+    "slug": "movers-in-abbey",
+    "pageType": "location",
+    "runtimeFile": "movers-in-abbey.json"
+  },
+  {
+    "route": "/movers-in-aberdeen",
+    "slug": "movers-in-aberdeen",
+    "pageType": "location",
+    "runtimeFile": "movers-in-aberdeen.json"
+  },
+  {
+    "route": "/movers-in-abernethy",
+    "slug": "movers-in-abernethy",
+    "pageType": "location",
+    "runtimeFile": "movers-in-abernethy.json"
+  },
+  {
+    "route": "/movers-in-air-ronge",
+    "slug": "movers-in-air-ronge",
+    "pageType": "location",
+    "runtimeFile": "movers-in-air-ronge.json"
+  },
+  {
+    "route": "/movers-in-alameda",
+    "slug": "movers-in-alameda",
+    "pageType": "location",
+    "runtimeFile": "movers-in-alameda.json"
+  },
+  {
+    "route": "/movers-in-albertville",
+    "slug": "movers-in-albertville",
+    "pageType": "location",
+    "runtimeFile": "movers-in-albertville.json"
+  },
+  {
+    "route": "/movers-in-alice-beach",
+    "slug": "movers-in-alice-beach",
+    "pageType": "location",
+    "runtimeFile": "movers-in-alice-beach.json"
+  },
+  {
+    "route": "/movers-in-alida",
+    "slug": "movers-in-alida",
+    "pageType": "location",
+    "runtimeFile": "movers-in-alida.json"
+  },
+  {
+    "route": "/movers-in-allan",
+    "slug": "movers-in-allan",
+    "pageType": "location",
+    "runtimeFile": "movers-in-allan.json"
+  },
+  {
+    "route": "/movers-in-alvena",
+    "slug": "movers-in-alvena",
+    "pageType": "location",
+    "runtimeFile": "movers-in-alvena.json"
+  },
+  {
+    "route": "/movers-in-arborfield",
+    "slug": "movers-in-arborfield",
+    "pageType": "location",
+    "runtimeFile": "movers-in-arborfield.json"
+  },
+  {
+    "route": "/movers-in-argyle-park-englewood",
+    "slug": "movers-in-argyle-park-englewood",
+    "pageType": "location",
+    "runtimeFile": "movers-in-argyle-park-englewood.json"
+  },
+  {
+    "route": "/movers-in-belle-plaine",
+    "slug": "movers-in-belle-plaine",
+    "pageType": "location",
+    "runtimeFile": "movers-in-belle-plaine.json"
+  },
+  {
+    "route": "/movers-in-chamberlain",
+    "slug": "movers-in-chamberlain",
+    "pageType": "location",
+    "runtimeFile": "movers-in-chamberlain.json"
+  },
+  {
+    "route": "/movers-in-fort-quappelle",
+    "slug": "movers-in-fort-quappelle",
+    "pageType": "location",
+    "runtimeFile": "movers-in-fort-quappelle.json"
+  },
+  {
+    "route": "/movers-in-garden-ridge",
+    "slug": "movers-in-garden-ridge",
+    "pageType": "location",
+    "runtimeFile": "movers-in-garden-ridge.json"
+  },
+  {
+    "route": "/movers-in-lakeridge",
+    "slug": "movers-in-lakeridge",
+    "pageType": "location",
+    "runtimeFile": "movers-in-lakeridge.json"
+  },
+  {
+    "route": "/movers-in-moosomin",
+    "slug": "movers-in-moosomin",
+    "pageType": "location",
+    "runtimeFile": "movers-in-moosomin.json"
+  },
+  {
+    "route": "/movers-in-uplands",
+    "slug": "movers-in-uplands",
+    "pageType": "location",
+    "runtimeFile": "movers-in-uplands.json"
+  },
+  {
+    "route": "/movers-in-weyburn",
+    "slug": "movers-in-weyburn",
+    "pageType": "location",
+    "runtimeFile": "movers-in-weyburn.json"
+  },
+  {
+    "route": "/movers-in-white-city",
+    "slug": "movers-in-white-city",
+    "pageType": "location",
+    "runtimeFile": "movers-in-white-city.json"
+  },
+  {
+    "route": "/movers-in-yorkton",
+    "slug": "movers-in-yorkton",
+    "pageType": "location",
+    "runtimeFile": "movers-in-yorkton.json"
+  },
+  {
+    "route": "/movers-in-zealandia",
+    "slug": "movers-in-zealandia",
+    "pageType": "location",
+    "runtimeFile": "movers-in-zealandia.json"
+  },
+  {
+    "route": "/movers-in-zelma",
+    "slug": "movers-in-zelma",
+    "pageType": "location",
+    "runtimeFile": "movers-in-zelma.json"
+  },
+  {
+    "route": "/movers-in-zenon-park",
+    "slug": "movers-in-zenon-park",
+    "pageType": "location",
+    "runtimeFile": "movers-in-zenon-park.json"
+  },
+  {
+    "route": "/moving-from-regina-to-calgary-safety-tips-you-need-to-know-for-moving-heavy-machinery",
+    "slug": "moving-from-regina-to-calgary-safety-tips-you-need-to-know-for-moving-heavy-machinery",
+    "pageType": "blog-post",
+    "runtimeFile": "moving-from-regina-to-calgary-safety-tips-you-need-to-know-for-moving-heavy-machinery.json"
+  },
+  {
+    "route": "/moving-from-regina-to-edmonton-heres-what-you-need-to-update-in-your-moving-strategy",
+    "slug": "moving-from-regina-to-edmonton-heres-what-you-need-to-update-in-your-moving-strategy",
+    "pageType": "blog-post",
+    "runtimeFile": "moving-from-regina-to-edmonton-heres-what-you-need-to-update-in-your-moving-strategy.json"
+  },
+  {
+    "route": "/moving-from-regina-to-winnipeg-what-changes-in-the-plan",
+    "slug": "moving-from-regina-to-winnipeg-what-changes-in-the-plan",
+    "pageType": "blog-post",
+    "runtimeFile": "moving-from-regina-to-winnipeg-what-changes-in-the-plan.json"
+  },
+  {
+    "route": "/office-furniture-moving",
+    "slug": "office-furniture-moving",
+    "pageType": "service",
+    "runtimeFile": "office-furniture-moving.json"
+  },
+  {
+    "route": "/office-relocations",
+    "slug": "office-relocations",
+    "pageType": "service",
+    "runtimeFile": "office-relocations.json"
+  },
+  {
+    "route": "/packaging-materials",
+    "slug": "packaging-materials",
+    "pageType": "service",
+    "runtimeFile": "packaging-materials.json"
+  },
+  {
+    "route": "/piano-moving",
+    "slug": "piano-moving",
+    "pageType": "service",
+    "runtimeFile": "piano-moving.json"
+  },
+  {
+    "route": "/pre-move-floor-plan-furniture-measurement-for-senior-moving-will-your-furniture-actually-fit",
+    "slug": "pre-move-floor-plan-furniture-measurement-for-senior-moving-will-your-furniture-actually-fit",
+    "pageType": "blog-post",
+    "runtimeFile": "pre-move-floor-plan-furniture-measurement-for-senior-moving-will-your-furniture-actually-fit.json"
+  },
+  {
+    "route": "/school-moving-and-public-areas-moving",
+    "slug": "school-moving-and-public-areas-moving",
+    "pageType": "service",
+    "runtimeFile": "school-moving-and-public-areas-moving.json"
+  },
+  {
+    "route": "/seniors-moving",
+    "slug": "seniors-moving",
+    "pageType": "service",
+    "runtimeFile": "seniors-moving.json"
+  },
+  {
+    "route": "/storage-services",
+    "slug": "storage-services",
+    "pageType": "service",
+    "runtimeFile": "storage-services.json"
+  },
+  {
+    "route": "/stressed-about-your-move-use-this-effective-moving-checklist",
+    "slug": "stressed-about-your-move-use-this-effective-moving-checklist",
+    "pageType": "blog-post",
+    "runtimeFile": "stressed-about-your-move-use-this-effective-moving-checklist.json"
+  },
+  {
+    "route": "/student-moving",
+    "slug": "student-moving",
+    "pageType": "service",
+    "runtimeFile": "student-moving.json"
+  },
+  {
+    "route": "/student-moving-in-regina-everything-you-need-for-a-dorm-or-apartment",
+    "slug": "student-moving-in-regina-everything-you-need-for-a-dorm-or-apartment",
+    "pageType": "blog-post",
+    "runtimeFile": "student-moving-in-regina-everything-you-need-for-a-dorm-or-apartment.json"
+  },
+  {
+    "route": "/thank-you",
+    "slug": "thank-you",
+    "pageType": "core",
+    "runtimeFile": "thank-you.json"
+  },
+  {
+    "route": "/things-to-keep-in-mind-before-opting-for-local-moving-company",
+    "slug": "things-to-keep-in-mind-before-opting-for-local-moving-company",
+    "pageType": "blog-post",
+    "runtimeFile": "things-to-keep-in-mind-before-opting-for-local-moving-company.json"
+  },
+  {
+    "route": "/top-10-trusted-regina-movers",
+    "slug": "top-10-trusted-regina-movers",
+    "pageType": "blog-post",
+    "runtimeFile": "top-10-trusted-regina-movers.json"
+  },
+  {
+    "route": "/transportation-of-items",
+    "slug": "transportation-of-items",
+    "pageType": "service",
+    "runtimeFile": "transportation-of-items.json"
+  },
+  {
+    "route": "/upland",
+    "slug": "upland",
+    "pageType": "location",
+    "runtimeFile": "upland.json"
+  },
+  {
+    "route": "/what-are-the-key-considerations-when-planning-a-commercial-move",
+    "slug": "what-are-the-key-considerations-when-planning-a-commercial-move",
+    "pageType": "blog-post",
+    "runtimeFile": "what-are-the-key-considerations-when-planning-a-commercial-move.json"
+  },
+  {
+    "route": "/what-are-the-key-factors-to-consider-when-selecting-a-furniture-moving-company",
+    "slug": "what-are-the-key-factors-to-consider-when-selecting-a-furniture-moving-company",
+    "pageType": "blog-post",
+    "runtimeFile": "what-are-the-key-factors-to-consider-when-selecting-a-furniture-moving-company.json"
+  },
+  {
+    "route": "/what-are-the-most-cost-effective-tips-for-house-moving",
+    "slug": "what-are-the-most-cost-effective-tips-for-house-moving",
+    "pageType": "blog-post",
+    "runtimeFile": "what-are-the-most-cost-effective-tips-for-house-moving.json"
+  },
+  {
+    "route": "/what-do-long-distance-movers-charge-for-a-move-to-regina-lets-find-out",
+    "slug": "what-do-long-distance-movers-charge-for-a-move-to-regina-lets-find-out",
+    "pageType": "blog-post",
+    "runtimeFile": "what-do-long-distance-movers-charge-for-a-move-to-regina-lets-find-out.json"
+  },
+  {
+    "route": "/what-is-the-procedure-to-book-professional-movers-in-regina",
+    "slug": "what-is-the-procedure-to-book-professional-movers-in-regina",
+    "pageType": "blog-post",
+    "runtimeFile": "what-is-the-procedure-to-book-professional-movers-in-regina.json"
+  },
+  {
+    "route": "/what-is-the-secret-behind-the-stress-free-relocation-by-the-professional-movers",
+    "slug": "what-is-the-secret-behind-the-stress-free-relocation-by-the-professional-movers",
+    "pageType": "blog-post",
+    "runtimeFile": "what-is-the-secret-behind-the-stress-free-relocation-by-the-professional-movers.json"
+  },
+  {
+    "route": "/what-should-i-know-before-planning-a-cross-country-move",
+    "slug": "what-should-i-know-before-planning-a-cross-country-move",
+    "pageType": "blog-post",
+    "runtimeFile": "what-should-i-know-before-planning-a-cross-country-move.json"
+  },
+  {
+    "route": "/whats-the-best-way-to-find-local-movers-you-can-trust",
+    "slug": "whats-the-best-way-to-find-local-movers-you-can-trust",
+    "pageType": "blog-post",
+    "runtimeFile": "whats-the-best-way-to-find-local-movers-you-can-trust.json"
+  },
+  {
+    "route": "/white-gloves-service-for-b2b",
+    "slug": "white-gloves-service-for-b2b",
+    "pageType": "service",
+    "runtimeFile": "white-gloves-service-for-b2b.json"
+  },
+  {
+    "route": "/why-is-it-essential-to-book-a-rigging-service-for-the-industrial-move-in-regina-read-to-know-more",
+    "slug": "why-is-it-essential-to-book-a-rigging-service-for-the-industrial-move-in-regina-read-to-know-more",
+    "pageType": "blog-post",
+    "runtimeFile": "why-is-it-essential-to-book-a-rigging-service-for-the-industrial-move-in-regina-read-to-know-more.json"
+  },
+  {
+    "route": "/wondering-whats-included-in-professional-moving-services-read-to-know",
+    "slug": "wondering-whats-included-in-professional-moving-services-read-to-know",
+    "pageType": "blog-post",
+    "runtimeFile": "wondering-whats-included-in-professional-moving-services-read-to-know.json"
+  }
+]

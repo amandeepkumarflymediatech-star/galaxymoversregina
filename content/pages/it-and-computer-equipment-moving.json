@@ -1,0 +1,802 @@
+{
+  "url": "https://galaxymoversregina.ca/it-and-computer-equipment-moving/",
+  "requestedUrl": "https://galaxymoversregina.ca/it-and-computer-equipment-moving/",
+  "route": "/it-and-computer-equipment-moving",
+  "slug": "it-and-computer-equipment-moving",
+  "pageType": "service",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/it-and-computer-equipment-moving/index.html",
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://galaxymoversregina.ca/it-and-computer-equipment-moving/",
+    "lastmod": "2026-10-28",
+    "changefreq": "weekly",
+    "priority": "0.85"
+  },
+  "seo": {
+    "title": "IT & Computer Equipment Moving Services Regina, Saskatchewan",
+    "metaDescription": "Galaxy Movers offers expert IT and computer equipment moving services in Regina. We safely relocate servers, desktops, and tech gear for businesses and offices.",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/it-and-computer-equipment-moving/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "IT & Computer Equipment Moving Services Regina, Saskatchewan",
+      "og:description": "Galaxy Movers offers expert IT and computer equipment moving services in Regina. We safely relocate servers, desktops, and tech gear for businesses and offices.",
+      "og:url": "https://galaxymoversregina.ca/it-and-computer-equipment-moving/",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers offers expert IT and computer equipment moving services in Regina. We safely relocate servers, desktops, and tech gear for businesses and offices."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "IT & Computer Equipment Moving Services Regina, Saskatchewan"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers offers expert IT and computer equipment moving services in Regina. We safely relocate servers, desktops, and tech gear for businesses and offices."
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/it-and-computer-equipment-moving/"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "IT and Computer Equipment Moving Regina"
+    ],
+    "h2": [
+      "Trusted IT and Computer Equipment Moving in Regina, SK",
+      "Why choose us for IT and Computer Equipment moving in Regina, SK?",
+      "Reliable IT and Computer Equipment Moving in Regina, SK"
+    ],
+    "h3": [
+      "Experienced Team:",
+      "Customized Services:",
+      "Advanced Packing Material:"
+    ],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 391,
+  "faqs": [],
+  "forms": [],
+  "media": [
+    {
+      "src": "/assets/images/services/commercial/long-distance-moving-and-packing-white-city-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/services/commercial/long-distance-moving-and-packing-white-city-galaxy-movers.jpeg",
+      "alt": "Galaxy Movers Regina team carefully handling moving equipment",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595072626.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595072626.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 1",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595075811.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595075811.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 2",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595082620.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595082620.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 3",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595192821.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595192821.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 4",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595199233.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595199233.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 5",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595209494.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595209494.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 6",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595212939.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595212939.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 7",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595217508.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595217508.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 8",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595220744.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595220744.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 9",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595224618.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595224618.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 10",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595227627.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595227627.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 11",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595235241.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595235241.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 12",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595238365.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595238365.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 13",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595257909.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595257909.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 14",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595262014.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595262014.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 15",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595271378.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595271378.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 16",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595280260.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595280260.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 17",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595288279.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595288279.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 18",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595291977.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595291977.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 19",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595296436.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595296436.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 20",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595333002.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595333002.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 21",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595338665.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595338665.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 22",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595349134.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595349134.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 23",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595352631.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595352631.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 24",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595361342.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595361342.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 25",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595365797.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595365797.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 26",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595368950.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595368950.png",
+      "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 27",
+      "width": null,
+      "height": null,
+      "className": null
+    }
+  ],
+  "links": {
+    "internal": [
+      "/contact-us/"
+    ],
+    "external": [],
+    "tel": [],
+    "mailto": []
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "faq-hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "IT and Computer Equipment Moving Regina"
+        }
+      ],
+      "paragraphs": [
+        "IT and Computer Equipment Moving Regina",
+        "Trusted IT and Computer Equipment Moving in Regina, SK"
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "IT and Computer Equipment Moving Regina IT and Computer Equipment Moving Regina Trusted IT and Computer Equipment Moving in Regina, SK IT"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "it-equipment-body",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Trusted IT and Computer Equipment Moving in Regina, SK"
+        },
+        {
+          "level": "h2",
+          "text": "Why choose us for IT and Computer Equipment moving in Regina, SK?"
+        },
+        {
+          "level": "h3",
+          "text": "Experienced Team:"
+        },
+        {
+          "level": "h3",
+          "text": "Customized Services:"
+        },
+        {
+          "level": "h3",
+          "text": "Advanced Packing Material:"
+        },
+        {
+          "level": "h2",
+          "text": "Reliable IT and Computer Equipment Moving in Regina, SK"
+        }
+      ],
+      "paragraphs": [
+        "Precision for every device",
+        "IT and Computer Equipment Moving in Regina, SK needs a lot of precision and care. At Galaxy Movers Regina, we are specialized in efficient and safe IT equipment moving. Our entire team is completely professional and hence you won’t be facing any issues. Besides this, we make sure that the downtime is minimum and all your valuable equipment would be safeguarded. So, you can trust us such that your move is hassle free and smooth.",
+        "Why choose us",
+        "If we talk about IT and Computer Equipment moving in Regina, SK, then you would need a company whom you can bank upon. Thus, we at Galaxy Movers Regina provide fast and efficient IT moving services. Some of the reasons why you should choose us are as follows: –",
+        "We have trained our team in such a manner that they can efficiently manage all kinds of IT hardware even the one that is complex and delicate.",
+        "We customize for your every move while making sure that the equipment arrives in a safe manner as per the specific needs that you might be having.",
+        "We make use of good quality packing material which is very advanced such that your sensitive devices and computers can be safeguarded from damage.",
+        "Reliable IT support",
+        "We at Galaxy Movers Regina make use of advanced packing, experience as well as fast moving services such that best IT moving solutions can be delivered. Besides this, we make sure that the downtime is minimum and rates are competitive. Also, we have a great customer satisfaction rate and till date we have helped a number of businesses in relocation. So, contact us today to book our services."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "/assets/images/services/commercial/long-distance-moving-and-packing-white-city-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/services/commercial/long-distance-moving-and-packing-white-city-galaxy-movers.jpeg",
+          "alt": "Galaxy Movers Regina team carefully handling moving equipment",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "Precision for every device Trusted IT and Computer Equipment Moving in Regina, SK IT and Computer Equipment Moving in Regina, SK needs a lot of precision and care. At Galaxy Movers Regina, we are specialized in efficient and safe IT equipment moving. Our entire team is completely professional and hence you won’t be facing any issues. Besides this, we make sure that the downtime is minimum and all your valuable equipment would be safeguarded. So, you can trust us such that your move is hassle free and smooth. IT Secure move Why choose us Why choose us for IT and Computer Equipment moving in Regina, SK? If we talk about IT and Computer Equipment moving in Regina, SK, then you would need a company whom you can bank upon. Thus, we at Galaxy Movers Regina provide fast and efficient IT moving services. Some of the reasons why you should choose us are as follows: – 01 Experienced Team: We have trained our team in such a manner that they can efficiently manage all kinds of IT hardware even the one that is complex and delicate. 02 Customized Services: We customize for your every move while making sure that the equipment arrives in a safe manner as per the specific needs that you might be having. 03 Advanced Packing Material: We make use of good quality packing material which is very advanced such that your sensitive devices and computers can be safeguarded from damage. Reliable IT support 03 Reliable IT and Computer Equipment Moving in Regina, SK We at Galaxy Movers Regina make use of advanced packing, experience as well as fast moving services such that best IT moving solutions can be delivered. Besides this, we make sure that the downtime is minimum and rates are competitive. Also, we have a great customer satisfaction rate and till date we have helped a number of businesses in relocation. So, contact us today to book our services. Contact Us ↗"
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": "it-equipment-gallery",
+      "className": "service-gallery it-equipment-gallery",
+      "headings": [],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "/assets/images/services/commercial/image_1790595072626.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595072626.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 1",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595075811.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595075811.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 2",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595082620.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595082620.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 3",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595192821.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595192821.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 4",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595199233.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595199233.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 5",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595209494.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595209494.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 6",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595212939.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595212939.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 7",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595217508.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595217508.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 8",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595220744.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595220744.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 9",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595224618.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595224618.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 10",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595227627.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595227627.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 11",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595235241.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595235241.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 12",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595238365.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595238365.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 13",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595257909.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595257909.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 14",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595262014.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595262014.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 15",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595271378.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595271378.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 16",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595280260.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595280260.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 17",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595288279.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595288279.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 18",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595291977.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595291977.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 19",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595296436.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595296436.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 20",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595333002.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595333002.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 21",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595338665.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595338665.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 22",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595349134.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595349134.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 23",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595352631.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595352631.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 24",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595361342.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595361342.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 25",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595365797.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595365797.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 26",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595368950.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595368950.png",
+          "alt": "Galaxy Movers Regina IT and computer equipment moving service photo 27",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "27 photos ← → ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ Click any image to view it full screen × ← →"
+    }
+  ],
+  "mainHtml": "<section class=\"faq-hero\">\n        <div class=\"site-container faq-hero__inner\">\n            <div class=\"faq-hero__content\">\n                <p class=\"faq-eyebrow\">IT and Computer Equipment Moving Regina</p>\n                <h1>IT and Computer Equipment <span>Moving Regina</span></h1>\n                <p>Trusted IT and Computer Equipment Moving in Regina, SK</p>\n            </div>\n            <div class=\"faq-hero__mark\" aria-hidden=\"true\"><span>IT</span></div>\n        </div>\n    </section>\n\n    <section class=\"it-equipment-body\">\n        <div class=\"site-container\">\n            <div class=\"it-equipment-intro\">\n                <div class=\"it-equipment-intro__copy\">\n                    <p class=\"faq-eyebrow\">Precision for every device</p>\n                    <h2>Trusted IT and Computer Equipment Moving in Regina, SK</h2>\n                    <p class=\"it-equipment-intro__lead\">IT and Computer Equipment Moving in Regina, SK needs a lot of precision and care. At Galaxy Movers Regina, we are specialized in efficient and safe IT equipment moving. Our entire team is completely professional and hence you won’t be facing any issues. Besides this, we make sure that the downtime is minimum and all your valuable equipment would be safeguarded. So, you can trust us such that your move is hassle free and smooth.</p>\n                </div>\n                <div class=\"it-equipment-intro__visual\">\n                    <img src=\"/assets/images/services/commercial/long-distance-moving-and-packing-white-city-galaxy-movers.jpeg\" alt=\"Galaxy Movers Regina team carefully handling moving equipment\">\n                    <div class=\"it-equipment-intro__signal\" aria-hidden=\"true\">\n                        <span>IT</span>\n                        <i></i>\n                        <small>Secure move</small>\n                    </div>\n                </div>\n            </div>\n\n            <section class=\"it-equipment-reasons\">\n                <div class=\"it-equipment-reasons__heading\">\n                    <p class=\"faq-eyebrow\">Why choose us</p>\n                    <h2>Why choose us for IT and Computer Equipment moving in Regina, SK?</h2>\n                    <p>If we talk about IT and Computer Equipment moving in Regina, SK, then you would need a company whom you can bank upon. Thus, we at Galaxy Movers Regina provide fast and efficient IT moving services. Some of the reasons why you should choose us are as follows: –</p>\n                </div>\n\n                <div class=\"it-equipment-reasons__grid\">\n                    <article class=\"it-equipment-reason\">\n                        <span class=\"it-equipment-reason__number\">01</span>\n                        <h3>Experienced Team:</h3>\n                        <p>We have trained our team in such a manner that they can efficiently manage all kinds of IT hardware even the one that is complex and delicate.</p>\n                    </article>\n                    <article class=\"it-equipment-reason it-equipment-reason--dark\">\n                        <span class=\"it-equipment-reason__number\">02</span>\n                        <h3>Customized Services:</h3>\n                        <p>We customize for your every move while making sure that the equipment arrives in a safe manner as per the specific needs that you might be having.</p>\n                    </article>\n                    <article class=\"it-equipment-reason\">\n                        <span class=\"it-equipment-reason__number\">03</span>\n                        <h3>Advanced Packing Material:</h3>\n                        <p>We make use of good quality packing material which is very advanced such that your sensitive devices and computers can be safeguarded from damage.</p>\n                    </article>\n                </div>\n            </section>\n\n            <div class=\"it-equipment-contact\">\n                <div class=\"it-equipment-contact__label\">\n                    <p class=\"faq-eyebrow\">Reliable IT support</p>\n                    <span aria-hidden=\"true\">03</span>\n                </div>\n                <div>\n                    <h2>Reliable IT and Computer Equipment Moving in Regina, SK</h2>\n                    <p>We at Galaxy Movers Regina make use of advanced packing, experience as well as fast moving services such that best IT moving solutions can be delivered. Besides this, we make sure that the downtime is minimum and rates are competitive. Also, we have a great customer satisfaction rate and till date we have helped a number of businesses in relocation. So, contact us today to book our services.</p>\n                    <a class=\"faq-button faq-button--solid\" href=\"/contact-us/\">Contact Us <span aria-hidden=\"true\">↗</span></a>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <section id=\"it-equipment-gallery\" class=\"service-gallery it-equipment-gallery\">\n        <div class=\"site-container\">\n                <div class=\"media-gallery\" data-gallery=\"\">\n        <div class=\"media-gallery__toolbar\">\n            <span class=\"media-gallery__count\">27 photos</span>\n            <div class=\"media-gallery__controls\">\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-prev=\"\" aria-label=\"Previous gallery image\" disabled=\"\">←</button>\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-next=\"\" aria-label=\"Next gallery image\">→</button>\n            </div>\n        </div>\n\n        <div class=\"media-gallery__viewport\">\n            <div class=\"media-gallery__track\" data-gallery-track=\"\">\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"0\" data-gallery-src=\"/assets/images/services/commercial/image_1790595072626.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 1\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 1\">\n                        <img src=\"/assets/images/services/commercial/image_1790595072626.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 1\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"1\" data-gallery-src=\"/assets/images/services/commercial/image_1790595075811.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 2\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 2\">\n                        <img src=\"/assets/images/services/commercial/image_1790595075811.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 2\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"2\" data-gallery-src=\"/assets/images/services/commercial/image_1790595082620.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 3\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 3\">\n                        <img src=\"/assets/images/services/commercial/image_1790595082620.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 3\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"3\" data-gallery-src=\"/assets/images/services/commercial/image_1790595192821.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 4\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 4\">\n                        <img src=\"/assets/images/services/commercial/image_1790595192821.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 4\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"4\" data-gallery-src=\"/assets/images/services/commercial/image_1790595199233.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 5\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 5\">\n                        <img src=\"/assets/images/services/commercial/image_1790595199233.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 5\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"5\" data-gallery-src=\"/assets/images/services/commercial/image_1790595209494.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 6\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 6\">\n                        <img src=\"/assets/images/services/commercial/image_1790595209494.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 6\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"6\" data-gallery-src=\"/assets/images/services/commercial/image_1790595212939.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 7\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 7\">\n                        <img src=\"/assets/images/services/commercial/image_1790595212939.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 7\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"7\" data-gallery-src=\"/assets/images/services/commercial/image_1790595217508.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 8\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 8\">\n                        <img src=\"/assets/images/services/commercial/image_1790595217508.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 8\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"8\" data-gallery-src=\"/assets/images/services/commercial/image_1790595220744.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 9\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 9\">\n                        <img src=\"/assets/images/services/commercial/image_1790595220744.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 9\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"9\" data-gallery-src=\"/assets/images/services/commercial/image_1790595224618.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 10\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 10\">\n                        <img src=\"/assets/images/services/commercial/image_1790595224618.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 10\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"10\" data-gallery-src=\"/assets/images/services/commercial/image_1790595227627.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 11\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 11\">\n                        <img src=\"/assets/images/services/commercial/image_1790595227627.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 11\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"11\" data-gallery-src=\"/assets/images/services/commercial/image_1790595235241.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 12\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 12\">\n                        <img src=\"/assets/images/services/commercial/image_1790595235241.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 12\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"12\" data-gallery-src=\"/assets/images/services/commercial/image_1790595238365.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 13\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 13\">\n                        <img src=\"/assets/images/services/commercial/image_1790595238365.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 13\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"13\" data-gallery-src=\"/assets/images/services/commercial/image_1790595257909.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 14\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 14\">\n                        <img src=\"/assets/images/services/commercial/image_1790595257909.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 14\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"14\" data-gallery-src=\"/assets/images/services/commercial/image_1790595262014.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 15\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 15\">\n                        <img src=\"/assets/images/services/commercial/image_1790595262014.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 15\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"15\" data-gallery-src=\"/assets/images/services/commercial/image_1790595271378.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 16\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 16\">\n                        <img src=\"/assets/images/services/commercial/image_1790595271378.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 16\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"16\" data-gallery-src=\"/assets/images/services/commercial/image_1790595280260.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 17\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 17\">\n                        <img src=\"/assets/images/services/commercial/image_1790595280260.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 17\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"17\" data-gallery-src=\"/assets/images/services/commercial/image_1790595288279.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 18\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 18\">\n                        <img src=\"/assets/images/services/commercial/image_1790595288279.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 18\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"18\" data-gallery-src=\"/assets/images/services/commercial/image_1790595291977.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 19\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 19\">\n                        <img src=\"/assets/images/services/commercial/image_1790595291977.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 19\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"19\" data-gallery-src=\"/assets/images/services/commercial/image_1790595296436.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 20\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 20\">\n                        <img src=\"/assets/images/services/commercial/image_1790595296436.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 20\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"20\" data-gallery-src=\"/assets/images/services/commercial/image_1790595333002.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 21\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 21\">\n                        <img src=\"/assets/images/services/commercial/image_1790595333002.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 21\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"21\" data-gallery-src=\"/assets/images/services/commercial/image_1790595338665.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 22\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 22\">\n                        <img src=\"/assets/images/services/commercial/image_1790595338665.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 22\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"22\" data-gallery-src=\"/assets/images/services/commercial/image_1790595349134.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 23\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 23\">\n                        <img src=\"/assets/images/services/commercial/image_1790595349134.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 23\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"23\" data-gallery-src=\"/assets/images/services/commercial/image_1790595352631.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 24\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 24\">\n                        <img src=\"/assets/images/services/commercial/image_1790595352631.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 24\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"24\" data-gallery-src=\"/assets/images/services/commercial/image_1790595361342.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 25\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 25\">\n                        <img src=\"/assets/images/services/commercial/image_1790595361342.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 25\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"25\" data-gallery-src=\"/assets/images/services/commercial/image_1790595365797.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 26\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 26\">\n                        <img src=\"/assets/images/services/commercial/image_1790595365797.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 26\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"26\" data-gallery-src=\"/assets/images/services/commercial/image_1790595368950.png\" data-gallery-alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 27\" aria-label=\"Open Galaxy Movers Regina IT and computer equipment moving service photo 27\">\n                        <img src=\"/assets/images/services/commercial/image_1790595368950.png\" alt=\"Galaxy Movers Regina IT and computer equipment moving service photo 27\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                            </div>\n        </div>\n\n        <div class=\"media-gallery__hint\">Click any image to view it full screen</div>\n\n        <div class=\"media-lightbox\" data-gallery-lightbox=\"\" hidden=\"\">\n            <div class=\"media-lightbox__backdrop\" data-gallery-close=\"\"></div>\n            <div class=\"media-lightbox__dialog\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Commercial moving image viewer\">\n                <button class=\"media-lightbox__close\" type=\"button\" data-gallery-close=\"\" aria-label=\"Close image viewer\">×</button>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--prev\" type=\"button\" data-gallery-lightbox-prev=\"\" aria-label=\"Previous image\">←</button>\n                <figure class=\"media-lightbox__figure\">\n                    <img data-gallery-lightbox-image=\"\" src=\"\" alt=\"\">\n                    <figcaption data-gallery-lightbox-caption=\"\"></figcaption>\n                </figure>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--next\" type=\"button\" data-gallery-lightbox-next=\"\" aria-label=\"Next image\">→</button>\n            </div>\n        </div>\n    </div>\n        </div>\n    </section>"
+}

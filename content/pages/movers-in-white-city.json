@@ -1,0 +1,678 @@
+{
+  "url": "https://galaxymoversregina.ca/movers-in-white-city/",
+  "requestedUrl": "https://galaxymoversregina.ca/movers-in-white-city/",
+  "route": "/movers-in-white-city",
+  "slug": "movers-in-white-city",
+  "pageType": "location",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/movers-in-white-city/index.html",
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://galaxymoversregina.ca/movers-in-white-city/",
+    "lastmod": "2026-11-30",
+    "changefreq": "monthly",
+    "priority": "0.75"
+  },
+  "seo": {
+    "title": "Best Movers White City | Professional Long Distance Moving",
+    "metaDescription": "Need a moving team in White City? Galaxy Movers offers home, office, and long-distance moving with careful packing, secure transport, and timely service.",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/movers-in-white-city/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "Best Movers White City | Professional Long Distance Moving",
+      "og:description": "Need a moving team in White City? Galaxy Movers offers home, office, and long-distance moving with careful packing, secure transport, and timely service.",
+      "og:url": "https://galaxymoversregina.ca/movers-in-white-city/",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Need a moving team in White City? Galaxy Movers offers home, office, and long-distance moving with careful packing, secure transport, and timely service."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Best Movers White City | Professional Long Distance Moving"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Need a moving team in White City? Galaxy Movers offers home, office, and long-distance moving with careful packing, secure transport, and timely service."
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/movers-in-white-city/"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "Galaxy Movers White City Let Us Make Your Move Easy"
+    ],
+    "h2": [
+      "Searching For The Best Movers In White City? Let Us Make Your Move Easy",
+      "House Moving: Your Dream Home Is Waiting! Let's Get Your Belongings There",
+      "Commercial Movers In White City",
+      "Long Distance Moving & Safe Storage Units",
+      "Frequently Asked Questions",
+      "Ready to Move in White City?",
+      "Our Recent Work in White City"
+    ],
+    "h3": [
+      "Safe Appliance Handling & Draining",
+      "Artwork & Antiques Protection",
+      "Specialized Piano Padding & Moving",
+      "Office Relocation & IT Equipment",
+      "Corporate Asset Protection",
+      "Cross-Country Relocation",
+      "Safe Storage Solutions",
+      "What is included in your manpower services?",
+      "Will you charge extra for moving pianos and antiques?",
+      "Can I also sit in the moving truck?",
+      "Do you also help with moving plants?"
+    ],
+    "h4": [
+      "Dedicated Crew & Fully Equipped Fleet"
+    ],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 694,
+  "faqs": [
+    {
+      "question": "What is included in your manpower services?",
+      "answer": "In our manpower services, we make sure to provide you with strong labour support for packing, loading and unloading your belongings precisely without any damage."
+    },
+    {
+      "question": "Will you charge extra for moving pianos and antiques?",
+      "answer": "Yes, we charge extra for moving pianos and antiques as such items require specialised handling and proper protection."
+    },
+    {
+      "question": "Can I also sit in the moving truck?",
+      "answer": "No, you cannot sit in the moving truck due to some legal or safety reasons."
+    },
+    {
+      "question": "Do you also help with moving plants?",
+      "answer": "Yes, we can also move your home plant to your new place, but make sure to inform us beforehand about the plant inventory so that we can come with full preparation."
+    }
+  ],
+  "forms": [],
+  "media": [
+    {
+      "src": "/assets/images/locations/close-up-courier-delivering-pack-1024x683.jpg",
+      "localPublicPath": "/assets/images/locations/close-up-courier-delivering-pack-1024x683.jpg",
+      "alt": "Professional Delivery and Packaging",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-white-city/commercial-movers-white-city-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-white-city/commercial-movers-white-city-galaxy-movers.jpeg",
+      "alt": "Commercial Movers White City",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-white-city/local-movers-white-city-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-white-city/local-movers-white-city-galaxy-movers.jpeg",
+      "alt": "Local Movers White City",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-white-city/long-distance-moving-and-packing-white-city-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-white-city/long-distance-moving-and-packing-white-city-galaxy-movers.jpeg",
+      "alt": "Long Distance Moving And Packing White City",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-white-city/movers-in-white-city-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-white-city/movers-in-white-city-galaxy-movers.jpeg",
+      "alt": "Movers In White City",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-white-city/moving-company-white-city-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-white-city/moving-company-white-city-galaxy-movers.jpeg",
+      "alt": "Moving Company White City",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-white-city/packing-and-moving-services-weyburn-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-white-city/packing-and-moving-services-weyburn-galaxy-movers.jpeg",
+      "alt": "Packing And Moving Services Weyburn",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-white-city/packing-and-moving-services-white-city-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-white-city/packing-and-moving-services-white-city-galaxy-movers.jpeg",
+      "alt": "Packing And Moving Services White City",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/locations/movers-in-white-city/residential-movers-white-city-galaxy-movers.jpeg",
+      "localPublicPath": "/assets/images/locations/movers-in-white-city/residential-movers-white-city-galaxy-movers.jpeg",
+      "alt": "Residential Movers White City",
+      "width": null,
+      "height": null,
+      "className": null
+    }
+  ],
+  "links": {
+    "internal": [
+      "/contact-us/"
+    ],
+    "external": [],
+    "tel": [],
+    "mailto": []
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5",
+      "/assets/css/location/white-city.css"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Galaxy Movers White City Let Us Make Your Move Easy"
+        }
+      ],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Movers in White City Galaxy Movers White City Let Us Make Your Move Easy Searching for the best movers in White City? Professional moving services tailored for your peace of mind. M"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Searching For The Best Movers In White City? Let Us Make Your Move Easy"
+        },
+        {
+          "level": "h4",
+          "text": "Dedicated Crew & Fully Equipped Fleet"
+        }
+      ],
+      "paragraphs": [
+        "Having the best movers in White City is no less than a real blessing when it comes to easing your moving process by thoroughly eliminating common moving challenges. The experienced movers of Galaxy Movers Regina have got you covered and even aim to make your move a stress-free one, so that you can settle in your new place without any hassle.",
+        "Our best movers in White City have precise and intellectual knowledge regarding thoroughly using the high-quality packaging materials, specifically designed for packing your fragile or delicate items. With the use of bubble or plastic wrap, we make sure that your delicate items remain protected from the sharp corners of a moving truck when it is in motion."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "/assets/images/locations/close-up-courier-delivering-pack-1024x683.jpg",
+          "localPublicPath": "/assets/images/locations/close-up-courier-delivering-pack-1024x683.jpg",
+          "alt": "Professional Delivery and Packaging",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "Galaxy Movers White City Searching For The Best Movers In White City? Let Us Make Your Move Easy Having the best movers in White City is no less than a real blessing when it comes to easing your moving process by thoroughly eliminating common moving challenges. The experienced movers of Galaxy Movers Regina have got you covered and even aim to make your move a stress-free one, so that you can settle in your new place without any hassle. Our best movers in White City have precise and intellectual knowledge regarding thoroughly using the high-quality packaging materials, specifically designed for packing your fragile or delicate items. With the use of bubble or plastic wrap, we make sure that your delicate items remain protected from the sharp corners of a moving truck when it is in motion. Trusted Local Experts Dedicated Crew & Fully Equipped Fleet"
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": "services",
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "House Moving: Your Dream Home Is Waiting! Let's Get Your Belongings There"
+        },
+        {
+          "level": "h3",
+          "text": "Safe Appliance Handling & Draining"
+        },
+        {
+          "level": "h3",
+          "text": "Artwork & Antiques Protection"
+        },
+        {
+          "level": "h3",
+          "text": "Specialized Piano Padding & Moving"
+        }
+      ],
+      "paragraphs": [
+        "Our experienced house movers in White City have sufficient knowledge regarding handling your home belongings, such as cupboards, kitchen essentials and bedroom items with safety, thus providing you with a hassle-free house move.",
+        "Why hurt your back by lifting heavy appliances such as washing machines and refrigerators? Our professional movers are trained in handling it by thoroughly disconnecting all the connections and draining the washing machines before moving them safely.",
+        "Professional disconnection and careful transport of heavy appliances like washing machines and refrigerators.",
+        "Special care including \"X\" tape protection and acid-free tissue paper wrapping for delicate pieces.",
+        "Multi-layered padding and precise handling to ensure complete safety and protection for your piano."
+      ],
+      "lists": [
+        {
+          "type": "ul",
+          "items": [
+            "✓ Safe Appliance Handling & Draining",
+            "✓ Artwork & Antiques Protection",
+            "✓ Specialized Piano Padding & Moving"
+          ]
+        }
+      ],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "House Moving: Your Dream Home Is Waiting! Let's Get Your Belongings There Our experienced house movers in White City have sufficient knowledge regarding handling your home belongings, such as cupboards, kitchen essentials and bedroom items with safety, thus providing you with a hassle-free house move. Why hurt your back by lifting heavy appliances such as washing machines and refrigerators? Our professional movers are trained in handling it by thoroughly disconnecting all the connections and draining the washing machines before moving them safely. ✓ Safe Appliance Handling & Draining ✓ Artwork & Antiques Protection ✓ Specialized Piano Padding & Moving Safe Appliance Handling & Draining Professional disconnection and careful transport of heavy appliances like washing machines and refrigerators. Artwork & Antiques Protection Special care including \"X\" tape protection and acid-free tissue paper wrapping for delicate pieces. Specialized Piano Padding & Moving Multi-layered padding and precise handling to ensure complete safety and protection for your piano."
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Commercial Movers In White City"
+        },
+        {
+          "level": "h3",
+          "text": "Office Relocation & IT Equipment"
+        },
+        {
+          "level": "h3",
+          "text": "Corporate Asset Protection"
+        }
+      ],
+      "paragraphs": [
+        "You Drive The Deals, We’ll Handle The Desks. Our commercial movers want you to focus on locking new deals while we lift your heavy office furniture.",
+        "Be it large conference tables or office desks, we ease your office relocation. We thoroughly handle your computer and IT equipment with precise care so you can settle in without any hassle.",
+        "Narrow staircases or doorways can't stop us—we disassemble furniture when needed. Backed by Galaxy Movers Regina, we protect assets from sharp edges and dents using proper equipment."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Commercial Movers In White City You Drive The Deals, We’ll Handle The Desks. Our commercial movers want you to focus on locking new deals while we lift your heavy office furniture. Office Relocation & IT Equipment Be it large conference tables or office desks, we ease your office relocation. We thoroughly handle your computer and IT equipment with precise care so you can settle in without any hassle. Corporate Asset Protection Narrow staircases or doorways can't stop us—we disassemble furniture when needed. Backed by Galaxy Movers Regina, we protect assets from sharp edges and dents using proper equipment."
+    },
+    {
+      "index": 4,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Long Distance Moving & Safe Storage Units"
+        },
+        {
+          "level": "h3",
+          "text": "Cross-Country Relocation"
+        },
+        {
+          "level": "h3",
+          "text": "Safe Storage Solutions"
+        }
+      ],
+      "paragraphs": [
+        "Make your cross-country relocation simple with our professional long-haul moving services and secure storage solutions.",
+        "Ready for a long haul? Thousands of customers trust our professional movers. We pack belongings with high-quality materials like plastic wrap and corrugated boxes to ensure safe long-distance transit.",
+        "Move-in plan delayed? We provide climate-controlled and high-quality storage units to protect your items from extreme temperatures, excessive humidity, and pest attacks."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Long Distance Moving & Safe Storage Units Make your cross-country relocation simple with our professional long-haul moving services and secure storage solutions. Cross-Country Relocation Ready for a long haul? Thousands of customers trust our professional movers. We pack belongings with high-quality materials like plastic wrap and corrugated boxes to ensure safe long-distance transit. Safe Storage Solutions Move-in plan delayed? We provide climate-controlled and high-quality storage units to protect your items from extreme temperatures, excessive humidity, and pest attacks."
+    },
+    {
+      "index": 5,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "level": "h3",
+          "text": "What is included in your manpower services?"
+        },
+        {
+          "level": "h3",
+          "text": "Will you charge extra for moving pianos and antiques?"
+        },
+        {
+          "level": "h3",
+          "text": "Can I also sit in the moving truck?"
+        },
+        {
+          "level": "h3",
+          "text": "Do you also help with moving plants?"
+        },
+        {
+          "level": "h2",
+          "text": "Ready to Move in White City?"
+        }
+      ],
+      "paragraphs": [
+        "Clear answers to common questions regarding our moving protocols and policies.",
+        "In our manpower services, we make sure to provide you with strong labour support for packing, loading and unloading your belongings precisely without any damage.",
+        "Yes, we charge extra for moving pianos and antiques as such items require specialised handling and proper protection.",
+        "No, you cannot sit in the moving truck due to some legal or safety reasons.",
+        "Yes, we can also move your home plant to your new place, but make sure to inform us beforehand about the plant inventory so that we can come with full preparation.",
+        "Contact Galaxy Movers White City today for a seamless relocation experience!"
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [
+        {
+          "question": "What is included in your manpower services?",
+          "answer": "In our manpower services, we make sure to provide you with strong labour support for packing, loading and unloading your belongings precisely without any damage."
+        },
+        {
+          "question": "Will you charge extra for moving pianos and antiques?",
+          "answer": "Yes, we charge extra for moving pianos and antiques as such items require specialised handling and proper protection."
+        },
+        {
+          "question": "Can I also sit in the moving truck?",
+          "answer": "No, you cannot sit in the moving truck due to some legal or safety reasons."
+        },
+        {
+          "question": "Do you also help with moving plants?",
+          "answer": "Yes, we can also move your home plant to your new place, but make sure to inform us beforehand about the plant inventory so that we can come with full preparation."
+        }
+      ],
+      "textContent": "Frequently Asked Questions Clear answers to common questions regarding our moving protocols and policies. What is included in your manpower services? In our manpower services, we make sure to provide you with strong labour support for packing, loading and unloading your belongings precisely without any damage. Will you charge extra for moving pianos and antiques? Yes, we charge extra for moving pianos and antiques as such items require specialised handling and proper protection. Can I also sit in the moving truck? No, you cannot sit in the moving truck due to some legal or safety reasons. Do you also help with moving plants? Yes, we can also move your home plant to your new place, but make sure to inform us beforehand about the plant inventory so that we can come with full preparation. Ready to Move in White City? Contact Galaxy Movers White City today for a seamless relocation experience! Contact Us"
+    },
+    {
+      "index": 6,
+      "tag": "section",
+      "id": null,
+      "className": "service-gallery",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Our Recent Work in White City"
+        }
+      ],
+      "paragraphs": [
+        "Our Moving Fleet & Operations"
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "/assets/images/locations/movers-in-white-city/commercial-movers-white-city-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-white-city/commercial-movers-white-city-galaxy-movers.jpeg",
+          "alt": "Commercial Movers White City",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-white-city/local-movers-white-city-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-white-city/local-movers-white-city-galaxy-movers.jpeg",
+          "alt": "Local Movers White City",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-white-city/long-distance-moving-and-packing-white-city-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-white-city/long-distance-moving-and-packing-white-city-galaxy-movers.jpeg",
+          "alt": "Long Distance Moving And Packing White City",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-white-city/movers-in-white-city-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-white-city/movers-in-white-city-galaxy-movers.jpeg",
+          "alt": "Movers In White City",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-white-city/moving-company-white-city-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-white-city/moving-company-white-city-galaxy-movers.jpeg",
+          "alt": "Moving Company White City",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-white-city/packing-and-moving-services-weyburn-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-white-city/packing-and-moving-services-weyburn-galaxy-movers.jpeg",
+          "alt": "Packing And Moving Services Weyburn",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-white-city/packing-and-moving-services-white-city-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-white-city/packing-and-moving-services-white-city-galaxy-movers.jpeg",
+          "alt": "Packing And Moving Services White City",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/locations/movers-in-white-city/residential-movers-white-city-galaxy-movers.jpeg",
+          "localPublicPath": "/assets/images/locations/movers-in-white-city/residential-movers-white-city-galaxy-movers.jpeg",
+          "alt": "Residential Movers White City",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "Our Moving Fleet & Operations Our Recent Work in White City 8 photos ← → ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ Click any image to view it full screen × ← →"
+    }
+  ],
+  "mainHtml": "<!-- Hero Section -->\n    <section class=\"hero\">\n        <div class=\"hero-top-border\"></div>\n        <div class=\"container\">\n            <div class=\"hero-content\">\n                <div class=\"hero-text-area\">\n                    <span class=\"hero-subtitle\">Movers in White City</span>\n                    <h1>\n                        Galaxy Movers White City\n                        <span class=\"highlight-text\">Let Us Make Your Move Easy</span>\n                    </h1>\n                    <div class=\"hero-footer-text\">Searching for the best movers in White City? Professional moving services tailored for your peace of mind.</div>\n                </div>\n                <div class=\"hero-right-graphic\">\n                    <div class=\"hero-right-letter\">M</div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Detailed Overview Section -->\n    <section class=\"section-padding\">\n        <div class=\"container\">\n            <div class=\"intro-grid\">\n                <div>\n                    <span style=\"font-family: 'DM Sans', sans-serif; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--primary); display: block; margin-bottom: 0.5rem;\">Galaxy Movers White City</span>\n                    <h2 style=\"font-size: 2.8rem; margin-top: 0.5rem;\">Searching For The Best Movers In White City? Let Us Make Your Move Easy</h2>\n                    <p style=\"color: var(--muted); font-size: 1.05rem; margin-bottom: 1.5rem;\">Having the best movers in White City is no less than a real blessing when it comes to easing your moving process by thoroughly eliminating common moving challenges. The experienced movers of Galaxy Movers Regina have got you covered and even aim to make your move a stress-free one, so that you can settle in your new place without any hassle.</p>\n                    <p style=\"color: var(--muted); font-size: 1.05rem; margin-bottom: 1.5rem;\">Our best movers in White City have precise and intellectual knowledge regarding thoroughly using the high-quality packaging materials, specifically designed for packing your fragile or delicate items. With the use of bubble or plastic wrap, we make sure that your delicate items remain protected from the sharp corners of a moving truck when it is in motion.</p>\n                </div>\n                <!-- Professional Movers Team Image Card -->\n                <div style=\"position: relative; border-radius: 12px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.3); border: 1px solid var(--border); background-color: #000; height: 360px; display: flex; align-items: center; justify-content: center;\">\n                    <img src=\"/assets/images/locations/close-up-courier-delivering-pack-1024x683.jpg\" alt=\"Professional Delivery and Packaging\" style=\"width: 100%; height: 100%; object-fit: contain;\">\n                    <div style=\"position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0) 100%); padding: 1.5rem; color: #fff; pointer-events: none;\">\n                        <span style=\"font-size: 0.85rem; color: #E05350; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; display: block; margin-bottom: 0.2rem; font-family: 'DM Sans', sans-serif;\">Trusted Local Experts</span>\n                        <h4 style=\"color: #fff; margin: 0; font-size: 1.25rem; font-family: 'Cormorant Garamond', serif;\">Dedicated Crew &amp; Fully Equipped Fleet</h4>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- House Moving Section -->\n    <section class=\"section-padding\" style=\"background-color: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);\" id=\"services\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>House Moving: Your Dream Home Is Waiting! Let's Get Your Belongings There</h2>\n                <p>Our experienced house movers in White City have sufficient knowledge regarding handling your home belongings, such as cupboards, kitchen essentials and bedroom items with safety, thus providing you with a hassle-free house move.</p>\n            </div>\n\n            <p style=\"color: var(--muted); font-size: 1.05rem; margin-bottom: 1.5rem; max-width: 900px;\">Why hurt your back by lifting heavy appliances such as washing machines and refrigerators? Our professional movers are trained in handling it by thoroughly disconnecting all the connections and draining the washing machines before moving them safely.</p>\n\n            <ul class=\"check-list\">\n                <li><span>✓</span> Safe Appliance Handling &amp; Draining</li>\n                <li><span>✓</span> Artwork &amp; Antiques Protection</li>\n                <li><span>✓</span> Specialized Piano Padding &amp; Moving</li>\n            </ul>\n\n            <!-- Text-only Feature Grid -->\n            <div class=\"dynamic-grid\" style=\"margin-top: 3rem;\">\n                <div class=\"feature-card\">\n                    <div>\n                        <h3>Safe Appliance Handling &amp; Draining</h3>\n                        <p>Professional disconnection and careful transport of heavy appliances like washing machines and refrigerators.</p>\n                    </div>\n                </div>\n\n                <div class=\"feature-card\">\n                    <div>\n                        <h3>Artwork &amp; Antiques Protection</h3>\n                        <p>Special care including \"X\" tape protection and acid-free tissue paper wrapping for delicate pieces.</p>\n                    </div>\n                </div>\n\n                <div class=\"feature-card\">\n                    <div>\n                        <h3>Specialized Piano Padding &amp; Moving</h3>\n                        <p>Multi-layered padding and precise handling to ensure complete safety and protection for your piano.</p>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Commercial Move Section -->\n    <section class=\"section-padding\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Commercial Movers In White City</h2>\n                <p>You Drive The Deals, We’ll Handle The Desks. Our commercial movers want you to focus on locking new deals while we lift your heavy office furniture.</p>\n            </div>\n\n            <div class=\"split-row\">\n                <div class=\"split-box\">\n                    <h3>Office Relocation &amp; IT Equipment</h3>\n                    <p>Be it large conference tables or office desks, we ease your office relocation. We thoroughly handle your computer and IT equipment with precise care so you can settle in without any hassle.</p>\n                </div>\n                <div class=\"split-box\">\n                    <h3>Corporate Asset Protection</h3>\n                    <p>Narrow staircases or doorways can't stop us—we disassemble furniture when needed. Backed by Galaxy Movers Regina, we protect assets from sharp edges and dents using proper equipment.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Cross-Country Relocation & Storage Section -->\n    <section class=\"section-padding\" style=\"background-color: var(--surface); border-top: 1px solid var(--border);\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Long Distance Moving &amp; Safe Storage Units</h2>\n                <p>Make your cross-country relocation simple with our professional long-haul moving services and secure storage solutions.</p>\n            </div>\n\n            <div class=\"split-row\">\n                <div class=\"split-box\">\n                    <h3>Cross-Country Relocation</h3>\n                    <p>Ready for a long haul? Thousands of customers trust our professional movers. We pack belongings with high-quality materials like plastic wrap and corrugated boxes to ensure safe long-distance transit.</p>\n                </div>\n                <div class=\"split-box\">\n                    <h3>Safe Storage Solutions</h3>\n                    <p>Move-in plan delayed? We provide climate-controlled and high-quality storage units to protect your items from extreme temperatures, excessive humidity, and pest attacks.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Frequently Asked Questions -->\n    <section class=\"section-padding\" style=\"border-top: 1px solid var(--border);\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Frequently Asked Questions</h2>\n                <p>Clear answers to common questions regarding our moving protocols and policies.</p>\n            </div>\n\n            <div class=\"faq-grid\">\n                <div class=\"faq-card\">\n                    <h3>What is included in your manpower services?</h3>\n                    <p>In our manpower services, we make sure to provide you with strong labour support for packing, loading and unloading your belongings precisely without any damage.</p>\n                </div>\n                <div class=\"faq-card\">\n                    <h3>Will you charge extra for moving pianos and antiques?</h3>\n                    <p>Yes, we charge extra for moving pianos and antiques as such items require specialised handling and proper protection.</p>\n                </div>\n                <div class=\"faq-card\">\n                    <h3>Can I also sit in the moving truck?</h3>\n                    <p>No, you cannot sit in the moving truck due to some legal or safety reasons.</p>\n                </div>\n                <div class=\"faq-card\">\n                    <h3>Do you also help with moving plants?</h3>\n                    <p>Yes, we can also move your home plant to your new place, but make sure to inform us beforehand about the plant inventory so that we can come with full preparation.</p>\n                </div>\n            </div>\n\n            <!-- CTA Banner -->\n            <div class=\"cta-banner\" id=\"contact\">\n                <div>\n                    <h2>Ready to Move in White City?</h2>\n                    <p>Contact Galaxy Movers White City today for a seamless relocation experience!</p>\n                </div>\n                <a href=\"/contact-us/\" style=\"display: inline-flex; align-items: center; justify-content: center; padding: 0.85rem 1.8rem; border-radius: 6px; font-size: 0.95rem; font-weight: 600; font-family: 'DM Sans', sans-serif; text-decoration: none; transition: all 0.25s ease; background: transparent; color: #FFFFFF; border: 1px solid rgba(255, 255, 255, 0.2);\">Contact Us</a>\n            </div>\n        </div>\n    </section>\n\n    <!-- Dynamic Location Carousel -->\n    <section class=\"service-gallery\" style=\"padding-top: 40px; margin-top: 0px; padding-bottom: 60px;\">\n        <div class=\"site-container\">\n            <div class=\"service-gallery__heading\" style=\"margin-top: 0; text-align: center; margin-bottom: 24px;\">\n                <p class=\"eyebrow\" style=\"margin-bottom: 8px;\">Our Moving Fleet &amp; Operations</p>\n                <h2>Our Recent Work in White City</h2>\n            </div>\n                <div class=\"media-gallery\" data-gallery=\"\">\n        <div class=\"media-gallery__toolbar\">\n            <span class=\"media-gallery__count\">8 photos</span>\n            <div class=\"media-gallery__controls\">\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-prev=\"\" aria-label=\"Previous gallery image\" disabled=\"\">←</button>\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-next=\"\" aria-label=\"Next gallery image\">→</button>\n            </div>\n        </div>\n\n        <div class=\"media-gallery__viewport\">\n            <div class=\"media-gallery__track\" data-gallery-track=\"\">\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"0\" data-gallery-src=\"/assets/images/locations/movers-in-white-city/commercial-movers-white-city-galaxy-movers.jpeg\" data-gallery-alt=\"Commercial Movers White City\" aria-label=\"Open Commercial Movers White City\">\n                        <img src=\"/assets/images/locations/movers-in-white-city/commercial-movers-white-city-galaxy-movers.jpeg\" alt=\"Commercial Movers White City\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"1\" data-gallery-src=\"/assets/images/locations/movers-in-white-city/local-movers-white-city-galaxy-movers.jpeg\" data-gallery-alt=\"Local Movers White City\" aria-label=\"Open Local Movers White City\">\n                        <img src=\"/assets/images/locations/movers-in-white-city/local-movers-white-city-galaxy-movers.jpeg\" alt=\"Local Movers White City\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"2\" data-gallery-src=\"/assets/images/locations/movers-in-white-city/long-distance-moving-and-packing-white-city-galaxy-movers.jpeg\" data-gallery-alt=\"Long Distance Moving And Packing White City\" aria-label=\"Open Long Distance Moving And Packing White City\">\n                        <img src=\"/assets/images/locations/movers-in-white-city/long-distance-moving-and-packing-white-city-galaxy-movers.jpeg\" alt=\"Long Distance Moving And Packing White City\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"3\" data-gallery-src=\"/assets/images/locations/movers-in-white-city/movers-in-white-city-galaxy-movers.jpeg\" data-gallery-alt=\"Movers In White City\" aria-label=\"Open Movers In White City\">\n                        <img src=\"/assets/images/locations/movers-in-white-city/movers-in-white-city-galaxy-movers.jpeg\" alt=\"Movers In White City\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"4\" data-gallery-src=\"/assets/images/locations/movers-in-white-city/moving-company-white-city-galaxy-movers.jpeg\" data-gallery-alt=\"Moving Company White City\" aria-label=\"Open Moving Company White City\">\n                        <img src=\"/assets/images/locations/movers-in-white-city/moving-company-white-city-galaxy-movers.jpeg\" alt=\"Moving Company White City\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"5\" data-gallery-src=\"/assets/images/locations/movers-in-white-city/packing-and-moving-services-weyburn-galaxy-movers.jpeg\" data-gallery-alt=\"Packing And Moving Services Weyburn\" aria-label=\"Open Packing And Moving Services Weyburn\">\n                        <img src=\"/assets/images/locations/movers-in-white-city/packing-and-moving-services-weyburn-galaxy-movers.jpeg\" alt=\"Packing And Moving Services Weyburn\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"6\" data-gallery-src=\"/assets/images/locations/movers-in-white-city/packing-and-moving-services-white-city-galaxy-movers.jpeg\" data-gallery-alt=\"Packing And Moving Services White City\" aria-label=\"Open Packing And Moving Services White City\">\n                        <img src=\"/assets/images/locations/movers-in-white-city/packing-and-moving-services-white-city-galaxy-movers.jpeg\" alt=\"Packing And Moving Services White City\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"7\" data-gallery-src=\"/assets/images/locations/movers-in-white-city/residential-movers-white-city-galaxy-movers.jpeg\" data-gallery-alt=\"Residential Movers White City\" aria-label=\"Open Residential Movers White City\">\n                        <img src=\"/assets/images/locations/movers-in-white-city/residential-movers-white-city-galaxy-movers.jpeg\" alt=\"Residential Movers White City\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                            </div>\n        </div>\n\n        <div class=\"media-gallery__hint\">Click any image to view it full screen</div>\n\n        <div class=\"media-lightbox\" data-gallery-lightbox=\"\" hidden=\"\">\n            <div class=\"media-lightbox__backdrop\" data-gallery-close=\"\"></div>\n            <div class=\"media-lightbox__dialog\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Commercial moving image viewer\">\n                <button class=\"media-lightbox__close\" type=\"button\" data-gallery-close=\"\" aria-label=\"Close image viewer\">×</button>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--prev\" type=\"button\" data-gallery-lightbox-prev=\"\" aria-label=\"Previous image\">←</button>\n                <figure class=\"media-lightbox__figure\">\n                    <img data-gallery-lightbox-image=\"\" src=\"\" alt=\"\">\n                    <figcaption data-gallery-lightbox-caption=\"\"></figcaption>\n                </figure>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--next\" type=\"button\" data-gallery-lightbox-next=\"\" aria-label=\"Next image\">→</button>\n            </div>\n        </div>\n    </div>\n        </div>\n    </section>"
+}

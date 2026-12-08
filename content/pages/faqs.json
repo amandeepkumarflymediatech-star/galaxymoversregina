@@ -1,0 +1,389 @@
+{
+  "url": "https://galaxymoversregina.ca/faqs/",
+  "requestedUrl": "https://galaxymoversregina.ca/faqs/",
+  "route": "/faqs",
+  "slug": "faqs",
+  "pageType": "core",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/faqs/index.html",
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://galaxymoversregina.ca/faqs/",
+    "lastmod": "2026-10-28",
+    "changefreq": "monthly",
+    "priority": "0.7"
+  },
+  "seo": {
+    "title": "FAQ's | Moving Made Easy - Galaxy Movers",
+    "metaDescription": "Get all your questions answered about us. From booking to pricing and services, find everything you need to plan your hassle-free move with confidence.",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/faqs/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "FAQ's | Moving Made Easy - Galaxy Movers",
+      "og:description": "Get all your questions answered about us. From booking to pricing and services, find everything you need to plan your hassle-free move with confidence.",
+      "og:url": "https://galaxymoversregina.ca/faqs/",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Get all your questions answered about us. From booking to pricing and services, find everything you need to plan your hassle-free move with confidence."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "FAQ's | Moving Made Easy - Galaxy Movers"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Get all your questions answered about us. From booking to pricing and services, find everything you need to plan your hassle-free move with confidence."
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/faqs/"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "Frequently Asked Questions"
+    ],
+    "h2": [
+      "We’re here to make moving easier.",
+      "Let’s make your next move easier."
+    ],
+    "h3": [
+      "01 What exactly do we do? +",
+      "02 What equipment and resources do you use? +",
+      "03 When is the best time to move? +",
+      "04 What packing materials do you use? +",
+      "05 Do you only work with movers? +",
+      "06 What are the different types of packing? +",
+      "07 Can you keep my items secure outside my house? +",
+      "08 When should I begin contacting you? +",
+      "09 How will the moving process start? +",
+      "10 How do I pack my appliances for moving? +"
+    ],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 356,
+  "faqs": [],
+  "forms": [],
+  "media": [],
+  "links": {
+    "internal": [
+      "/contact-us/"
+    ],
+    "external": [],
+    "tel": [
+      "tel:3064500708"
+    ],
+    "mailto": []
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "faq-hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Frequently Asked Questions"
+        }
+      ],
+      "paragraphs": [
+        "Helpful answers",
+        "Everything you need to know about working with Galaxy Movers Regina for your next move."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Helpful answers Frequently Asked Questions Everything you need to know about working with Galaxy Movers Regina for your next move. ?"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "faq-content",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "We’re here to make moving easier."
+        },
+        {
+          "level": "h3",
+          "text": "01 What exactly do we do? +"
+        },
+        {
+          "level": "h3",
+          "text": "02 What equipment and resources do you use? +"
+        },
+        {
+          "level": "h3",
+          "text": "03 When is the best time to move? +"
+        },
+        {
+          "level": "h3",
+          "text": "04 What packing materials do you use? +"
+        },
+        {
+          "level": "h3",
+          "text": "05 Do you only work with movers? +"
+        },
+        {
+          "level": "h3",
+          "text": "06 What are the different types of packing? +"
+        },
+        {
+          "level": "h3",
+          "text": "07 Can you keep my items secure outside my house? +"
+        },
+        {
+          "level": "h3",
+          "text": "08 When should I begin contacting you? +"
+        },
+        {
+          "level": "h3",
+          "text": "09 How will the moving process start? +"
+        },
+        {
+          "level": "h3",
+          "text": "10 How do I pack my appliances for moving? +"
+        }
+      ],
+      "paragraphs": [
+        "Move with confidence",
+        "Explore our answers to common questions about our process, packing support, equipment and storage options.",
+        "Galaxy Movers Regina. assists you with end-to-end relocation services. From residential to commercial, we work with all.",
+        "We are committed to using high-quality tools and premium packing materials for the safety of your belongings during the move.",
+        "The best time for relocation, be it office or house, depends on your location. Our expert movers can assist you in choosing the best time.",
+        "To ensure utmost safety, we use various packing materials, cushioning, boxes, bubble wraps, safety straps, etc.",
+        "In addition to skilled movers, we also work with packers and seasoned drivers who can assist with the best routes.",
+        "The different types of packing involve full-service packing, fragile-only packing, as well as customized services.",
+        "At Galaxy Movers Regina, we offer you temporary storage solutions nearby to protect your belongings at an affordable rate.",
+        "The sooner the better. At Galaxy Movers Regina, we are always ready to assist you and start the process as soon as you contact us.",
+        "Once you contact us, the moving process starts with a thorough assessment and evaluation of your belongings.",
+        "With us, you don’t have to do a thing. Our movers will pack all your belongings, offering utmost care, in addition to moving."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Move with confidence We’re here to make moving easier. Explore our answers to common questions about our process, packing support, equipment and storage options. Still have questions? Talk to our team ↗ 01 What exactly do we do? + Galaxy Movers Regina. assists you with end-to-end relocation services. From residential to commercial, we work with all. 02 What equipment and resources do you use? + We are committed to using high-quality tools and premium packing materials for the safety of your belongings during the move. 03 When is the best time to move? + The best time for relocation, be it office or house, depends on your location. Our expert movers can assist you in choosing the best time. 04 What packing materials do you use? + To ensure utmost safety, we use various packing materials, cushioning, boxes, bubble wraps, safety straps, etc. 05 Do you only work with movers? + In addition to skilled movers, we also work with packers and seasoned drivers who can assist with the best routes. 06 What are the different types of packing? + The different types of packing involve full-service packing, fragile-only packing, as well as customized services. 07 Can you keep my items secure outside my house? + At Galaxy Movers Regina, we offer you temporary storage solutions nearby to protect your belongings at an affordable rate. 08 When should I begin contacting you? + The sooner the better. At Galaxy Movers Regina, we are always ready to assist you and start the process as soon as you contact us. 09 How will the moving process start? + Once you contact us, the moving process starts with a thorough assessment and evaluation of your belongings. 10 How do I pack my appliances for moving? + With us, you don’t have to do a thing. Our movers will pack all your belongings, offering utmost care, in addition to moving."
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": null,
+      "className": "faq-cta",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Let’s make your next move easier."
+        }
+      ],
+      "paragraphs": [
+        "Ready when you are"
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Ready when you are Let’s make your next move easier. Get a Free Quote ↗ Call 306 450 0708"
+    }
+  ],
+  "mainHtml": "<section class=\"faq-hero\">\n            <div class=\"site-container faq-hero__inner\">\n                <div class=\"faq-hero__content\">\n                    <p class=\"faq-eyebrow\">Helpful answers</p>\n                    <h1>Frequently Asked <span>Questions</span></h1>\n                    <p>Everything you need to know about working with Galaxy Movers Regina for your next move.</p>\n                </div>\n                <div class=\"faq-hero__mark\" aria-hidden=\"true\">\n                    <span>?</span>\n                </div>\n            </div>\n        </section>\n\n        <section class=\"faq-content\">\n            <div class=\"site-container faq-content__inner\">\n                <div class=\"faq-intro\">\n                    <p class=\"faq-eyebrow\">Move with confidence</p>\n                    <h2>We’re here to make moving easier.</h2>\n                    <p>Explore our answers to common questions about our process, packing support, equipment and storage options.</p>\n                    <a class=\"faq-contact-link\" href=\"/contact-us/\">Still have questions? Talk to our team <span aria-hidden=\"true\">↗</span></a>\n                </div>\n\n                <div class=\"faq-page-list\" data-faq-list=\"\">\n                                            <article class=\"faq-page-item is-open\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"true\" aria-controls=\"faq-page-answer-0\" data-faq-toggle=\"\">\n                                    <span class=\"faq-page-item__number\">01</span>\n                                    <span class=\"faq-page-item__question\">What exactly do we do?</span>\n                                    <span class=\"faq-page-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-page-item__answer\" id=\"faq-page-answer-0\">\n                                <p>Galaxy Movers Regina. assists you with end-to-end relocation services. From residential to commercial, we work with all.</p>\n                            </div>\n                        </article>\n                                            <article class=\"faq-page-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-page-answer-1\" data-faq-toggle=\"\">\n                                    <span class=\"faq-page-item__number\">02</span>\n                                    <span class=\"faq-page-item__question\">What equipment and resources do you use?</span>\n                                    <span class=\"faq-page-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-page-item__answer\" id=\"faq-page-answer-1\" hidden=\"\">\n                                <p>We are committed to using high-quality tools and premium packing materials for the safety of your belongings during the move.</p>\n                            </div>\n                        </article>\n                                            <article class=\"faq-page-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-page-answer-2\" data-faq-toggle=\"\">\n                                    <span class=\"faq-page-item__number\">03</span>\n                                    <span class=\"faq-page-item__question\">When is the best time to move?</span>\n                                    <span class=\"faq-page-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-page-item__answer\" id=\"faq-page-answer-2\" hidden=\"\">\n                                <p>The best time for relocation, be it office or house, depends on your location. Our expert movers can assist you in choosing the best time.</p>\n                            </div>\n                        </article>\n                                            <article class=\"faq-page-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-page-answer-3\" data-faq-toggle=\"\">\n                                    <span class=\"faq-page-item__number\">04</span>\n                                    <span class=\"faq-page-item__question\">What packing materials do you use?</span>\n                                    <span class=\"faq-page-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-page-item__answer\" id=\"faq-page-answer-3\" hidden=\"\">\n                                <p>To ensure utmost safety, we use various packing materials, cushioning, boxes, bubble wraps, safety straps, etc.</p>\n                            </div>\n                        </article>\n                                            <article class=\"faq-page-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-page-answer-4\" data-faq-toggle=\"\">\n                                    <span class=\"faq-page-item__number\">05</span>\n                                    <span class=\"faq-page-item__question\">Do you only work with movers?</span>\n                                    <span class=\"faq-page-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-page-item__answer\" id=\"faq-page-answer-4\" hidden=\"\">\n                                <p>In addition to skilled movers, we also work with packers and seasoned drivers who can assist with the best routes.</p>\n                            </div>\n                        </article>\n                                            <article class=\"faq-page-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-page-answer-5\" data-faq-toggle=\"\">\n                                    <span class=\"faq-page-item__number\">06</span>\n                                    <span class=\"faq-page-item__question\">What are the different types of packing?</span>\n                                    <span class=\"faq-page-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-page-item__answer\" id=\"faq-page-answer-5\" hidden=\"\">\n                                <p>The different types of packing involve full-service packing, fragile-only packing, as well as customized services.</p>\n                            </div>\n                        </article>\n                                            <article class=\"faq-page-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-page-answer-6\" data-faq-toggle=\"\">\n                                    <span class=\"faq-page-item__number\">07</span>\n                                    <span class=\"faq-page-item__question\">Can you keep my items secure outside my house?</span>\n                                    <span class=\"faq-page-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-page-item__answer\" id=\"faq-page-answer-6\" hidden=\"\">\n                                <p>At Galaxy Movers Regina, we offer you temporary storage solutions nearby to protect your belongings at an affordable rate.</p>\n                            </div>\n                        </article>\n                                            <article class=\"faq-page-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-page-answer-7\" data-faq-toggle=\"\">\n                                    <span class=\"faq-page-item__number\">08</span>\n                                    <span class=\"faq-page-item__question\">When should I begin contacting you?</span>\n                                    <span class=\"faq-page-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-page-item__answer\" id=\"faq-page-answer-7\" hidden=\"\">\n                                <p>The sooner the better. At Galaxy Movers Regina, we are always ready to assist you and start the process as soon as you contact us.</p>\n                            </div>\n                        </article>\n                                            <article class=\"faq-page-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-page-answer-8\" data-faq-toggle=\"\">\n                                    <span class=\"faq-page-item__number\">09</span>\n                                    <span class=\"faq-page-item__question\">How will the moving process start?</span>\n                                    <span class=\"faq-page-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-page-item__answer\" id=\"faq-page-answer-8\" hidden=\"\">\n                                <p>Once you contact us, the moving process starts with a thorough assessment and evaluation of your belongings.</p>\n                            </div>\n                        </article>\n                                            <article class=\"faq-page-item\">\n                            <h3>\n                                <button type=\"button\" aria-expanded=\"false\" aria-controls=\"faq-page-answer-9\" data-faq-toggle=\"\">\n                                    <span class=\"faq-page-item__number\">10</span>\n                                    <span class=\"faq-page-item__question\">How do I pack my appliances for moving?</span>\n                                    <span class=\"faq-page-item__icon\" aria-hidden=\"true\">+</span>\n                                </button>\n                            </h3>\n                            <div class=\"faq-page-item__answer\" id=\"faq-page-answer-9\" hidden=\"\">\n                                <p>With us, you don’t have to do a thing. Our movers will pack all your belongings, offering utmost care, in addition to moving.</p>\n                            </div>\n                        </article>\n                                    </div>\n            </div>\n        </section>\n\n        <section class=\"faq-cta\">\n            <div class=\"site-container faq-cta__inner\">\n                <div>\n                    <p class=\"faq-eyebrow faq-eyebrow--light\">Ready when you are</p>\n                    <h2>Let’s make your next move easier.</h2>\n                </div>\n                <div class=\"faq-cta__actions\">\n                    <a class=\"faq-button faq-button--light\" href=\"/contact-us/\">Get a Free Quote <span aria-hidden=\"true\">↗</span></a>\n                    <a class=\"faq-button faq-button--outline\" href=\"tel:3064500708\">Call 306 450 0708</a>\n                </div>\n            </div>\n        </section>"
+}

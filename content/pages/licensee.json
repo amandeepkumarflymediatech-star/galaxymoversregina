@@ -1,0 +1,348 @@
+{
+  "url": "https://galaxymoversregina.ca/licensee/",
+  "requestedUrl": "https://galaxymoversregina.ca/licensee/",
+  "route": "/licensee",
+  "slug": "licensee",
+  "pageType": "core",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/licensee/index.html",
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://galaxymoversregina.ca/licensee/",
+    "lastmod": "2026-10-28",
+    "changefreq": "monthly",
+    "priority": "0.6"
+  },
+  "seo": {
+    "title": "License - Galaxy Movers",
+    "metaDescription": "Galaxy Movers Regina is a trusted licensed moving company providing reliable home, office, and long-distance moving services.",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/licensee/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "License - Galaxy Movers",
+      "og:description": "Galaxy Movers Regina is a trusted licensed moving company providing reliable home, office, and long-distance moving services.",
+      "og:url": "https://galaxymoversregina.ca/licensee/",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina is a trusted licensed moving company providing reliable home, office, and long-distance moving services."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "License - Galaxy Movers"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina is a trusted licensed moving company providing reliable home, office, and long-distance moving services."
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/licensee/"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "Become a Licensee"
+    ],
+    "h2": [
+      "Grow with Galaxy Movers Regina.",
+      "What we look for in our licensee",
+      "Let’s build something strong together."
+    ],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 206,
+  "faqs": [],
+  "forms": [],
+  "media": [],
+  "links": {
+    "internal": [
+      "/contact-us/"
+    ],
+    "external": [],
+    "tel": [],
+    "mailto": [
+      "mailto:info@galaxymoversregina.ca"
+    ]
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "faq-hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Become a Licensee"
+        }
+      ],
+      "paragraphs": [
+        "Join our community",
+        "Build a rewarding future with Galaxy Movers Regina."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Join our community Become a Licensee Build a rewarding future with Galaxy Movers Regina. L"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "editorial-content",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Grow with Galaxy Movers Regina."
+        },
+        {
+          "level": "h2",
+          "text": "What we look for in our licensee"
+        }
+      ],
+      "paragraphs": [
+        "Licensee",
+        "Join a supportive team and help build a community where everyone can thrive.",
+        "If you join Galaxy Movers Regina as a licensee, you would be having a great working atmosphere as well as competitive compensation. Some of the key aspects that we look into our licensee are as follows:",
+        "Connect with us in building up a good community where everyone is enabled to thrive while contributing towards their shared goals. Thus, we come up with inclusive and supportive community through which everyone can be moved towards the path of the success.",
+        "Lastly, it is recommended that you connect with us at info@galaxymoversregina.ca if you are looking to become a licensee for our organization."
+      ],
+      "lists": [
+        {
+          "type": "ul",
+          "items": [
+            "Maintain an attitude that is positive",
+            "Be flexible in terms of working hours",
+            "Coordinate and work well alongside other team members",
+            "Should have passion to learn new things",
+            "Report any kind of deficiencies as well as do proper judgment",
+            "Should be eligible to work in Canada and USA"
+          ]
+        }
+      ],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Licensee Grow with Galaxy Movers Regina. Join a supportive team and help build a community where everyone can thrive. Connect with us ↗ If you join Galaxy Movers Regina as a licensee, you would be having a great working atmosphere as well as competitive compensation. Some of the key aspects that we look into our licensee are as follows: What we look for in our licensee Maintain an attitude that is positive Be flexible in terms of working hours Coordinate and work well alongside other team members Should have passion to learn new things Report any kind of deficiencies as well as do proper judgment Should be eligible to work in Canada and USA Connect with us in building up a good community where everyone is enabled to thrive while contributing towards their shared goals. Thus, we come up with inclusive and supportive community through which everyone can be moved towards the path of the success. Lastly, it is recommended that you connect with us at info@galaxymoversregina.ca if you are looking to become a licensee for our organization."
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": null,
+      "className": "faq-cta",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Let’s build something strong together."
+        }
+      ],
+      "paragraphs": [
+        "Start a conversation"
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Start a conversation Let’s build something strong together. Email us ↗ Contact Us"
+    }
+  ],
+  "mainHtml": "<section class=\"faq-hero\">\n            <div class=\"site-container faq-hero__inner\">\n                <div class=\"faq-hero__content\">\n                    <p class=\"faq-eyebrow\">Join our community</p>\n                    <h1>Become a <span>Licensee</span></h1>\n                    <p>Build a rewarding future with Galaxy Movers Regina.</p>\n                </div>\n                <div class=\"faq-hero__mark\" aria-hidden=\"true\"><span>L</span></div>\n            </div>\n        </section>\n\n        <section class=\"editorial-content\">\n            <div class=\"site-container editorial-content__grid\">\n                <aside class=\"editorial-intro\">\n                    <p class=\"faq-eyebrow\">Licensee</p>\n                    <h2>Grow with Galaxy Movers Regina.</h2>\n                    <p>Join a supportive team and help build a community where everyone can thrive.</p>\n                    <a class=\"faq-contact-link\" href=\"mailto:info@galaxymoversregina.ca\">Connect with us <span aria-hidden=\"true\">↗</span></a>\n                </aside>\n\n                <article class=\"editorial-article\">\n                    <p class=\"editorial-lead\">If you join Galaxy Movers Regina as a licensee, you would be having a great working atmosphere as well as competitive compensation. Some of the key aspects that we look into our licensee are as follows:</p>\n\n                    <div class=\"editorial-section\">\n                        <h2>What we look for in our licensee</h2>\n                        <ul class=\"editorial-checklist\">\n                                                            <li>Maintain an attitude that is positive</li>\n                                                            <li>Be flexible in terms of working hours</li>\n                                                            <li>Coordinate and work well alongside other team members</li>\n                                                            <li>Should have passion to learn new things</li>\n                                                            <li>Report any kind of deficiencies as well as do proper judgment</li>\n                                                            <li>Should be eligible to work in Canada and USA</li>\n                                                    </ul>\n                    </div>\n\n                    <div class=\"editorial-callout\">\n                        <p>Connect with us in building up a good community where everyone is enabled to thrive while contributing towards their shared goals. Thus, we come up with inclusive and supportive community through which everyone can be moved towards the path of the success.</p>\n                        <p>Lastly, it is recommended that you connect with us at <a href=\"mailto:info@galaxymoversregina.ca\">info@galaxymoversregina.ca</a> if you are looking to become a licensee for our organization.</p>\n                    </div>\n                </article>\n            </div>\n        </section>\n\n        <section class=\"faq-cta\">\n            <div class=\"site-container faq-cta__inner\">\n                <div>\n                    <p class=\"faq-eyebrow faq-eyebrow--light\">Start a conversation</p>\n                    <h2>Let’s build something strong together.</h2>\n                </div>\n                <div class=\"faq-cta__actions\">\n                    <a class=\"faq-button faq-button--light\" href=\"mailto:info@galaxymoversregina.ca\">Email us <span aria-hidden=\"true\">↗</span></a>\n                    <a class=\"faq-button faq-button--outline\" href=\"/contact-us/\">Contact Us</a>\n                </div>\n            </div>\n        </section>"
+}

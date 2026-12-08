@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Private and Administrative Endpoints
+Disallow: /admin/
+Disallow: /api/
+Disallow: /ajax/
+Disallow: /config/
+Disallow: /includes/
+
+# Public Content
+Allow: /blog/
+Allow: /sitemap.xml
+Allow: /robots.txt
+Allow: /llms.txt
+
+Sitemap: https://galaxymoversregina.ca/sitemap.xml
+

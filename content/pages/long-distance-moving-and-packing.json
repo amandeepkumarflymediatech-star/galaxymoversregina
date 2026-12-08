@@ -1,0 +1,1068 @@
+{
+  "url": "https://galaxymoversregina.ca/long-distance-moving-and-packing/",
+  "requestedUrl": "https://galaxymoversregina.ca/long-distance-moving-and-packing/",
+  "route": "/long-distance-moving-and-packing",
+  "slug": "long-distance-moving-and-packing",
+  "pageType": "service",
+  "status": 200,
+  "redirected": false,
+  "rawHtmlPath": "raw-html/long-distance-moving-and-packing/index.html",
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://galaxymoversregina.ca/long-distance-moving-and-packing/",
+    "lastmod": "2026-11-16",
+    "changefreq": "weekly",
+    "priority": "0.85"
+  },
+  "seo": {
+    "title": "Local Long Distance Movers & Moving Company Regina, SK",
+    "metaDescription": "Galaxy Movers is your trusted local interstate moving company for safe, affordable, and stress-free relocations in Regina, Saskatchewan to across Canada.",
+    "robots": "index, follow",
+    "canonical": "https://galaxymoversregina.ca/long-distance-moving-and-packing/",
+    "favicon": "/assets/images/common/galaxy-movers-regina-logo.png",
+    "openGraph": {
+      "og:type": "website",
+      "og:site_name": "Galaxy Movers Regina",
+      "og:title": "Local Long Distance Movers & Moving Company Regina, SK",
+      "og:description": "Galaxy Movers is your trusted local interstate moving company for safe, affordable, and stress-free relocations in Regina, Saskatchewan to across Canada.",
+      "og:url": "https://galaxymoversregina.ca/long-distance-moving-and-packing/",
+      "og:image": "https://galaxymoversregina.ca/assets/images/social-share.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Galaxy Movers Regina",
+      "twitter:description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "twitter:image": "https://galaxymoversregina.ca/assets/images/social-share.png"
+    },
+    "headMetaTags": [
+      {
+        "name": null,
+        "property": null,
+        "httpEquiv": null,
+        "charset": "utf-8",
+        "content": null
+      },
+      {
+        "name": "viewport",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "width=device-width, initial-scale=1"
+      },
+      {
+        "name": "description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers is your trusted local interstate moving company for safe, affordable, and stress-free relocations in Regina, Saskatchewan to across Canada."
+      },
+      {
+        "name": "robots",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "index, follow"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Local Long Distance Movers & Moving Company Regina, SK"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers is your trusted local interstate moving company for safe, affordable, and stress-free relocations in Regina, Saskatchewan to across Canada."
+      },
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      }
+    ],
+    "bodyMetaTags": [
+      {
+        "name": null,
+        "property": "og:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "website"
+      },
+      {
+        "name": null,
+        "property": "og:site_name",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:title",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": null,
+        "property": "og:description",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": null,
+        "property": "og:url",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/long-distance-moving-and-packing/"
+      },
+      {
+        "name": null,
+        "property": "og:image",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      },
+      {
+        "name": null,
+        "property": "og:image:width",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "1200"
+      },
+      {
+        "name": null,
+        "property": "og:image:height",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "630"
+      },
+      {
+        "name": null,
+        "property": "og:image:type",
+        "httpEquiv": null,
+        "charset": null,
+        "content": "image/jpeg"
+      },
+      {
+        "name": "twitter:card",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "summary_large_image"
+      },
+      {
+        "name": "twitter:title",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina"
+      },
+      {
+        "name": "twitter:description",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan."
+      },
+      {
+        "name": "twitter:image",
+        "property": null,
+        "httpEquiv": null,
+        "charset": null,
+        "content": "https://galaxymoversregina.ca/assets/images/social-share.png"
+      }
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "url": "https://galaxymovers.ca/",
+        "logo": "https://galaxymovers.ca/assets/images/common/galaxy-movers-regina-logo.png",
+        "telephone": "306 450 0708",
+        "email": "galaxymoversregina@outlook.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+          "addressLocality": "Regina",
+          "addressRegion": "SK",
+          "addressCountry": "CA"
+        },
+        "priceRange": "$$"
+      }
+    ],
+    "auditFlags": [
+      "jsonld_uses_old_domain_galaxymovers_ca"
+    ]
+  },
+  "headings": {
+    "h1": [
+      "Professional Long Distance Moving in Regina"
+    ],
+    "h2": [
+      "Professional Interstate Moving Services",
+      "Why Choose Galaxy Movers Regina?",
+      "You Call, We Pack, You Relax, We Deliver!",
+      "Your Long-Distance Move Made Simpler and Exciting With Us!",
+      "Popular Routes We Frequently Cover from Regina",
+      "Frequently Asked Questions",
+      "Ready to Make Your Move?",
+      "Trust Galaxy Movers Regina, Sk"
+    ],
+    "h3": [
+      "Reliable Long-Distance Solutions Tailored For You",
+      "Years of Experience",
+      "Top-Tier Domain Experts",
+      "Credibility & Reliability",
+      "Insured and high-value protection",
+      "Handled and loaded carefully",
+      "Includes safety concerns",
+      "Allows you to focus on other tasks",
+      "What Does It Look Like When We Are in Action?",
+      "Start with accurate planning!",
+      "Packing your memories!",
+      "Disassembling & packing furniture!",
+      "Name every box!",
+      "Loading into a moving truck!",
+      "Placing & Reassembling the items!",
+      "Within Saskatchewan & Regional Towns",
+      "Interprovincial & Across Canada"
+    ],
+    "h4": [
+      "Collaborative Inventory Assessment",
+      "Secure Packing & Securing",
+      "Affordable Interstate Transit",
+      "Experienced Professional Crew"
+    ],
+    "h5": [],
+    "h6": []
+  },
+  "blogMeta": null,
+  "wordCount": 1372,
+  "faqs": [
+    {
+      "question": "Do your movers cost a lot for a long-distance move or not?",
+      "answer": "Generally, our movers charge on the basis of the specific distance and total weight of the goods, which is provided to you through the exact quotes. Flat-rate pricing for long-distance moving is around $3,000 to $10,000, which can vary according to the distance and specific route."
+    },
+    {
+      "question": "Is it possible to book your movers during the festive season?",
+      "answer": "Yes, you can book our movers during the festive season as well; however, the scheduling depends on how far in advance you book and the availability of the slot."
+    },
+    {
+      "question": "Do you also help in carrying the vehicles during long-distance moves or not?",
+      "answer": "Our long-distance move includes all the office and house belongings; however, there are no specialized services for moving cars or vehicles."
+    },
+    {
+      "question": "Will I get a refund after canceling my long-distance move or not?",
+      "answer": "It entirely depends on the cancellation terms and refund policies written specifically in your moving contract."
+    },
+    {
+      "question": "Does a long-distance move take up to two days?",
+      "answer": "Yes, a long-distance move can last up to two days if it's between two different provinces; however, the exact time depends on the particular distance that needs to be covered."
+    },
+    {
+      "question": "Should I not carry the perishable items during a long-distance move?",
+      "answer": "No, you must not carry perishable items on your long-distance move, as it is totally avoided by the experts."
+    },
+    {
+      "question": "What is generally included in the moving contract for a long-distance move?",
+      "answer": "Generally, different terms and conditions are included in the moving contract, such as a binding and non-binding estimate, along with specific services, pickup date and cancellation and refund policies."
+    }
+  ],
+  "forms": [],
+  "media": [
+    {
+      "src": "/assets/images/services/commercial/image_1790595072626.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595072626.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 1",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595075811.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595075811.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 2",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595082620.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595082620.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 3",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595192821.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595192821.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 4",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595199233.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595199233.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 5",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595209494.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595209494.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 6",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595212939.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595212939.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 7",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595217508.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595217508.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 8",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595220744.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595220744.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 9",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595224618.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595224618.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 10",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595227627.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595227627.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 11",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595235241.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595235241.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 12",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595238365.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595238365.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 13",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595257909.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595257909.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 14",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595262014.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595262014.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 15",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595271378.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595271378.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 16",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595280260.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595280260.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 17",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595288279.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595288279.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 18",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595291977.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595291977.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 19",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595296436.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595296436.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 20",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595333002.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595333002.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 21",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595338665.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595338665.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 22",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595349134.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595349134.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 23",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595352631.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595352631.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 24",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595361342.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595361342.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 25",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595365797.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595365797.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 26",
+      "width": null,
+      "height": null,
+      "className": null
+    },
+    {
+      "src": "/assets/images/services/commercial/image_1790595368950.png",
+      "localPublicPath": "/assets/images/services/commercial/image_1790595368950.png",
+      "alt": "Galaxy Movers Regina commercial moving service photo 27",
+      "width": null,
+      "height": null,
+      "className": null
+    }
+  ],
+  "links": {
+    "internal": [
+      "/get-a-quote/",
+      "/contact-us/"
+    ],
+    "external": [],
+    "tel": [
+      "tel:3064500708"
+    ],
+    "mailto": []
+  },
+  "assets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap",
+      "/assets/css/style.css?v=2.5",
+      "/assets/css/header.css?v=2.5",
+      "/assets/css/footer.css?v=2.5",
+      "/assets/css/home.css?v=2.5",
+      "/assets/css/faq.css?v=2.5",
+      "/assets/css/about.css?v=2.5",
+      "/assets/css/content-pages.css?v=2.5",
+      "/assets/css/service-page.css?v=2.5",
+      "/assets/css/blog-single.css?v=2.5",
+      "/assets/css/contact.css?v=2.5",
+      "/assets/css/responsive.css?v=2.5",
+      "../assets/css/long-distance-moving-and-packing.css",
+      "/assets/css/provided-service-content.css"
+    ],
+    "scripts": [
+      "/assets/js/navigation.js?v=2.3",
+      "/assets/js/main.js?v=2.4",
+      "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
+    ]
+  },
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "hero",
+      "headings": [
+        {
+          "level": "h1",
+          "text": "Professional Long Distance Moving in Regina"
+        }
+      ],
+      "paragraphs": [],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Galaxy Movers Regina Professional Long Distance Moving in Regina"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h3",
+          "text": "Reliable Long-Distance Solutions Tailored For You"
+        },
+        {
+          "level": "h2",
+          "text": "Professional Interstate Moving Services"
+        },
+        {
+          "level": "h4",
+          "text": "Collaborative Inventory Assessment"
+        },
+        {
+          "level": "h4",
+          "text": "Secure Packing & Securing"
+        },
+        {
+          "level": "h4",
+          "text": "Affordable Interstate Transit"
+        },
+        {
+          "level": "h4",
+          "text": "Experienced Professional Crew"
+        }
+      ],
+      "paragraphs": [
+        "While local packing and moving can be straightforward, real challenges arise when dealing with long-distance relocations. Shifting a large inventory to a faraway location requires reliable systems. Galaxy Movers Regina is here to assist, providing complete end-to-end support right from careful packing to expert dismantling.",
+        "Whether you are moving for career advancement or higher education, ensure all your belongings remain secure throughout the entire transit process.",
+        "Our team gets in touch with you directly to list, organize, and categorize every item slated for transport.",
+        "Every item is expertly wrapped and secured using premium materials to prevent any transit damage.",
+        "Enjoy highly reliable long-distance transit options customized to fit your budget perfectly.",
+        "Work with veteran movers who understand the unique logistical demands of cross-state shifting."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Reliable Long-Distance Solutions Tailored For You While local packing and moving can be straightforward, real challenges arise when dealing with long-distance relocations. Shifting a large inventory to a faraway location requires reliable systems. Galaxy Movers Regina is here to assist, providing complete end-to-end support right from careful packing to expert dismantling. Professional Interstate Moving Services Whether you are moving for career advancement or higher education, ensure all your belongings remain secure throughout the entire transit process. ✓ Collaborative Inventory Assessment Our team gets in touch with you directly to list, organize, and categorize every item slated for transport. ✓ Secure Packing & Securing Every item is expertly wrapped and secured using premium materials to prevent any transit damage. ✓ Affordable Interstate Transit Enjoy highly reliable long-distance transit options customized to fit your budget perfectly. ✓ Experienced Professional Crew Work with veteran movers who understand the unique logistical demands of cross-state shifting."
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": null,
+      "className": "section-padding",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Why Choose Galaxy Movers Regina?"
+        },
+        {
+          "level": "h3",
+          "text": "Years of Experience"
+        },
+        {
+          "level": "h3",
+          "text": "Top-Tier Domain Experts"
+        },
+        {
+          "level": "h3",
+          "text": "Credibility & Reliability"
+        }
+      ],
+      "paragraphs": [
+        "Recognized as the premier choice for long-distance relocations, backed by unmatched industry experience and dedication.",
+        "Our extensive track record in the moving sector ensures expert advice and flawless execution for every relocation.",
+        "Our professional team stands out as the best in the industry, handling items of any size or distance with care.",
+        "Our proven dependability makes us the most popular and trusted choice for long-distance movers today."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "Why Choose Galaxy Movers Regina? Recognized as the premier choice for long-distance relocations, backed by unmatched industry experience and dedication. Years of Experience Our extensive track record in the moving sector ensures expert advice and flawless execution for every relocation. Top-Tier Domain Experts Our professional team stands out as the best in the industry, handling items of any size or distance with care. Credibility & Reliability Our proven dependability makes us the most popular and trusted choice for long-distance movers today."
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "id": null,
+      "className": "provided-content-section",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "You Call, We Pack, You Relax, We Deliver!"
+        },
+        {
+          "level": "h2",
+          "text": "Your Long-Distance Move Made Simpler and Exciting With Us!"
+        },
+        {
+          "level": "h3",
+          "text": "Insured and high-value protection"
+        },
+        {
+          "level": "h3",
+          "text": "Handled and loaded carefully"
+        },
+        {
+          "level": "h3",
+          "text": "Includes safety concerns"
+        },
+        {
+          "level": "h3",
+          "text": "Allows you to focus on other tasks"
+        },
+        {
+          "level": "h3",
+          "text": "What Does It Look Like When We Are in Action?"
+        },
+        {
+          "level": "h3",
+          "text": "Start with accurate planning!"
+        },
+        {
+          "level": "h3",
+          "text": "Packing your memories!"
+        },
+        {
+          "level": "h3",
+          "text": "Disassembling & packing furniture!"
+        },
+        {
+          "level": "h3",
+          "text": "Name every box!"
+        },
+        {
+          "level": "h3",
+          "text": "Loading into a moving truck!"
+        },
+        {
+          "level": "h3",
+          "text": "Placing & Reassembling the items!"
+        }
+      ],
+      "paragraphs": [
+        "Planning to move to a different province might lead you to move hither-and-thither while deciding what to pack and leave behind. Are you currently in the same position where you have been lacking the right guidance for packing for your long-distance move? If so, then say hey to the exceptional movers at Galaxy Movers Regina, perfect at navigating the complexities. While you are only scratching your head about what to do and not to do, we, the expert long-distance movers in Regina, will ensure that everything is packed and handled well until it reaches your new destination.",
+        "We completely understand the complexities and complications that arise with the long-distance move, thus providing you with an adequate move plan. This thoroughly includes the packing, loading and well-curated disassembly process for your safe move.",
+        "Distance is never our excuse when it's time to showcase the proficiency of our trained crew members. Being consistent during local and long-distance moves clearly defines our aim of achieving a rapid move.",
+        "A long-distance move involves packing and transporting your items to a new place that is miles away. However, it includes accountability for compensating for damaged or lost items during the long-distance move, thus providing you with peace of mind and quiet relaxation.",
+        "One of the major concerns during the long-distance move remains the careful handling of your items, which are more vulnerable to any kind of damage. However, with the use of specialized packaging techniques along with custom crates, the handling and loading process is done accurately.",
+        "During the long-distance move, the risk of injury increases with the staircases and narrow pathways, thus providing you with detailed planning to overcome such risks. Your lighter or heavier furniture has been handled by the trained crew members, resulting in a safe relocation process without any injury.",
+        "From packing to loading and placing the moving boxes in the new place, all have been handled well by the professionals, so you can focus on finding new jobs and school.",
+        "Almost all moving plans are incomplete without an accurate move plan, including the right time to move, the packing process, navigating the home structure for eBay furniture moves, and any other things that need to be considered.",
+        "After deeply analyzing your home structure, the packing process is done, including the use of specialized packing materials. The breakable and fragile items are double wrapped with the purpose of damage and shock prevention.",
+        "The large fixtures, which are quite difficult to carry and pack, are disassembled with the purpose of packing their parts precisely into the moving boxes, thus providing a smart and safe move.",
+        "This apparently means labeling each moving box with the specific equipment it includes, with the purpose of providing the right guidance to the movers while carrying them. You can do this process on your own, after the moves are done with packing your boxes, thus saving their time.",
+        "The most crucial moving step includes the loading process of your belongings, which is precisely done by the movers with the use of specialized equipment, including crates and forklifts. Such equipment ensures proper lifting and loading into the moving truck, thus addressing safety concerns.",
+        "The heavy and large furniture that has been disassembled is thoroughly reassembled after reaching your new place. Also, the right moving box is placed into its designated room with the help of labeling done in previous steps."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "You Call, We Pack, You Relax, We Deliver! Planning to move to a different province might lead you to move hither-and-thither while deciding what to pack and leave behind. Are you currently in the same position where you have been lacking the right guidance for packing for your long-distance move? If so, then say hey to the exceptional movers at Galaxy Movers Regina, perfect at navigating the complexities. While you are only scratching your head about what to do and not to do, we, the expert long-distance movers in Regina, will ensure that everything is packed and handled well until it reaches your new destination. We completely understand the complexities and complications that arise with the long-distance move, thus providing you with an adequate move plan. This thoroughly includes the packing, loading and well-curated disassembly process for your safe move. Your Long-Distance Move Made Simpler and Exciting With Us! Distance is never our excuse when it's time to showcase the proficiency of our trained crew members. Being consistent during local and long-distance moves clearly defines our aim of achieving a rapid move. Insured and high-value protection A long-distance move involves packing and transporting your items to a new place that is miles away. However, it includes accountability for compensating for damaged or lost items during the long-distance move, thus providing you with peace of mind and quiet relaxation. Handled and loaded carefully One of the major concerns during the long-distance move remains the careful handling of your items, which are more vulnerable to any kind of damage. However, with the use of specialized packaging techniques along with custom crates, the handling and loading process is done accurately. Includes safety concerns During the long-distance move, the risk of injury increases with the staircases and narrow pathways, thus providing you with detailed planning to overcome such risks. Your lighter or heavier furniture has been handled by the trained crew members, resulting in a safe relocation process without any injury. Allows you to focus on other tasks From packing to loading and placing the moving boxes in the new place, all have been handled well by the professionals, so you can focus on finding new jobs and school. What Does It Look Like When We Are in Action? Start with accurate planning! Almost all moving plans are incomplete without an accurate move plan, including the right time to move, the packing process, navigating the home structure for eBay furniture moves, and any other things that need to be considered. Packing your memories! After deeply analyzing your home structure, the packing process is done, including the use of specialized packing materials. The breakable and fragile items are double wrapped with the purpose of damage and shock prevention. Disassembling & packing furniture! The large fixtures, which are quite difficult to carry and pack, are disassembled with the purpose of packing their parts precisely into the moving boxes, thus providing a smart and safe move. Name every box! This apparently means labeling each moving box with the specific equipment it includes, with the purpose of providing the right guidance to the movers while carrying them. You can do this process on your own, after the moves are done with packing your boxes, thus saving their time. Loading into a moving truck! The most crucial moving step includes the loading process of your belongings, which is precisely done by the movers with the use of specialized equipment, including crates and forklifts. Such equipment ensures proper lifting and loading into the moving truck, thus addressing safety concerns. Placing & Reassembling the items! The heavy and large furniture that has been disassembled is thoroughly reassembled after reaching your new place. Also, the right moving box is placed into its designated room with the help of labeling done in previous steps."
+    },
+    {
+      "index": 4,
+      "tag": "section",
+      "id": null,
+      "className": "regina-routes-section",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Popular Routes We Frequently Cover from Regina"
+        },
+        {
+          "level": "h3",
+          "text": "Within Saskatchewan & Regional Towns"
+        },
+        {
+          "level": "h3",
+          "text": "Interprovincial & Across Canada"
+        }
+      ],
+      "paragraphs": [
+        "Whether you are moving across Saskatchewan or relocating to another province, our long-haul moving crews operate regularly along these popular corridors."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [],
+      "textContent": "DIRECT MOVING ROUTES Popular Routes We Frequently Cover from Regina Whether you are moving across Saskatchewan or relocating to another province, our long-haul moving crews operate regularly along these popular corridors. Within Saskatchewan & Regional Towns Intercity, town-to-town & rural relocations Regina Saskatoon Regina Weyburn Regina Estevan Regina Yorkton Regina Indian Head Regina Carlyle Regina Rouleau Regina Wilcox Regina Katepwa Beach Interprovincial & Across Canada Dedicated long-haul & direct coast-to-coast Regina Calgary, AB Regina Edmonton, AB Regina All Alberta Regina Winnipeg, MB Regina Vancouver, BC Regina Victoria, BC Regina Kelowna, BC Regina Surrey, BC Regina Toronto, ON Regina Brampton, ON Regina Ottawa, ON Regina All Ontario Moving to another city or province not listed above? We customize direct, safe long-distance moves for any location across Canada. Calculate Route Price Call 306 450 0708"
+    },
+    {
+      "index": 5,
+      "tag": "section",
+      "id": null,
+      "className": "provided-faq-section",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Frequently Asked Questions"
+        }
+      ],
+      "paragraphs": [
+        "Generally, our movers charge on the basis of the specific distance and total weight of the goods, which is provided to you through the exact quotes. Flat-rate pricing for long-distance moving is around $3,000 to $10,000, which can vary according to the distance and specific route.",
+        "Yes, you can book our movers during the festive season as well; however, the scheduling depends on how far in advance you book and the availability of the slot.",
+        "Our long-distance move includes all the office and house belongings; however, there are no specialized services for moving cars or vehicles.",
+        "It entirely depends on the cancellation terms and refund policies written specifically in your moving contract.",
+        "Yes, a long-distance move can last up to two days if it's between two different provinces; however, the exact time depends on the particular distance that needs to be covered.",
+        "No, you must not carry perishable items on your long-distance move, as it is totally avoided by the experts.",
+        "Generally, different terms and conditions are included in the moving contract, such as a binding and non-binding estimate, along with specific services, pickup date and cancellation and refund policies."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [],
+      "faqs": [
+        {
+          "question": "Do your movers cost a lot for a long-distance move or not?",
+          "answer": "Generally, our movers charge on the basis of the specific distance and total weight of the goods, which is provided to you through the exact quotes. Flat-rate pricing for long-distance moving is around $3,000 to $10,000, which can vary according to the distance and specific route."
+        },
+        {
+          "question": "Is it possible to book your movers during the festive season?",
+          "answer": "Yes, you can book our movers during the festive season as well; however, the scheduling depends on how far in advance you book and the availability of the slot."
+        },
+        {
+          "question": "Do you also help in carrying the vehicles during long-distance moves or not?",
+          "answer": "Our long-distance move includes all the office and house belongings; however, there are no specialized services for moving cars or vehicles."
+        },
+        {
+          "question": "Will I get a refund after canceling my long-distance move or not?",
+          "answer": "It entirely depends on the cancellation terms and refund policies written specifically in your moving contract."
+        },
+        {
+          "question": "Does a long-distance move take up to two days?",
+          "answer": "Yes, a long-distance move can last up to two days if it's between two different provinces; however, the exact time depends on the particular distance that needs to be covered."
+        },
+        {
+          "question": "Should I not carry the perishable items during a long-distance move?",
+          "answer": "No, you must not carry perishable items on your long-distance move, as it is totally avoided by the experts."
+        },
+        {
+          "question": "What is generally included in the moving contract for a long-distance move?",
+          "answer": "Generally, different terms and conditions are included in the moving contract, such as a binding and non-binding estimate, along with specific services, pickup date and cancellation and refund policies."
+        }
+      ],
+      "textContent": "Frequently Asked Questions Do your movers cost a lot for a long-distance move or not? Generally, our movers charge on the basis of the specific distance and total weight of the goods, which is provided to you through the exact quotes. Flat-rate pricing for long-distance moving is around $3,000 to $10,000, which can vary according to the distance and specific route. Is it possible to book your movers during the festive season? Yes, you can book our movers during the festive season as well; however, the scheduling depends on how far in advance you book and the availability of the slot. Do you also help in carrying the vehicles during long-distance moves or not? Our long-distance move includes all the office and house belongings; however, there are no specialized services for moving cars or vehicles. Will I get a refund after canceling my long-distance move or not? It entirely depends on the cancellation terms and refund policies written specifically in your moving contract. Does a long-distance move take up to two days? Yes, a long-distance move can last up to two days if it's between two different provinces; however, the exact time depends on the particular distance that needs to be covered. Should I not carry the perishable items during a long-distance move? No, you must not carry perishable items on your long-distance move, as it is totally avoided by the experts. What is generally included in the moving contract for a long-distance move? Generally, different terms and conditions are included in the moving contract, such as a binding and non-binding estimate, along with specific services, pickup date and cancellation and refund policies."
+    },
+    {
+      "index": 6,
+      "tag": "div",
+      "id": null,
+      "className": "cta-banner-wrapper",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Ready to Make Your Move?"
+        }
+      ],
+      "paragraphs": [
+        "Irrespective of what you want to transfer or how far, we are there for you. Call us today and book your appointment at the earliest."
+      ],
+      "lists": [],
+      "buttons": [
+        {
+          "text": "Contact Us",
+          "href": "contact-us/"
+        }
+      ],
+      "images": [],
+      "faqs": [],
+      "textContent": "Ready to Make Your Move? Irrespective of what you want to transfer or how far, we are there for you. Call us today and book your appointment at the earliest. Contact Us"
+    },
+    {
+      "index": 7,
+      "tag": "section",
+      "id": null,
+      "className": "service-gallery",
+      "headings": [
+        {
+          "level": "h2",
+          "text": "Trust Galaxy Movers Regina, Sk"
+        }
+      ],
+      "paragraphs": [
+        "Moving Work Recently Completed",
+        "Browse a few moments from our moving and packing work."
+      ],
+      "lists": [],
+      "buttons": [],
+      "images": [
+        {
+          "src": "/assets/images/services/commercial/image_1790595072626.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595072626.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 1",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595075811.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595075811.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 2",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595082620.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595082620.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 3",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595192821.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595192821.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 4",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595199233.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595199233.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 5",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595209494.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595209494.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 6",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595212939.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595212939.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 7",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595217508.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595217508.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 8",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595220744.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595220744.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 9",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595224618.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595224618.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 10",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595227627.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595227627.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 11",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595235241.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595235241.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 12",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595238365.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595238365.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 13",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595257909.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595257909.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 14",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595262014.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595262014.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 15",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595271378.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595271378.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 16",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595280260.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595280260.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 17",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595288279.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595288279.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 18",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595291977.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595291977.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 19",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595296436.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595296436.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 20",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595333002.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595333002.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 21",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595338665.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595338665.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 22",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595349134.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595349134.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 23",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595352631.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595352631.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 24",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595361342.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595361342.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 25",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595365797.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595365797.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 26",
+          "width": null,
+          "height": null,
+          "className": null
+        },
+        {
+          "src": "/assets/images/services/commercial/image_1790595368950.png",
+          "localPublicPath": "/assets/images/services/commercial/image_1790595368950.png",
+          "alt": "Galaxy Movers Regina commercial moving service photo 27",
+          "width": null,
+          "height": null,
+          "className": null
+        }
+      ],
+      "faqs": [],
+      "textContent": "Moving Work Recently Completed Trust Galaxy Movers Regina, Sk Browse a few moments from our moving and packing work. 27 photos ← → ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ Click any image to view it full screen × ← →"
+    }
+  ],
+  "mainHtml": "<!-- 3D Immersive Hero Section -->\n    <section class=\"hero\">\n        <div class=\"container\">\n            <div class=\"hero-content\">\n                <span class=\"hero-tag\">Galaxy Movers Regina</span>\n                <h1>Professional Long Distance Moving in <span>Regina</span></h1>\n            </div>\n        </div>\n    </section>\n\n    <!-- Introductory & Challenge Section -->\n    <section class=\"section-padding\">\n        <div class=\"container\">\n            <div class=\"highlight-box\">\n                <h3>Reliable Long-Distance Solutions Tailored For You</h3>\n                <p>While local packing and moving can be straightforward, real challenges arise when dealing with long-distance relocations. Shifting a large inventory to a faraway location requires reliable systems. Galaxy Movers Regina is here to assist, providing complete end-to-end support right from careful packing to expert dismantling.</p>\n            </div>\n\n            <div class=\"section-header\">\n                <h2>Professional Interstate Moving Services</h2>\n                <p>Whether you are moving for career advancement or higher education, ensure all your belongings remain secure throughout the entire transit process.</p>\n            </div>\n\n            <div class=\"check-grid\">\n                <div class=\"check-item\">\n                    <span class=\"check-icon\">✓</span>\n                    <div class=\"check-text\">\n                        <h4>Collaborative Inventory Assessment</h4>\n                        <p>Our team gets in touch with you directly to list, organize, and categorize every item slated for transport.</p>\n                    </div>\n                </div>\n                <div class=\"check-item\">\n                    <span class=\"check-icon\">✓</span>\n                    <div class=\"check-text\">\n                        <h4>Secure Packing &amp; Securing</h4>\n                        <p>Every item is expertly wrapped and secured using premium materials to prevent any transit damage.</p>\n                    </div>\n                </div>\n                <div class=\"check-item\">\n                    <span class=\"check-icon\">✓</span>\n                    <div class=\"check-text\">\n                        <h4>Affordable Interstate Transit</h4>\n                        <p>Enjoy highly reliable long-distance transit options customized to fit your budget perfectly.</p>\n                    </div>\n                </div>\n                <div class=\"check-item\">\n                    <span class=\"check-icon\">✓</span>\n                    <div class=\"check-text\">\n                        <h4>Experienced Professional Crew</h4>\n                        <p>Work with veteran movers who understand the unique logistical demands of cross-state shifting.</p>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Why Choose Us Grid -->\n    <section class=\"section-padding\" style=\"background-color: var(--surface); border-top: 1px solid var(--border);\">\n        <div class=\"container\">\n            <div class=\"section-header\">\n                <h2>Why Choose Galaxy Movers Regina?</h2>\n                <p>Recognized as the premier choice for long-distance relocations, backed by unmatched industry experience and dedication.</p>\n            </div>\n\n            <div class=\"grid-3\">\n                <div class=\"feature-card\">\n                    <h3>Years of Experience</h3>\n                    <p>Our extensive track record in the moving sector ensures expert advice and flawless execution for every relocation.</p>\n                </div>\n                <div class=\"feature-card\">\n                    <h3>Top-Tier Domain Experts</h3>\n                    <p>Our professional team stands out as the best in the industry, handling items of any size or distance with care.</p>\n                </div>\n                <div class=\"feature-card\">\n                    <h3>Credibility &amp; Reliability</h3>\n                    <p>Our proven dependability makes us the most popular and trusted choice for long-distance movers today.</p>\n                </div>\n            </div>\n\n            <!-- 3D Elevated CTA Banner -->\n          \n        </div>\n    </section>\n\n\n    <section class=\"provided-content-section\">\n        <div class=\"provided-content-container\">\n            <div class=\"provided-content-intro\">\n                <h2>You Call, We Pack, You Relax, We Deliver!</h2>\n                <p>Planning to move to a different province might lead you to move hither-and-thither while deciding what to pack and leave behind. Are you currently in the same position where you have been lacking the right guidance for packing for your long-distance move? If so, then say hey to the exceptional movers at Galaxy Movers Regina, perfect at navigating the complexities. While you are only scratching your head about what to do and not to do, we, the expert long-distance movers in Regina, will ensure that everything is packed and handled well until it reaches your new destination.</p>\n                <p>We completely understand the complexities and complications that arise with the long-distance move, thus providing you with an adequate move plan. This thoroughly includes the packing, loading and well-curated disassembly process for your safe move.</p>\n            </div>\n\n            <div class=\"provided-content-block\">\n                <h2>Your Long-Distance Move Made Simpler and Exciting With Us!</h2>\n                <p>Distance is never our excuse when it's time to showcase the proficiency of our trained crew members. Being consistent during local and long-distance moves clearly defines our aim of achieving a rapid move.</p>\n                <div class=\"provided-content-grid\">\n                    <article class=\"provided-content-card\">\n                        <h3>Insured and high-value protection</h3>\n                        <p>A long-distance move involves packing and transporting your items to a new place that is miles away. However, it includes accountability for compensating for damaged or lost items during the long-distance move, thus providing you with peace of mind and quiet relaxation.</p>\n                    </article>\n                    <article class=\"provided-content-card\">\n                        <h3>Handled and loaded carefully</h3>\n                        <p>One of the major concerns during the long-distance move remains the careful handling of your items, which are more vulnerable to any kind of damage. However, with the use of specialized packaging techniques along with custom crates, the handling and loading process is done accurately.</p>\n                    </article>\n                    <article class=\"provided-content-card\">\n                        <h3>Includes safety concerns</h3>\n                        <p>During the long-distance move, the risk of injury increases with the staircases and narrow pathways, thus providing you with detailed planning to overcome such risks. Your lighter or heavier furniture has been handled by the trained crew members, resulting in a safe relocation process without any injury.</p>\n                    </article>\n                    <article class=\"provided-content-card\">\n                        <h3>Allows you to focus on other tasks</h3>\n                        <p>From packing to loading and placing the moving boxes in the new place, all have been handled well by the professionals, so you can focus on finding new jobs and school.</p>\n                    </article>\n                </div>\n            </div>\n\n            <div class=\"provided-content-block\">\n                <h3>What Does It Look Like When We Are in Action?</h3>\n                <div class=\"provided-content-grid\">\n                    <article class=\"provided-content-card\">\n                        <h3>Start with accurate planning!</h3>\n                        <p>Almost all moving plans are incomplete without an accurate move plan, including the right time to move, the packing process, navigating the home structure for eBay furniture moves, and any other things that need to be considered.</p>\n                    </article>\n                    <article class=\"provided-content-card\">\n                        <h3>Packing your memories!</h3>\n                        <p>After deeply analyzing your home structure, the packing process is done, including the use of specialized packing materials. The breakable and fragile items are double wrapped with the purpose of damage and shock prevention.</p>\n                    </article>\n                    <article class=\"provided-content-card\">\n                        <h3>Disassembling &amp; packing furniture!</h3>\n                        <p>The large fixtures, which are quite difficult to carry and pack, are disassembled with the purpose of packing their parts precisely into the moving boxes, thus providing a smart and safe move.</p>\n                    </article>\n                    <article class=\"provided-content-card\">\n                        <h3>Name every box!</h3>\n                        <p>This apparently means labeling each moving box with the specific equipment it includes, with the purpose of providing the right guidance to the movers while carrying them. You can do this process on your own, after the moves are done with packing your boxes, thus saving their time.</p>\n                    </article>\n                    <article class=\"provided-content-card\">\n                        <h3>Loading into a moving truck!</h3>\n                        <p>The most crucial moving step includes the loading process of your belongings, which is precisely done by the movers with the use of specialized equipment, including crates and forklifts. Such equipment ensures proper lifting and loading into the moving truck, thus addressing safety concerns.</p>\n                    </article>\n                    <article class=\"provided-content-card\">\n                        <h3>Placing &amp; Reassembling the items!</h3>\n                        <p>The heavy and large furniture that has been disassembled is thoroughly reassembled after reaching your new place. Also, the right moving box is placed into its designated room with the help of labeling done in previous steps.</p>\n                    </article>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Popular Moving Routes Coverage Section (Smart, Modern & Compact) -->\n    <section class=\"regina-routes-section\">\n        <div class=\"site-container\">\n            <div class=\"regina-routes__header\">\n                <span class=\"regina-routes__tag\">DIRECT MOVING ROUTES</span>\n                <h2>Popular Routes We Frequently Cover from Regina</h2>\n                <p>Whether you are moving across Saskatchewan or relocating to another province, our long-haul moving crews operate regularly along these popular corridors.</p>\n            </div>\n\n            <div class=\"regina-routes__layout\">\n                <!-- Group 1: Saskatchewan & Regional Towns -->\n                <div class=\"regina-routes__group\">\n                    <div class=\"regina-routes__group-header\">\n                        <span class=\"regina-routes__group-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"#B92B27\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z\"></path><circle cx=\"12\" cy=\"9\" r=\"2.5\"></circle></svg></span>\n                        <div>\n                            <h3>Within Saskatchewan &amp; Regional Towns</h3>\n                            <small>Intercity, town-to-town &amp; rural relocations</small>\n                        </div>\n                    </div>\n                    <div class=\"regina-routes__grid\">\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Saskatoon</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Weyburn</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Estevan</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Yorkton</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Indian Head</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Carlyle</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Rouleau</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Wilcox</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Katepwa Beach</strong>\n                        </div>\n                    </div>\n                </div>\n\n                <!-- Group 2: Interprovincial & Cross-Canada -->\n                <div class=\"regina-routes__group\">\n                    <div class=\"regina-routes__group-header\">\n                        <span class=\"regina-routes__group-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"#B92B27\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"1\" y=\"3\" width=\"14\" height=\"13\" rx=\"1\"></rect><polygon points=\"15 8 19 8 22 11 22 16 15 16 15 8\"></polygon><circle cx=\"5.5\" cy=\"18.5\" r=\"2.5\"></circle><circle cx=\"18.5\" cy=\"18.5\" r=\"2.5\"></circle></svg></span>\n                        <div>\n                            <h3>Interprovincial &amp; Across Canada</h3>\n                            <small>Dedicated long-haul &amp; direct coast-to-coast</small>\n                        </div>\n                    </div>\n                    <div class=\"regina-routes__grid\">\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Calgary, AB</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Edmonton, AB</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">All Alberta</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Winnipeg, MB</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Vancouver, BC</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Victoria, BC</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Kelowna, BC</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Surrey, BC</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Toronto, ON</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Brampton, ON</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">Ottawa, ON</strong>\n                        </div>\n                        <div class=\"regina-route-chip\">\n                            <span class=\"regina-route-from\">Regina</span>\n                            <svg class=\"regina-route-arrow\" viewBox=\"0 0 16 16\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"2\" y1=\"8\" x2=\"14\" y2=\"8\"></line><polyline points=\"9 3 14 8 9 13\"></polyline></svg>\n                            <strong class=\"regina-route-to\">All Ontario</strong>\n                        </div>\n                    </div>\n                </div>\n            </div>\n\n            <!-- Smart Inline CTA Strip -->\n            <div class=\"regina-routes__cta-strip\">\n                <div class=\"regina-routes__cta-text\">\n                    <strong>Moving to another city or province not listed above?</strong>\n                    <span>We customize direct, safe long-distance moves for any location across Canada.</span>\n                </div>\n                <div class=\"regina-routes__cta-actions\">\n                    <a href=\"/get-a-quote/\" class=\"regina-routes__btn-primary\">Calculate Route Price <svg width=\"13\" height=\"13\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" style=\"margin-left:4px;\"><line x1=\"4\" y1=\"12\" x2=\"12\" y2=\"4\"></line><polyline points=\"5 4 12 4 12 11\"></polyline></svg></a>\n                    <a href=\"tel:3064500708\" class=\"regina-routes__btn-outline\">Call 306 450 0708</a>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    \n\n    <section class=\"provided-faq-section\">\n        <div class=\"provided-faq-container\">\n            <div class=\"provided-faq-heading\">\n                <h2>Frequently Asked Questions</h2>\n            </div>\n            <div class=\"provided-faq-list\">\n                <details class=\"provided-faq-item\">\n                    <summary>Do your movers cost a lot for a long-distance move or not?</summary>\n                    <div class=\"provided-faq-answer\"><p>Generally, our movers charge on the basis of the specific distance and total weight of the goods, which is provided to you through the exact quotes. Flat-rate pricing for long-distance moving is around $3,000 to $10,000, which can vary according to the distance and specific route.</p></div>\n                </details>\n                <details class=\"provided-faq-item\">\n                    <summary>Is it possible to book your movers during the festive season?</summary>\n                    <div class=\"provided-faq-answer\"><p>Yes, you can book our movers during the festive season as well; however, the scheduling depends on how far in advance you book and the availability of the slot.</p></div>\n                </details>\n                <details class=\"provided-faq-item\">\n                    <summary>Do you also help in carrying the vehicles during long-distance moves or not?</summary>\n                    <div class=\"provided-faq-answer\"><p>Our long-distance move includes all the office and house belongings; however, there are no specialized services for moving cars or vehicles.</p></div>\n                </details>\n                <details class=\"provided-faq-item\">\n                    <summary>Will I get a refund after canceling my long-distance move or not?</summary>\n                    <div class=\"provided-faq-answer\"><p>It entirely depends on the cancellation terms and refund policies written specifically in your moving contract.</p></div>\n                </details>\n                <details class=\"provided-faq-item\">\n                    <summary>Does a long-distance move take up to two days?</summary>\n                    <div class=\"provided-faq-answer\"><p>Yes, a long-distance move can last up to two days if it's between two different provinces; however, the exact time depends on the particular distance that needs to be covered.</p></div>\n                </details>\n                <details class=\"provided-faq-item\">\n                    <summary>Should I not carry the perishable items during a long-distance move?</summary>\n                    <div class=\"provided-faq-answer\"><p>No, you must not carry perishable items on your long-distance move, as it is totally avoided by the experts.</p></div>\n                </details>\n                <details class=\"provided-faq-item\">\n                    <summary>What is generally included in the moving contract for a long-distance move?</summary>\n                    <div class=\"provided-faq-answer\"><p>Generally, different terms and conditions are included in the moving contract, such as a binding and non-binding estimate, along with specific services, pickup date and cancellation and refund policies.</p></div>\n                </details>\n            </div>\n        </div>\n    </section>\n    \n\n\n<!-- 3D Elevated CTA Banner -->\n<div class=\"cta-banner-wrapper\">\n    <div class=\"cta-banner\">\n        <div class=\"cta-banner-content\">\n            <h2>Ready to Make Your Move?</h2>\n            <p>\n                Irrespective of what you want to transfer or how far, we are there for you.\n                Call us today and book your appointment at the earliest.\n            </p>\n        </div>\n\n        <a href=\"contact-us/\" class=\"btn btn-primary\">Contact Us</a>\n    </div>\n</div>\n\n\n```\n\n    <section class=\"service-gallery\" style=\"padding-top: 0; margin-top: -50px;\">\n        <div class=\"site-container\">\n            <div class=\"service-gallery__heading\">\n                <div>\n                    <p class=\"faq-eyebrow\">Moving Work Recently Completed</p>\n                    <h2>Trust Galaxy Movers Regina, Sk</h2>\n                </div>\n                <p>Browse a few moments from our moving and packing work.</p>\n            </div>\n\n                <div class=\"media-gallery\" data-gallery=\"\">\n        <div class=\"media-gallery__toolbar\">\n            <span class=\"media-gallery__count\">27 photos</span>\n            <div class=\"media-gallery__controls\">\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-prev=\"\" aria-label=\"Previous gallery image\" disabled=\"\">←</button>\n                <button class=\"media-gallery__control\" type=\"button\" data-gallery-next=\"\" aria-label=\"Next gallery image\">→</button>\n            </div>\n        </div>\n\n        <div class=\"media-gallery__viewport\">\n            <div class=\"media-gallery__track\" data-gallery-track=\"\">\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"0\" data-gallery-src=\"/assets/images/services/commercial/image_1790595072626.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 1\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 1\">\n                        <img src=\"/assets/images/services/commercial/image_1790595072626.png\" alt=\"Galaxy Movers Regina commercial moving service photo 1\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"1\" data-gallery-src=\"/assets/images/services/commercial/image_1790595075811.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 2\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 2\">\n                        <img src=\"/assets/images/services/commercial/image_1790595075811.png\" alt=\"Galaxy Movers Regina commercial moving service photo 2\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"2\" data-gallery-src=\"/assets/images/services/commercial/image_1790595082620.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 3\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 3\">\n                        <img src=\"/assets/images/services/commercial/image_1790595082620.png\" alt=\"Galaxy Movers Regina commercial moving service photo 3\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"3\" data-gallery-src=\"/assets/images/services/commercial/image_1790595192821.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 4\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 4\">\n                        <img src=\"/assets/images/services/commercial/image_1790595192821.png\" alt=\"Galaxy Movers Regina commercial moving service photo 4\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"4\" data-gallery-src=\"/assets/images/services/commercial/image_1790595199233.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 5\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 5\">\n                        <img src=\"/assets/images/services/commercial/image_1790595199233.png\" alt=\"Galaxy Movers Regina commercial moving service photo 5\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"5\" data-gallery-src=\"/assets/images/services/commercial/image_1790595209494.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 6\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 6\">\n                        <img src=\"/assets/images/services/commercial/image_1790595209494.png\" alt=\"Galaxy Movers Regina commercial moving service photo 6\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"6\" data-gallery-src=\"/assets/images/services/commercial/image_1790595212939.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 7\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 7\">\n                        <img src=\"/assets/images/services/commercial/image_1790595212939.png\" alt=\"Galaxy Movers Regina commercial moving service photo 7\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"7\" data-gallery-src=\"/assets/images/services/commercial/image_1790595217508.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 8\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 8\">\n                        <img src=\"/assets/images/services/commercial/image_1790595217508.png\" alt=\"Galaxy Movers Regina commercial moving service photo 8\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"8\" data-gallery-src=\"/assets/images/services/commercial/image_1790595220744.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 9\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 9\">\n                        <img src=\"/assets/images/services/commercial/image_1790595220744.png\" alt=\"Galaxy Movers Regina commercial moving service photo 9\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"9\" data-gallery-src=\"/assets/images/services/commercial/image_1790595224618.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 10\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 10\">\n                        <img src=\"/assets/images/services/commercial/image_1790595224618.png\" alt=\"Galaxy Movers Regina commercial moving service photo 10\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"10\" data-gallery-src=\"/assets/images/services/commercial/image_1790595227627.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 11\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 11\">\n                        <img src=\"/assets/images/services/commercial/image_1790595227627.png\" alt=\"Galaxy Movers Regina commercial moving service photo 11\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"11\" data-gallery-src=\"/assets/images/services/commercial/image_1790595235241.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 12\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 12\">\n                        <img src=\"/assets/images/services/commercial/image_1790595235241.png\" alt=\"Galaxy Movers Regina commercial moving service photo 12\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"12\" data-gallery-src=\"/assets/images/services/commercial/image_1790595238365.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 13\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 13\">\n                        <img src=\"/assets/images/services/commercial/image_1790595238365.png\" alt=\"Galaxy Movers Regina commercial moving service photo 13\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"13\" data-gallery-src=\"/assets/images/services/commercial/image_1790595257909.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 14\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 14\">\n                        <img src=\"/assets/images/services/commercial/image_1790595257909.png\" alt=\"Galaxy Movers Regina commercial moving service photo 14\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"14\" data-gallery-src=\"/assets/images/services/commercial/image_1790595262014.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 15\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 15\">\n                        <img src=\"/assets/images/services/commercial/image_1790595262014.png\" alt=\"Galaxy Movers Regina commercial moving service photo 15\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"15\" data-gallery-src=\"/assets/images/services/commercial/image_1790595271378.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 16\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 16\">\n                        <img src=\"/assets/images/services/commercial/image_1790595271378.png\" alt=\"Galaxy Movers Regina commercial moving service photo 16\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"16\" data-gallery-src=\"/assets/images/services/commercial/image_1790595280260.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 17\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 17\">\n                        <img src=\"/assets/images/services/commercial/image_1790595280260.png\" alt=\"Galaxy Movers Regina commercial moving service photo 17\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"17\" data-gallery-src=\"/assets/images/services/commercial/image_1790595288279.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 18\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 18\">\n                        <img src=\"/assets/images/services/commercial/image_1790595288279.png\" alt=\"Galaxy Movers Regina commercial moving service photo 18\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"18\" data-gallery-src=\"/assets/images/services/commercial/image_1790595291977.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 19\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 19\">\n                        <img src=\"/assets/images/services/commercial/image_1790595291977.png\" alt=\"Galaxy Movers Regina commercial moving service photo 19\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"19\" data-gallery-src=\"/assets/images/services/commercial/image_1790595296436.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 20\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 20\">\n                        <img src=\"/assets/images/services/commercial/image_1790595296436.png\" alt=\"Galaxy Movers Regina commercial moving service photo 20\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"20\" data-gallery-src=\"/assets/images/services/commercial/image_1790595333002.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 21\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 21\">\n                        <img src=\"/assets/images/services/commercial/image_1790595333002.png\" alt=\"Galaxy Movers Regina commercial moving service photo 21\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"21\" data-gallery-src=\"/assets/images/services/commercial/image_1790595338665.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 22\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 22\">\n                        <img src=\"/assets/images/services/commercial/image_1790595338665.png\" alt=\"Galaxy Movers Regina commercial moving service photo 22\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"22\" data-gallery-src=\"/assets/images/services/commercial/image_1790595349134.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 23\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 23\">\n                        <img src=\"/assets/images/services/commercial/image_1790595349134.png\" alt=\"Galaxy Movers Regina commercial moving service photo 23\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"23\" data-gallery-src=\"/assets/images/services/commercial/image_1790595352631.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 24\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 24\">\n                        <img src=\"/assets/images/services/commercial/image_1790595352631.png\" alt=\"Galaxy Movers Regina commercial moving service photo 24\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"24\" data-gallery-src=\"/assets/images/services/commercial/image_1790595361342.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 25\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 25\">\n                        <img src=\"/assets/images/services/commercial/image_1790595361342.png\" alt=\"Galaxy Movers Regina commercial moving service photo 25\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"25\" data-gallery-src=\"/assets/images/services/commercial/image_1790595365797.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 26\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 26\">\n                        <img src=\"/assets/images/services/commercial/image_1790595365797.png\" alt=\"Galaxy Movers Regina commercial moving service photo 26\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                                    <button class=\"media-gallery__item\" type=\"button\" data-gallery-open=\"\" data-gallery-index=\"26\" data-gallery-src=\"/assets/images/services/commercial/image_1790595368950.png\" data-gallery-alt=\"Galaxy Movers Regina commercial moving service photo 27\" aria-label=\"Open Galaxy Movers Regina commercial moving service photo 27\">\n                        <img src=\"/assets/images/services/commercial/image_1790595368950.png\" alt=\"Galaxy Movers Regina commercial moving service photo 27\" loading=\"lazy\">\n                        <span class=\"media-gallery__zoom\" aria-hidden=\"true\">↗</span>\n                    </button>\n                            </div>\n        </div>\n\n        <div class=\"media-gallery__hint\">Click any image to view it full screen</div>\n\n        <div class=\"media-lightbox\" data-gallery-lightbox=\"\" hidden=\"\">\n            <div class=\"media-lightbox__backdrop\" data-gallery-close=\"\"></div>\n            <div class=\"media-lightbox__dialog\" role=\"dialog\" aria-modal=\"true\" aria-label=\"Commercial moving image viewer\">\n                <button class=\"media-lightbox__close\" type=\"button\" data-gallery-close=\"\" aria-label=\"Close image viewer\">×</button>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--prev\" type=\"button\" data-gallery-lightbox-prev=\"\" aria-label=\"Previous image\">←</button>\n                <figure class=\"media-lightbox__figure\">\n                    <img data-gallery-lightbox-image=\"\" src=\"\" alt=\"\">\n                    <figcaption data-gallery-lightbox-caption=\"\"></figcaption>\n                </figure>\n                <button class=\"media-lightbox__arrow media-lightbox__arrow--next\" type=\"button\" data-gallery-lightbox-next=\"\" aria-label=\"Next image\">→</button>\n            </div>\n        </div>\n    </div>\n        </div>\n    </section>"
+}

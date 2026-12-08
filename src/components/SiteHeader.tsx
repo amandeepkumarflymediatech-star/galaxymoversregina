@@ -1,0 +1,276 @@
+'use client';
+
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { useEffect, useRef, useState } from 'react';
+import type { SiteGlobalsConfig } from '@/lib/global-settings';
+
+function slugifySubmenuId(label: string) {
+  return (
+    'submenu-' +
+    label
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-|-$/g, '')
+  );
+}
+
+export default function SiteHeader({ siteGlobals }: { siteGlobals: SiteGlobalsConfig }) {
+  const pathname = usePathname();
+  const navRef = useRef<HTMLElement | null>(null);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [openSubmenu, setOpenSubmenu] = useState<string | null>(null);
+
+  useEffect(() => {
+    setMenuOpen(false);
+    setOpenSubmenu(null);
+    document.body.classList.remove('nav-open');
+  }, [pathname]);
+
+  useEffect(() => {
+    if (menuOpen) {
+      document.body.classList.add('nav-open');
+    } else {
+      document.body.classList.remove('nav-open');
+    }
+  }, [menuOpen]);
+
+  useEffect(() => {
+    const mobileBp = window.matchMedia('(max-width: 920px)');
+
+    const handleDocClick = (event: MouseEvent) => {
+      if (mobileBp.matches && navRef.current && !navRef.current.contains(event.target as Node)) {
+        setMenuOpen(false);
+        setOpenSubmenu(null);
+      }
+    };
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setMenuOpen(false);
+        setOpenSubmenu(null);
+      }
+    };
+
+    const handleResize = () => {
+      if (!mobileBp.matches) {
+        setMenuOpen(false);
+        setOpenSubmenu(null);
+      }
+    };
+
+    document.addEventListener('click', handleDocClick);
+    document.addEventListener('keydown', handleKeyDown);
+    window.addEventListener('resize', handleResize);
+    return () => {
+      document.removeEventListener('click', handleDocClick);
+      document.removeEventListener('keydown', handleKeyDown);
+      window.removeEventListener('resize', handleResize);
+    };
+  }, []);
+
+  const { topbar, navigation } = siteGlobals;
+
+  return (
+    <header className="site-header">
+      <div className="topbar">
+        <div className="site-container topbar__inner">
+          <Link className="site-logo" href="/" aria-label="Galaxy Movers Regina home">
+            <span className="site-logo__image-wrap">
+              <img
+                className="site-logo__image"
+                src={topbar.logo.localPublicPath || topbar.logo.src}
+                alt={topbar.logo.alt}
+              />
+            </span>
+          </Link>
+
+          <div className="topbar__contacts">
+            <a className="contact-link" href={topbar.phoneHref}>
+              <svg className="contact-link__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M6.6 3.2 9.1 2l2.1 5.1-2 1.5a15.7 15.7 0 0 0 6.2 6.2l1.5-2 5.1 2.1-1.2 2.5c-.5 1-1.5 1.6-2.6 1.5C10.7 18.2 5.8 13.3 4.1 5.8c-.2-1.1.5-2.1 1.5-2.6Z"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.7"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+              <span>{topbar.phone}</span>
+            </a>
+
+            <a className="contact-link contact-link--email" href={topbar.emailHref}>
+              <svg className="contact-link__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect
+                  x="3"
+                  y="5"
+                  width="18"
+                  height="14"
+                  rx="2"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.7"
+                />
+                <path
+                  d="m4 7 8 6 8-6"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.7"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+              <span>{topbar.email}</span>
+            </a>
+
+            <a
+              className="contact-link contact-link--address"
+              href={topbar.addressMapUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg className="contact-link__icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M19 10c0 4.5-7 10-7 10s-7-5.5-7-10a7 7 0 1 1 14 0Z"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.7"
+                />
+                <circle cx="12" cy="10" r="2.2" fill="none" stroke="currentColor" strokeWidth="1.7" />
+              </svg>
+              <span>{topbar.address}</span>
+            </a>
+          </div>
+
+          <div className="social-links" role="group" aria-label="Social media">
+            <a
+              href="https://www.facebook.com/galaxymoversregina/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M14 8h2V4.5c-.4-.1-1.6-.2-3-.2-3 0-5 1.8-5 5.1V12H5v3.8h3V24h3.8v-8.2H15l.5-3.8h-3.7V9.7c0-1.1.3-1.7 2.2-1.7Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </a>
+            <a
+              href="https://www.instagram.com/galaxy_movers_regina/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect
+                  x="3.2"
+                  y="3.2"
+                  width="17.6"
+                  height="17.6"
+                  rx="5"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                />
+                <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" strokeWidth="1.8" />
+                <circle cx="17.6" cy="6.5" r="1.1" fill="currentColor" />
+              </svg>
+            </a>
+            <a
+              href="https://www.youtube.com/@GALAXYMOVERSREGINA"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="YouTube"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M21 8.1a2.6 2.6 0 0 0-1.8-1.9C17.6 5.8 12 5.8 12 5.8s-5.6 0-7.2.4A2.6 2.6 0 0 0 3 8.1a27 27 0 0 0-.4 3.9 27 27 0 0 0 .4 3.9 2.6 2.6 0 0 0 1.8 1.9c1.6.4 7.2.4 7.2.4s5.6 0 7.2-.4a2.6 2.6 0 0 0 1.8-1.9 27 27 0 0 0 .4-3.9 27 27 0 0 0-.4-3.9Z"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.7"
+                />
+                <path d="m10 9.5 5 2.5-5 2.5v-5Z" fill="currentColor" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <nav className="main-nav" data-nav ref={navRef}>
+        <div className="site-container main-nav__inner">
+          <button
+            className="nav-toggle"
+            type="button"
+            aria-expanded={menuOpen}
+            aria-controls="primary-menu"
+            data-menu-toggle
+            onClick={() => {
+              setMenuOpen((prev) => {
+                if (prev) setOpenSubmenu(null);
+                return !prev;
+              });
+            }}
+          >
+            <span className="nav-toggle__label">Menu</span>
+            <span className="nav-toggle__icon" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+
+          <div className={`nav-menu${menuOpen ? ' is-open' : ''}`} id="primary-menu" data-menu>
+            {navigation.map((item) => {
+              if (!item.children || item.children.length === 0) {
+                return (
+                  <Link
+                    key={item.href + item.label}
+                    className={item.className || 'nav-link'}
+                    href={item.href}
+                  >
+                    {item.label}
+                  </Link>
+                );
+              }
+
+              const submenuId = slugifySubmenuId(item.label);
+              const isOpen = openSubmenu === submenuId;
+
+              return (
+                <div key={item.label} className="nav-item nav-item--has-children">
+                  <div className="nav-parent">
+                    <Link className={item.className || 'nav-link'} href={item.href}>
+                      {item.label}
+                    </Link>
+                    <button
+                      className="submenu-toggle"
+                      type="button"
+                      aria-expanded={isOpen}
+                      aria-controls={submenuId}
+                      data-submenu-toggle
+                      onClick={() => setOpenSubmenu(isOpen ? null : submenuId)}
+                    >
+                      <span className="sr-only">Toggle {item.label} menu</span>
+                      <span aria-hidden="true"></span>
+                    </button>
+                  </div>
+                  <div className={`submenu${isOpen ? ' is-open' : ''}`} id={submenuId} data-submenu>
+                    <ul className="submenu__list">
+                      {item.children.map((child) => (
+                        <li key={child.href}>
+                          <Link href={child.href}>{child.label}</Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </nav>
+    </header>
+  );
+}
