@@ -181,6 +181,7 @@ export default function AdminDashboard({ initialAuth }: AdminDashboardProps) {
   // --- SEO ---
   const [seoSearch, setSeoSearch] = useState('');
   const [seoTypeFilter, setSeoTypeFilter] = useState('all');
+  const [seoEditorTab, setSeoEditorTab] = useState<'meta' | 'faqs' | 'schema'>('meta');
   const [editingSeo, setEditingSeo] = useState<{
     isNew?: boolean;
     route: string;
@@ -198,6 +199,11 @@ export default function AdminDashboard({ initialAuth }: AdminDashboardProps) {
     twitterDescription: string;
     twitterImage: string;
     jsonLdText: string;
+    faqData?: {
+      source: 'page' | 'fallback';
+      effectiveFaqs: FaqItemRecord[];
+      jsonLd: Record<string, unknown>[];
+    };
   } | null>(null);
   const [seoSaving, setSeoSaving] = useState(false);
 
@@ -694,6 +700,7 @@ export default function AdminDashboard({ initialAuth }: AdminDashboardProps) {
 
   // --- SEO handlers ---
   const openNewSeo = () => {
+    setSeoEditorTab('meta');
     setEditingSeo({
       isNew: true,
       route: '/new-seo-page',
@@ -715,6 +722,7 @@ export default function AdminDashboard({ initialAuth }: AdminDashboardProps) {
   };
 
   const openEditSeo = async (route: string) => {
+    setSeoEditorTab('meta');
     const res = await fetch(`/api/admin/seo?route=${encodeURIComponent(route)}`);
     const data = await res.json();
     if (!res.ok || !data.page) {
@@ -739,7 +747,19 @@ export default function AdminDashboard({ initialAuth }: AdminDashboardProps) {
       twitterDescription: m.twitter?.description || m.description || '',
       twitterImage: m.twitter?.images?.[0] || m.openGraph?.images?.[0]?.url || '',
       jsonLdText: JSON.stringify(data.page.jsonLd || [], null, 2),
+      faqData: data.page.faqData,
     });
+  };
+
+  const refreshEditingSeoFaqs = async (route: string) => {
+    const res = await fetch(`/api/admin/seo?route=${encodeURIComponent(route)}`);
+    if (!res.ok) return;
+    const data = await res.json();
+    if (data?.page?.faqData) {
+      setEditingSeo((prev) =>
+        prev && prev.route === route ? { ...prev, faqData: data.page.faqData } : prev
+      );
+    }
   };
 
   const handleSaveSeo = async (e: React.FormEvent) => {
@@ -2747,7 +2767,20 @@ export default function AdminDashboard({ initialAuth }: AdminDashboardProps) {
                             </div>
                           </td>
                           <td data-label="JSON-LD">
-                            <span className="admin-badge">{p.jsonLdCount} schema(s)</span>
+                            <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+                              <span className="admin-badge">{p.jsonLdCount} schema(s)</span>
+                              <span
+                                className={`admin-badge ${
+                                  faqs.some((f) => f.route === p.route && f.isActive)
+                                    ? 'admin-badge--ok'
+                                    : ''
+                                }`}
+                              >
+                                {faqs.filter((f) => f.route === p.route && f.isActive).length > 0
+                                  ? `${faqs.filter((f) => f.route === p.route && f.isActive).length} page FAQs`
+                                  : 'Global FAQ schema'}
+                              </span>
+                            </div>
                           </td>
                           <td data-label="Action">
                             <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
@@ -2811,177 +2844,303 @@ export default function AdminDashboard({ initialAuth }: AdminDashboardProps) {
                   </button>
                 </div>
 
-                {editingSeo.isNew && (
-                  <div className="admin-grid-2">
+                <div className="admin-subtabs">
+                  <button
+                    type="button"
+                    className={`admin-subtab ${seoEditorTab === 'meta' ? 'is-active' : ''}`}
+                    onClick={() => setSeoEditorTab('meta')}
+                  >
+                    Meta &amp; Social Images
+                  </button>
+                  <button
+                    type="button"
+                    className={`admin-subtab ${seoEditorTab === 'faqs' ? 'is-active' : ''}`}
+                    onClick={() => setSeoEditorTab('faqs')}
+                  >
+                    FAQs &amp; Live FAQ Schema (
+                    {editingSeo.faqData?.effectiveFaqs.length ??
+                      faqs.filter((f) => f.route === editingSeo.route && f.isActive).length}
+                    )
+                  </button>
+                  <button
+                    type="button"
+                    className={`admin-subtab ${seoEditorTab === 'schema' ? 'is-active' : ''}`}
+                    onClick={() => setSeoEditorTab('schema')}
+                  >
+                    Custom JSON-LD
+                  </button>
+                </div>
+
+                {seoEditorTab === 'meta' && (
+                  <>
+                    <div
+                      style={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'space-between',
+                        gap: 10,
+                        flexWrap: 'wrap',
+                        padding: '10px 14px',
+                        marginBottom: 14,
+                        borderRadius: 10,
+                        border: '1px solid #e2e8f0',
+                        background: '#f8fafc',
+                        fontSize: 13,
+                      }}
+                    >
+                      <div>
+                        <strong>&lt;head&gt; FAQPage Schema:</strong>{' '}
+                        {editingSeo.faqData?.source === 'page' ? (
+                          <span className="admin-badge admin-badge--ok">
+                            Page-Specific ({editingSeo.faqData.effectiveFaqs.length} FAQs)
+                          </span>
+                        ) : (
+                          <span className="admin-badge admin-badge--warn">
+                            Sitewide Fallback ({editingSeo.faqData?.effectiveFaqs.length ?? 0} FAQs)
+                          </span>
+                        )}
+                      </div>
+                      <button
+                        type="button"
+                        className="admin-btn admin-btn--secondary admin-btn--sm"
+                        onClick={() => setSeoEditorTab('faqs')}
+                      >
+                        View / Edit FAQ Data &rarr;
+                      </button>
+                    </div>
+
+                    {editingSeo.isNew && (
+                      <div className="admin-grid-2">
+                        <div className="admin-field">
+                          <label>Route Path *</label>
+                          <input
+                            className="admin-input"
+                            value={editingSeo.route}
+                            onChange={(e) => {
+                              const r = e.target.value;
+                              const clean = r.startsWith('/') ? r : `/${r}`;
+                              setEditingSeo({
+                                ...editingSeo,
+                                route: r,
+                                canonical: `https://galaxymoversregina.ca${clean.replace(/\/+$/, '')}/`,
+                              });
+                            }}
+                            placeholder="/new-service-page"
+                            required
+                          />
+                        </div>
+                        <div className="admin-field">
+                          <label>Page Type</label>
+                          <select
+                            className="admin-select"
+                            value={editingSeo.pageType}
+                            onChange={(e) =>
+                              setEditingSeo({ ...editingSeo, pageType: e.target.value })
+                            }
+                          >
+                            {PAGE_TYPES.filter((t) => t !== 'home').map((t) => (
+                              <option key={t} value={t}>
+                                {t}
+                              </option>
+                            ))}
+                          </select>
+                        </div>
+                      </div>
+                    )}
+
                     <div className="admin-field">
-                      <label>Route Path *</label>
+                      <label>
+                        Meta Title <span className="admin-hint">{editingSeo.title.length} chars</span>
+                      </label>
                       <input
                         className="admin-input"
-                        value={editingSeo.route}
-                        onChange={(e) => {
-                          const r = e.target.value;
-                          const clean = r.startsWith('/') ? r : `/${r}`;
-                          setEditingSeo({
-                            ...editingSeo,
-                            route: r,
-                            canonical: `https://galaxymoversregina.ca${clean.replace(/\/+$/, '')}/`,
-                          });
-                        }}
-                        placeholder="/new-service-page"
+                        value={editingSeo.title}
+                        onChange={(e) => setEditingSeo({ ...editingSeo, title: e.target.value })}
                         required
                       />
                     </div>
+
                     <div className="admin-field">
-                      <label>Page Type</label>
-                      <select
-                        className="admin-select"
-                        value={editingSeo.pageType}
+                      <label>
+                        Meta Description{' '}
+                        <span className="admin-hint">{editingSeo.metaDescription.length} chars</span>
+                      </label>
+                      <textarea
+                        className="admin-textarea"
+                        rows={3}
+                        value={editingSeo.metaDescription}
                         onChange={(e) =>
-                          setEditingSeo({ ...editingSeo, pageType: e.target.value })
+                          setEditingSeo({ ...editingSeo, metaDescription: e.target.value })
                         }
-                      >
-                        {PAGE_TYPES.filter((t) => t !== 'home').map((t) => (
-                          <option key={t} value={t}>
-                            {t}
-                          </option>
-                        ))}
-                      </select>
+                      />
                     </div>
+
+                    <div className="admin-grid-2">
+                      <div className="admin-field">
+                        <label>Canonical URL</label>
+                        <input
+                          className="admin-input"
+                          value={editingSeo.canonical}
+                          onChange={(e) => setEditingSeo({ ...editingSeo, canonical: e.target.value })}
+                        />
+                      </div>
+                      <div className="admin-field">
+                        <label>Robots</label>
+                        <input
+                          className="admin-input"
+                          value={editingSeo.robots}
+                          onChange={(e) => setEditingSeo({ ...editingSeo, robots: e.target.value })}
+                        />
+                      </div>
+                    </div>
+
+                    <div className="admin-grid-2">
+                      <div className="admin-field">
+                        <label>OG Title</label>
+                        <input
+                          className="admin-input"
+                          value={editingSeo.ogTitle}
+                          onChange={(e) => setEditingSeo({ ...editingSeo, ogTitle: e.target.value })}
+                        />
+                      </div>
+                      <div className="admin-field">
+                        <label>Twitter Title</label>
+                        <input
+                          className="admin-input"
+                          value={editingSeo.twitterTitle}
+                          onChange={(e) => setEditingSeo({ ...editingSeo, twitterTitle: e.target.value })}
+                        />
+                      </div>
+                    </div>
+
+                    <div className="admin-field">
+                      <label>OG Description</label>
+                      <textarea
+                        className="admin-textarea"
+                        rows={2}
+                        value={editingSeo.ogDescription}
+                        onChange={(e) =>
+                          setEditingSeo({ ...editingSeo, ogDescription: e.target.value })
+                        }
+                      />
+                    </div>
+
+                    <MediaImageField
+                      label="OG Image URL"
+                      hint="1200×630 recommended · Upload local image or choose from Media Library"
+                      uploadFolder="seo"
+                      value={editingSeo.ogImage}
+                      onChange={(url) => setEditingSeo({ ...editingSeo, ogImage: url })}
+                      mediaAssets={mediaAssets}
+                      onEnsureMedia={() => {
+                        void loadMedia();
+                      }}
+                      onNotify={showToast}
+                    />
+
+                    <MediaImageField
+                      label="Twitter Image URL"
+                      hint="Leave same as OG Image or upload a custom social image"
+                      uploadFolder="seo"
+                      value={editingSeo.twitterImage}
+                      onChange={(url) => setEditingSeo({ ...editingSeo, twitterImage: url })}
+                      mediaAssets={mediaAssets}
+                      onEnsureMedia={() => {
+                        void loadMedia();
+                      }}
+                      onNotify={showToast}
+                    />
+                  </>
+                )}
+
+                {seoEditorTab === 'faqs' && (
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: 16, marginBottom: 16 }}>
+                    <PageFaqsPanel
+                      route={editingSeo.route}
+                      onNotify={showToast}
+                      onChanged={() => {
+                        void loadFaqs();
+                        void refreshEditingSeoFaqs(editingSeo.route);
+                      }}
+                    />
+
+                    {editingSeo.faqData && (
+                      <div
+                        style={{
+                          padding: 14,
+                          borderRadius: 10,
+                          border: '1px solid #cbd5e1',
+                          background: '#ffffff',
+                        }}
+                      >
+                        <div
+                          style={{
+                            display: 'flex',
+                            alignItems: 'center',
+                            justifyContent: 'space-between',
+                            gap: 8,
+                            marginBottom: 8,
+                            flexWrap: 'wrap',
+                          }}
+                        >
+                          <strong style={{ fontSize: 14 }}>
+                            Active &lt;head&gt; FAQPage Schema ({editingSeo.faqData.effectiveFaqs.length}{' '}
+                            questions)
+                          </strong>
+                          <span className="admin-badge">
+                            {editingSeo.faqData.source === 'page'
+                              ? 'Using Page-Specific FAQs'
+                              : 'Using Sitewide General FAQ Fallback'}
+                          </span>
+                        </div>
+                        <textarea
+                          className="admin-textarea admin-textarea--code"
+                          rows={8}
+                          readOnly
+                          value={JSON.stringify(
+                            editingSeo.faqData.jsonLd.find(
+                              (s) => (s as Record<string, unknown>)?.['@type'] === 'FAQPage'
+                            ) || {},
+                            null,
+                            2
+                          )}
+                        />
+                      </div>
+                    )}
                   </div>
                 )}
 
-                <div className="admin-field">
-                  <label>
-                    Meta Title <span className="admin-hint">{editingSeo.title.length} chars</span>
-                  </label>
-                  <input
-                    className="admin-input"
-                    value={editingSeo.title}
-                    onChange={(e) => setEditingSeo({ ...editingSeo, title: e.target.value })}
-                    required
-                  />
-                </div>
-
-                <div className="admin-field">
-                  <label>
-                    Meta Description{' '}
-                    <span className="admin-hint">{editingSeo.metaDescription.length} chars</span>
-                  </label>
-                  <textarea
-                    className="admin-textarea"
-                    rows={3}
-                    value={editingSeo.metaDescription}
-                    onChange={(e) =>
-                      setEditingSeo({ ...editingSeo, metaDescription: e.target.value })
-                    }
-                  />
-                </div>
-
-                <div className="admin-grid-2">
+                {seoEditorTab === 'schema' && (
                   <div className="admin-field">
-                    <label>Canonical URL</label>
-                    <input
-                      className="admin-input"
-                      value={editingSeo.canonical}
-                      onChange={(e) => setEditingSeo({ ...editingSeo, canonical: e.target.value })}
+                    <label>
+                      Custom JSON-LD Structured Data (Page Schema)
+                      <button
+                        type="button"
+                        className="admin-btn admin-btn--secondary admin-btn--sm"
+                        onClick={() => {
+                          try {
+                            const formatted = JSON.stringify(
+                              JSON.parse(editingSeo.jsonLdText),
+                              null,
+                              2
+                            );
+                            setEditingSeo({ ...editingSeo, jsonLdText: formatted });
+                          } catch {
+                            showToast('Invalid JSON.', 'error');
+                          }
+                        }}
+                      >
+                        Format JSON
+                      </button>
+                    </label>
+                    <textarea
+                      className="admin-textarea admin-textarea--code"
+                      rows={12}
+                      value={editingSeo.jsonLdText}
+                      onChange={(e) => setEditingSeo({ ...editingSeo, jsonLdText: e.target.value })}
                     />
                   </div>
-                  <div className="admin-field">
-                    <label>Robots</label>
-                    <input
-                      className="admin-input"
-                      value={editingSeo.robots}
-                      onChange={(e) => setEditingSeo({ ...editingSeo, robots: e.target.value })}
-                    />
-                  </div>
-                </div>
-
-                <div className="admin-grid-2">
-                  <div className="admin-field">
-                    <label>OG Title</label>
-                    <input
-                      className="admin-input"
-                      value={editingSeo.ogTitle}
-                      onChange={(e) => setEditingSeo({ ...editingSeo, ogTitle: e.target.value })}
-                    />
-                  </div>
-                  <div className="admin-field">
-                    <label>Twitter Title</label>
-                    <input
-                      className="admin-input"
-                      value={editingSeo.twitterTitle}
-                      onChange={(e) => setEditingSeo({ ...editingSeo, twitterTitle: e.target.value })}
-                    />
-                  </div>
-                </div>
-
-                <div className="admin-field">
-                  <label>OG Description</label>
-                  <textarea
-                    className="admin-textarea"
-                    rows={2}
-                    value={editingSeo.ogDescription}
-                    onChange={(e) =>
-                      setEditingSeo({ ...editingSeo, ogDescription: e.target.value })
-                    }
-                  />
-                </div>
-
-                <MediaImageField
-                  label="OG Image URL"
-                  hint="1200×630 recommended · Upload local image or choose from Media Library"
-                  uploadFolder="seo"
-                  value={editingSeo.ogImage}
-                  onChange={(url) => setEditingSeo({ ...editingSeo, ogImage: url })}
-                  mediaAssets={mediaAssets}
-                  onEnsureMedia={() => {
-                    void loadMedia();
-                  }}
-                  onNotify={showToast}
-                />
-
-                <MediaImageField
-                  label="Twitter Image URL"
-                  hint="Leave same as OG Image or upload a custom social image"
-                  uploadFolder="seo"
-                  value={editingSeo.twitterImage}
-                  onChange={(url) => setEditingSeo({ ...editingSeo, twitterImage: url })}
-                  mediaAssets={mediaAssets}
-                  onEnsureMedia={() => {
-                    void loadMedia();
-                  }}
-                  onNotify={showToast}
-                />
-
-                <div className="admin-field">
-                  <label>
-                    JSON-LD Structured Data
-                    <button
-                      type="button"
-                      className="admin-btn admin-btn--secondary admin-btn--sm"
-                      onClick={() => {
-                        try {
-                          const formatted = JSON.stringify(
-                            JSON.parse(editingSeo.jsonLdText),
-                            null,
-                            2
-                          );
-                          setEditingSeo({ ...editingSeo, jsonLdText: formatted });
-                        } catch {
-                          showToast('Invalid JSON.', 'error');
-                        }
-                      }}
-                    >
-                      Format JSON
-                    </button>
-                  </label>
-                  <textarea
-                    className="admin-textarea admin-textarea--code"
-                    rows={12}
-                    value={editingSeo.jsonLdText}
-                    onChange={(e) => setEditingSeo({ ...editingSeo, jsonLdText: e.target.value })}
-                  />
-                </div>
+                )}
 
                 <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
                   <button type="submit" className="admin-btn admin-btn--primary" disabled={seoSaving}>

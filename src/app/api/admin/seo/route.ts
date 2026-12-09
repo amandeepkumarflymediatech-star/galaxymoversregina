@@ -9,6 +9,7 @@ import {
   type SeoUpdateInput,
   type UpsertDynamicPageInput,
 } from '@/lib/admin-repository';
+import { getHeadFaqDataForPath } from '@/lib/faqs-store';
 import { getRuntimePageByRoute } from '@/lib/runtime-pages';
 
 export async function GET(req: NextRequest) {
@@ -21,6 +22,7 @@ export async function GET(req: NextRequest) {
     if (!page) {
       return NextResponse.json({ error: 'Page not found.' }, { status: 404 });
     }
+    const faqData = await getHeadFaqDataForPath(page.route);
     return NextResponse.json({
       page: {
         route: page.route,
@@ -28,6 +30,7 @@ export async function GET(req: NextRequest) {
         pageType: page.pageType,
         metadata: page.metadata,
         jsonLd: page.jsonLd,
+        faqData,
       },
     });
   }

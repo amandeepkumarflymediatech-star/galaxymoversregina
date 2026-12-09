@@ -522,9 +522,23 @@ export function mergeFaqJsonLd(
   return [...filteredSchemas, faqSchema];
 }
 
-export async function getHeadJsonLdForPath(
-  pathname: string
-): Promise<Record<string, unknown>[]> {
+export function getFallbackHeadFaqs(store: FaqsStoreData): FaqItemRecord[] {
+  const homeFaqs = store.items
+    .filter((f) => normalizeFaqRoute(f.route) === '/' && f.isActive)
+    .sort((a, b) => a.sortOrder - b.sortOrder);
+  if (homeFaqs.length > 0) return homeFaqs;
+
+  return store.items
+    .filter((f) => normalizeFaqRoute(f.route) === '/faqs' && f.isActive)
+    .sort((a, b) => a.sortOrder - b.sortOrder)
+    .slice(0, 6);
+}
+
+export async function getHeadFaqDataForPath(pathname: string): Promise<{
+  effectiveFaqs: FaqItemRecord[];
+  source: 'page' | 'fallback';
+  jsonLd: Record<string, unknown>[];
+}> {
   const normRoute = normalizeFaqRoute(pathname);
   if (
     !normRoute ||
@@ -533,7 +547,7 @@ export async function getHeadJsonLdForPath(
     normRoute.startsWith('/_next') ||
     normRoute.startsWith('/assets')
   ) {
-    return [];
+    return { effectiveFaqs: [], source: 'page', jsonLd: [] };
   }
 
   const [page, store] = await Promise.all([getRuntimePageByRoute(normRoute), getFaqsStore()]);
@@ -541,7 +555,21 @@ export async function getHeadJsonLdForPath(
     .filter((f) => normalizeFaqRoute(f.route) === normRoute && f.isActive)
     .sort((a, b) => a.sortOrder - b.sortOrder);
 
-  return mergeFaqJsonLd(page?.jsonLd || [], routeFaqs);
+  const fallbackFaqs = routeFaqs.length > 0 ? [] : getFallbackHeadFaqs(store);
+  const effectiveFaqs = routeFaqs.length > 0 ? routeFaqs : fallbackFaqs;
+
+  return {
+    effectiveFaqs,
+    source: routeFaqs.length > 0 ? 'page' : 'fallback',
+    jsonLd: mergeFaqJsonLd(page?.jsonLd || [], effectiveFaqs),
+  };
+}
+
+export async function getHeadJsonLdForPath(
+  pathname: string
+): Promise<Record<string, unknown>[]> {
+  const result = await getHeadFaqDataForPath(pathname);
+  return result.jsonLd;
 }
 
 export async function applyDynamicFaqsToPage(page: RuntimePage): Promise<RuntimePage> {
