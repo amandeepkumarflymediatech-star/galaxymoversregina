@@ -21,6 +21,7 @@ export function getPool(): mysql.Pool {
     if (process.env.DATABASE_URL) {
       globalThis.__mysqlPool = mysql.createPool({
         uri: process.env.DATABASE_URL,
+        allowPublicKeyRetrieval: true,
         waitForConnections: true,
         connectionLimit: 10,
         queueLimit: 0,
@@ -32,6 +33,7 @@ export function getPool(): mysql.Pool {
         user: process.env.MYSQL_USER,
         password: process.env.MYSQL_PASSWORD || '',
         database: process.env.MYSQL_DATABASE,
+        allowPublicKeyRetrieval: true,
         waitForConnections: true,
         connectionLimit: 10,
         queueLimit: 0,

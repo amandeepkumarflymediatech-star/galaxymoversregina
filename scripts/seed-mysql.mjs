@@ -34,7 +34,11 @@ async function getConnection() {
     const u = new URL(process.env.DATABASE_URL);
     const dbName = u.pathname.replace(/^\/+/, '') || 'galaxymoversregina';
     const baseUri = `${u.protocol}//${u.username}:${u.password}@${u.host}/`;
-    const conn = await mysql.createConnection({ uri: baseUri, multipleStatements: true });
+    const conn = await mysql.createConnection({
+      uri: baseUri,
+      allowPublicKeyRetrieval: true,
+      multipleStatements: true,
+    });
     await conn.query(`CREATE DATABASE IF NOT EXISTS \`${dbName}\` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci`);
     await conn.changeUser({ database: dbName });
     return conn;
@@ -51,6 +55,7 @@ async function getConnection() {
     port,
     user,
     password,
+    allowPublicKeyRetrieval: true,
     multipleStatements: true,
   });
 

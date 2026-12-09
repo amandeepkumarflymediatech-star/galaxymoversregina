@@ -15,14 +15,6 @@ export default function PageRenderer({ page }: PageRendererProps) {
         <style key={idx} dangerouslySetInnerHTML={{ __html: css }} />
       ))}
 
-      {page.jsonLd?.map((schema, idx) => (
-        <script
-          key={idx}
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-        />
-      ))}
-
       <div id="__page_shell__" dangerouslySetInnerHTML={{ __html: page.contentHtml }} />
     </>
   );

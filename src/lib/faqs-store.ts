@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import type { RowDataPacket } from 'mysql2/promise';
 import { getPool, isMySqlConfigured } from '@/lib/db';
-import type { RuntimePage } from '@/lib/runtime-pages';
+import { getRuntimePageByRoute, type RuntimePage } from '@/lib/runtime-pages';
 
 export interface FaqItemRecord {
   id: string;
@@ -488,6 +488,62 @@ ${faqItemsHtml}
 </section>\n`;
 }
 
+export function mergeFaqJsonLd(
+  existingSchemas: Record<string, unknown>[],
+  routeFaqs: FaqItemRecord[]
+): Record<string, unknown>[] {
+  const nextJsonLd = existingSchemas || [];
+  const hadFaqSchema = nextJsonLd.some(
+    (s) => (s as Record<string, unknown>)?.['@type'] === 'FAQPage'
+  );
+  if (routeFaqs.length === 0 && !hadFaqSchema) {
+    return nextJsonLd;
+  }
+
+  const filteredSchemas = nextJsonLd.filter(
+    (s) => (s as Record<string, unknown>)?.['@type'] !== 'FAQPage'
+  );
+  if (routeFaqs.length === 0) {
+    return filteredSchemas;
+  }
+
+  const faqSchema: Record<string, unknown> = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: routeFaqs.map((f) => ({
+      '@type': 'Question',
+      name: f.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: f.answer,
+      },
+    })),
+  };
+  return [...filteredSchemas, faqSchema];
+}
+
+export async function getHeadJsonLdForPath(
+  pathname: string
+): Promise<Record<string, unknown>[]> {
+  const normRoute = normalizeFaqRoute(pathname);
+  if (
+    !normRoute ||
+    normRoute.startsWith('/admin') ||
+    normRoute.startsWith('/api') ||
+    normRoute.startsWith('/_next') ||
+    normRoute.startsWith('/assets')
+  ) {
+    return [];
+  }
+
+  const [page, store] = await Promise.all([getRuntimePageByRoute(normRoute), getFaqsStore()]);
+  const routeFaqs = store.items
+    .filter((f) => normalizeFaqRoute(f.route) === normRoute && f.isActive)
+    .sort((a, b) => a.sortOrder - b.sortOrder);
+
+  return mergeFaqJsonLd(page?.jsonLd || [], routeFaqs);
+}
+
 export async function applyDynamicFaqsToPage(page: RuntimePage): Promise<RuntimePage> {
   const normRoute = normalizeFaqRoute(page.route);
   const store = await getFaqsStore();
@@ -531,32 +587,7 @@ export async function applyDynamicFaqsToPage(page: RuntimePage): Promise<Runtime
   }
 
   // Keep FAQPage JSON-LD synced whenever this page has active dynamic FAQs or previously had an FAQPage schema
-  let nextJsonLd = page.jsonLd || [];
-  const hadFaqSchema = nextJsonLd.some(
-    (s) => (s as Record<string, unknown>)?.['@type'] === 'FAQPage'
-  );
-  if (routeFaqs.length > 0 || hadFaqSchema) {
-    const filteredSchemas = nextJsonLd.filter(
-      (s) => (s as Record<string, unknown>)?.['@type'] !== 'FAQPage'
-    );
-    if (routeFaqs.length > 0) {
-      const faqSchema: Record<string, unknown> = {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        mainEntity: routeFaqs.map((f) => ({
-          '@type': 'Question',
-          name: f.question,
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: f.answer,
-          },
-        })),
-      };
-      nextJsonLd = [...filteredSchemas, faqSchema];
-    } else {
-      nextJsonLd = filteredSchemas;
-    }
-  }
+  const nextJsonLd = mergeFaqJsonLd(page.jsonLd || [], routeFaqs);
 
   return {
     ...page,

@@ -1,8 +1,10 @@
 import type { Metadata } from 'next';
+import { headers } from 'next/headers';
 import Script from 'next/script';
 import GlobalBodyScripts from '@/components/GlobalBodyScripts';
 import GlobalScriptsHead from '@/components/GlobalScriptsHead';
 import SiteChrome from '@/components/SiteChrome';
+import { getHeadJsonLdForPath } from '@/lib/faqs-store';
 import { getGlobalScripts } from '@/lib/global-scripts';
 import { getSiteGlobalsAsync } from '@/lib/global-settings';
 import './globals.css';
@@ -33,9 +35,12 @@ export default async function RootLayout({
     envTsKey === 'disabled' || envTsKey === 'none'
       ? ''
       : envTsKey || '0x4AAAAAAGhDFeKEsUoPWhNj';
-  const [globalScripts, siteGlobals] = await Promise.all([
+  const reqHeaders = await headers();
+  const currentPathname = reqHeaders.get('x-current-pathname') || '';
+  const [globalScripts, siteGlobals, headJsonLd] = await Promise.all([
     getGlobalScripts(),
     getSiteGlobalsAsync(),
+    currentPathname ? getHeadJsonLdForPath(currentPathname) : Promise.resolve([]),
   ]);
 
   return (
@@ -47,6 +52,15 @@ export default async function RootLayout({
           rel="stylesheet"
           href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap"
         />
+        {headJsonLd.map((schema, idx) => (
+          <script
+            key={`head-jsonld-${idx}`}
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify(schema).replace(/</g, '\\u003c'),
+            }}
+          />
+        ))}
         <GlobalScriptsHead html={globalScripts.headScripts} />
       </head>
       <body>
