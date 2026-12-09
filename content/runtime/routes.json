@@ -432,6 +432,108 @@
     "runtimeFile": "pre-move-floor-plan-furniture-measurement-for-senior-moving-will-your-furniture-actually-fit.json"
   },
   {
+    "route": "/regina-to-alberta-movers",
+    "slug": "regina-to-alberta-movers",
+    "pageType": "location",
+    "runtimeFile": "regina-to-alberta-movers.json"
+  },
+  {
+    "route": "/regina-to-brampton-on-movers",
+    "slug": "regina-to-brampton-on-movers",
+    "pageType": "location",
+    "runtimeFile": "regina-to-brampton-on-movers.json"
+  },
+  {
+    "route": "/regina-to-carlyle-movers",
+    "slug": "regina-to-carlyle-movers",
+    "pageType": "location",
+    "runtimeFile": "regina-to-carlyle-movers.json"
+  },
+  {
+    "route": "/regina-to-edmonton-ab-movers",
+    "slug": "regina-to-edmonton-ab-movers",
+    "pageType": "location",
+    "runtimeFile": "regina-to-edmonton-ab-movers.json"
+  },
+  {
+    "route": "/regina-to-estevan-movers",
+    "slug": "regina-to-estevan-movers",
+    "pageType": "location",
+    "runtimeFile": "regina-to-estevan-movers.json"
+  },
+  {
+    "route": "/regina-to-indian-head-movers",
+    "slug": "regina-to-indian-head-movers",
+    "pageType": "location",
+    "runtimeFile": "regina-to-indian-head-movers.json"
+  },
+  {
+    "route": "/regina-to-katepwa-beach-movers",
+    "slug": "regina-to-katepwa-beach-movers",
+    "pageType": "location",
+    "runtimeFile": "regina-to-katepwa-beach-movers.json"
+  },
+  {
+    "route": "/regina-to-kelowna-bc-movers",
+    "slug": "regina-to-kelowna-bc-movers",
+    "pageType": "location",
+    "runtimeFile": "regina-to-kelowna-bc-movers.json"
+  },
+  {
+    "route": "/regina-to-ontario-movers",
+    "slug": "regina-to-ontario-movers",
+    "pageType": "location",
+    "runtimeFile": "regina-to-ontario-movers.json"
+  },
+  {
+    "route": "/regina-to-ottawa-on-movers",
+    "slug": "regina-to-ottawa-on-movers",
+    "pageType": "location",
+    "runtimeFile": "regina-to-ottawa-on-movers.json"
+  },
+  {
+    "route": "/regina-to-rouleau-movers",
+    "slug": "regina-to-rouleau-movers",
+    "pageType": "location",
+    "runtimeFile": "regina-to-rouleau-movers.json"
+  },
+  {
+    "route": "/regina-to-saskatoon-movers",
+    "slug": "regina-to-saskatoon-movers",
+    "pageType": "location",
+    "runtimeFile": "regina-to-saskatoon-movers.json"
+  },
+  {
+    "route": "/regina-to-surrey-bc-movers",
+    "slug": "regina-to-surrey-bc-movers",
+    "pageType": "location",
+    "runtimeFile": "regina-to-surrey-bc-movers.json"
+  },
+  {
+    "route": "/regina-to-toronto-on-movers",
+    "slug": "regina-to-toronto-on-movers",
+    "pageType": "location",
+    "runtimeFile": "regina-to-toronto-on-movers.json"
+  },
+  {
+    "route": "/regina-to-vancouver-bc-movers",
+    "slug": "regina-to-vancouver-bc-movers",
+    "pageType": "location",
+    "runtimeFile": "regina-to-vancouver-bc-movers.json"
+  },
+  {
+    "route": "/regina-to-victoria-bc-movers",
+    "slug": "regina-to-victoria-bc-movers",
+    "pageType": "location",
+    "runtimeFile": "regina-to-victoria-bc-movers.json"
+  },
+  {
+    "route": "/regina-to-wilcox-movers",
+    "slug": "regina-to-wilcox-movers",
+    "pageType": "location",
+    "runtimeFile": "regina-to-wilcox-movers.json"
+  },
+  {
     "route": "/school-moving-and-public-areas-moving",
     "slug": "school-moving-and-public-areas-moving",
     "pageType": "service",

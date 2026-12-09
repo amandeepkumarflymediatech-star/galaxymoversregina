@@ -51,15 +51,6 @@ function escapeHtml(str: string): string {
     .replace(/'/g, '&#39;');
 }
 
-function buildQuoteHref(fromCity: string, toCity: string): string {
-  const params = new URLSearchParams({
-    from: fromCity,
-    to: toCity,
-    moveType: 'Long Distance Moving',
-  });
-  return `/get-a-quote/?${params.toString()}`;
-}
-
 export const DEFAULT_POPULAR_ROUTES_CONFIG: PopularRoutesConfig = {
   headingTag: 'DIRECT MOVING ROUTES',
   headingTitle: 'Popular Routes We Frequently Cover from Regina',
@@ -79,28 +70,28 @@ export const DEFAULT_POPULAR_ROUTES_CONFIG: PopularRoutesConfig = {
   ],
   routes: [
     // Within Saskatchewan & Regional Towns
-    { id: 'r-saskatoon', groupId: 'sk-regional', fromCity: 'Regina', toCity: 'Saskatoon', href: buildQuoteHref('Regina, SK', 'Saskatoon, SK'), openInNewTab: false, sortOrder: 1, isActive: true },
+    { id: 'r-saskatoon', groupId: 'sk-regional', fromCity: 'Regina', toCity: 'Saskatoon', href: '/regina-to-saskatoon-movers/', openInNewTab: false, sortOrder: 1, isActive: true },
     { id: 'r-weyburn', groupId: 'sk-regional', fromCity: 'Regina', toCity: 'Weyburn', href: '/movers-in-weyburn/', openInNewTab: false, sortOrder: 2, isActive: true },
-    { id: 'r-estevan', groupId: 'sk-regional', fromCity: 'Regina', toCity: 'Estevan', href: buildQuoteHref('Regina, SK', 'Estevan, SK'), openInNewTab: false, sortOrder: 3, isActive: true },
+    { id: 'r-estevan', groupId: 'sk-regional', fromCity: 'Regina', toCity: 'Estevan', href: '/regina-to-estevan-movers/', openInNewTab: false, sortOrder: 3, isActive: true },
     { id: 'r-yorkton', groupId: 'sk-regional', fromCity: 'Regina', toCity: 'Yorkton', href: '/movers-in-yorkton/', openInNewTab: false, sortOrder: 4, isActive: true },
-    { id: 'r-indian-head', groupId: 'sk-regional', fromCity: 'Regina', toCity: 'Indian Head', href: buildQuoteHref('Regina, SK', 'Indian Head, SK'), openInNewTab: false, sortOrder: 5, isActive: true },
-    { id: 'r-carlyle', groupId: 'sk-regional', fromCity: 'Regina', toCity: 'Carlyle', href: buildQuoteHref('Regina, SK', 'Carlyle, SK'), openInNewTab: false, sortOrder: 6, isActive: true },
-    { id: 'r-rouleau', groupId: 'sk-regional', fromCity: 'Regina', toCity: 'Rouleau', href: buildQuoteHref('Regina, SK', 'Rouleau, SK'), openInNewTab: false, sortOrder: 7, isActive: true },
-    { id: 'r-wilcox', groupId: 'sk-regional', fromCity: 'Regina', toCity: 'Wilcox', href: buildQuoteHref('Regina, SK', 'Wilcox, SK'), openInNewTab: false, sortOrder: 8, isActive: true },
-    { id: 'r-katepwa', groupId: 'sk-regional', fromCity: 'Regina', toCity: 'Katepwa Beach', href: buildQuoteHref('Regina, SK', 'Katepwa Beach, SK'), openInNewTab: false, sortOrder: 9, isActive: true },
+    { id: 'r-indian-head', groupId: 'sk-regional', fromCity: 'Regina', toCity: 'Indian Head', href: '/regina-to-indian-head-movers/', openInNewTab: false, sortOrder: 5, isActive: true },
+    { id: 'r-carlyle', groupId: 'sk-regional', fromCity: 'Regina', toCity: 'Carlyle', href: '/regina-to-carlyle-movers/', openInNewTab: false, sortOrder: 6, isActive: true },
+    { id: 'r-rouleau', groupId: 'sk-regional', fromCity: 'Regina', toCity: 'Rouleau', href: '/regina-to-rouleau-movers/', openInNewTab: false, sortOrder: 7, isActive: true },
+    { id: 'r-wilcox', groupId: 'sk-regional', fromCity: 'Regina', toCity: 'Wilcox', href: '/regina-to-wilcox-movers/', openInNewTab: false, sortOrder: 8, isActive: true },
+    { id: 'r-katepwa', groupId: 'sk-regional', fromCity: 'Regina', toCity: 'Katepwa Beach', href: '/regina-to-katepwa-beach-movers/', openInNewTab: false, sortOrder: 9, isActive: true },
     // Interprovincial & Across Canada
     { id: 'r-calgary', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'Calgary, AB', href: '/how-to-prepare-for-the-long-distance-move-from-regina-to-calgary/', openInNewTab: false, sortOrder: 10, isActive: true },
-    { id: 'r-edmonton', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'Edmonton, AB', href: buildQuoteHref('Regina, SK', 'Edmonton, AB'), openInNewTab: false, sortOrder: 11, isActive: true },
-    { id: 'r-alberta', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'All Alberta', href: buildQuoteHref('Regina, SK', 'Alberta'), openInNewTab: false, sortOrder: 12, isActive: true },
+    { id: 'r-edmonton', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'Edmonton, AB', href: '/regina-to-edmonton-ab-movers/', openInNewTab: false, sortOrder: 11, isActive: true },
+    { id: 'r-alberta', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'All Alberta', href: '/regina-to-alberta-movers/', openInNewTab: false, sortOrder: 12, isActive: true },
     { id: 'r-winnipeg', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'Winnipeg, MB', href: '/moving-from-regina-to-winnipeg-what-changes-in-the-plan/', openInNewTab: false, sortOrder: 13, isActive: true },
-    { id: 'r-vancouver', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'Vancouver, BC', href: buildQuoteHref('Regina, SK', 'Vancouver, BC'), openInNewTab: false, sortOrder: 14, isActive: true },
-    { id: 'r-victoria', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'Victoria, BC', href: buildQuoteHref('Regina, SK', 'Victoria, BC'), openInNewTab: false, sortOrder: 15, isActive: true },
-    { id: 'r-kelowna', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'Kelowna, BC', href: buildQuoteHref('Regina, SK', 'Kelowna, BC'), openInNewTab: false, sortOrder: 16, isActive: true },
-    { id: 'r-surrey', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'Surrey, BC', href: buildQuoteHref('Regina, SK', 'Surrey, BC'), openInNewTab: false, sortOrder: 17, isActive: true },
-    { id: 'r-toronto', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'Toronto, ON', href: buildQuoteHref('Regina, SK', 'Toronto, ON'), openInNewTab: false, sortOrder: 18, isActive: true },
-    { id: 'r-brampton', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'Brampton, ON', href: buildQuoteHref('Regina, SK', 'Brampton, ON'), openInNewTab: false, sortOrder: 19, isActive: true },
-    { id: 'r-ottawa', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'Ottawa, ON', href: buildQuoteHref('Regina, SK', 'Ottawa, ON'), openInNewTab: false, sortOrder: 20, isActive: true },
-    { id: 'r-ontario', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'All Ontario', href: buildQuoteHref('Regina, SK', 'Ontario'), openInNewTab: false, sortOrder: 21, isActive: true },
+    { id: 'r-vancouver', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'Vancouver, BC', href: '/regina-to-vancouver-bc-movers/', openInNewTab: false, sortOrder: 14, isActive: true },
+    { id: 'r-victoria', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'Victoria, BC', href: '/regina-to-victoria-bc-movers/', openInNewTab: false, sortOrder: 15, isActive: true },
+    { id: 'r-kelowna', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'Kelowna, BC', href: '/regina-to-kelowna-bc-movers/', openInNewTab: false, sortOrder: 16, isActive: true },
+    { id: 'r-surrey', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'Surrey, BC', href: '/regina-to-surrey-bc-movers/', openInNewTab: false, sortOrder: 17, isActive: true },
+    { id: 'r-toronto', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'Toronto, ON', href: '/regina-to-toronto-on-movers/', openInNewTab: false, sortOrder: 18, isActive: true },
+    { id: 'r-brampton', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'Brampton, ON', href: '/regina-to-brampton-on-movers/', openInNewTab: false, sortOrder: 19, isActive: true },
+    { id: 'r-ottawa', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'Ottawa, ON', href: '/regina-to-ottawa-on-movers/', openInNewTab: false, sortOrder: 20, isActive: true },
+    { id: 'r-ontario', groupId: 'interprovincial', fromCity: 'Regina', toCity: 'All Ontario', href: '/regina-to-ontario-movers/', openInNewTab: false, sortOrder: 21, isActive: true },
   ],
   ctaTitle: 'Moving to another city or province not listed above?',
   ctaSubtitle: 'We customize direct, safe long-distance moves for any location across Canada.',

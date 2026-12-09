@@ -1,0 +1,99 @@
+{
+  "route": "/regina-to-kelowna-bc-movers",
+  "slug": "regina-to-kelowna-bc-movers",
+  "pageType": "location",
+  "stylesheets": [
+    "/assets/css/style.css?v=2.5",
+    "/assets/css/header.css?v=2.5",
+    "/assets/css/footer.css?v=2.5",
+    "/assets/css/home.css?v=2.5",
+    "/assets/css/content-pages.css?v=2.5",
+    "/assets/css/service-page.css?v=2.5",
+    "/assets/css/responsive.css?v=2.5"
+  ],
+  "inlineStyles": [
+    ".corridor-hero {\n  background: linear-gradient(135deg, #1b1816 0%, #2c2420 55%, #4a1715 100%);\n  color: #ffffff;\n  padding: 64px 0 56px;\n}\n.corridor-hero__eyebrow {\n  display: inline-block;\n  padding: 5px 12px;\n  border-radius: 999px;\n  background: rgba(201, 54, 50, 0.22);\n  border: 1px solid rgba(255, 255, 255, 0.16);\n  color: #fca5a5;\n  font-size: 12px;\n  font-weight: 700;\n  letter-spacing: 0.08em;\n  text-transform: uppercase;\n  margin-bottom: 14px;\n}\n.corridor-hero h1 {\n  font-family: \"Cormorant Garamond\", Georgia, serif;\n  font-size: clamp(32px, 4.4vw, 52px);\n  line-height: 1.12;\n  margin: 0 0 14px;\n  color: #ffffff;\n}\n.corridor-hero p {\n  max-width: 720px;\n  font-size: 16px;\n  line-height: 1.65;\n  color: rgba(255, 255, 255, 0.86);\n  margin: 0 0 24px;\n}\n.corridor-hero__actions {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 12px;\n}\n.corridor-stats {\n  background: #ffffff;\n  border-bottom: 1px solid #e6dfd5;\n  padding: 26px 0;\n}\n.corridor-stats__grid {\n  display: grid;\n  grid-template-columns: repeat(4, minmax(0, 1fr));\n  gap: 16px;\n}\n.corridor-stat-box {\n  background: #faf7f2;\n  border: 1px solid #ede6dc;\n  border-radius: 12px;\n  padding: 16px 18px;\n}\n.corridor-stat-box small {\n  display: block;\n  font-size: 11px;\n  font-weight: 700;\n  text-transform: uppercase;\n  letter-spacing: 0.07em;\n  color: #b92b27;\n  margin-bottom: 4px;\n}\n.corridor-stat-box strong {\n  font-size: 15px;\n  color: #1b1816;\n  line-height: 1.35;\n}\n.corridor-overview {\n  padding: 58px 0;\n  background: #faf7f2;\n}\n.corridor-overview__grid {\n  display: grid;\n  grid-template-columns: 1.1fr 0.9fr;\n  gap: 32px;\n  align-items: center;\n}\n.corridor-overview__img img {\n  width: 100%;\n  height: auto;\n  border-radius: 16px;\n  box-shadow: 0 16px 36px rgba(27, 24, 22, 0.12);\n}\n.corridor-features-grid {\n  display: grid;\n  grid-template-columns: repeat(3, minmax(0, 1fr));\n  gap: 20px;\n  margin-top: 28px;\n}\n.corridor-feature-card {\n  background: #ffffff;\n  border: 1px solid #e6e0d6;\n  border-radius: 14px;\n  padding: 22px;\n}\n.corridor-feature-card h3 {\n  margin: 0 0 8px;\n  font-size: 18px;\n  color: #1b1816;\n}\n.corridor-feature-card p {\n  margin: 0;\n  font-size: 14px;\n  line-height: 1.6;\n  color: #5b554e;\n}\n@media (max-width: 900px) {\n  .corridor-stats__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }\n  .corridor-overview__grid { grid-template-columns: 1fr; }\n  .corridor-features-grid { grid-template-columns: 1fr; }\n}\n@media (max-width: 540px) {\n  .corridor-stats__grid { grid-template-columns: 1fr; }\n}"
+  ],
+  "metadata": {
+    "title": "Regina to Kelowna, BC Movers | Long Distance Moving - Galaxy Movers Regina",
+    "description": "Moving from Regina to Kelowna, BC? Galaxy Movers Regina provides dedicated door-to-door moving, expert packing, wrapped furniture protection, and flat-rate quotes (2–3 Days Direct Okanagan Delivery).",
+    "alternates": {
+      "canonical": "https://galaxymoversregina.ca/regina-to-kelowna-bc-movers/"
+    },
+    "robots": "index, follow",
+    "openGraph": {
+      "title": "Regina to Kelowna, BC Movers | Long Distance Moving - Galaxy Movers Regina",
+      "description": "Moving from Regina to Kelowna, BC? Galaxy Movers Regina provides dedicated door-to-door moving, expert packing, wrapped furniture protection, and flat-rate quotes (2–3 Days Direct Okanagan Delivery).",
+      "url": "https://galaxymoversregina.ca/regina-to-kelowna-bc-movers/",
+      "siteName": "Galaxy Movers Regina",
+      "type": "website",
+      "images": [
+        {
+          "url": "https://galaxymoversregina.ca/assets/images/home/galaxy-movers-regina-moving-truck-rely-on.jpg",
+          "width": 1200,
+          "height": 630
+        }
+      ]
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Regina to Kelowna, BC Movers | Long Distance Moving - Galaxy Movers Regina",
+      "description": "Moving from Regina to Kelowna, BC? Galaxy Movers Regina provides dedicated door-to-door moving, expert packing, wrapped furniture protection, and flat-rate quotes (2–3 Days Direct Okanagan Delivery).",
+      "images": [
+        "https://galaxymoversregina.ca/assets/images/home/galaxy-movers-regina-moving-truck-rely-on.jpg"
+      ]
+    }
+  },
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "serviceType": "Regina to Kelowna, BC Moving Services",
+      "name": "Regina to Kelowna, BC Movers | Long Distance Moving - Galaxy Movers Regina",
+      "description": "Moving from Regina to Kelowna, BC? Galaxy Movers Regina provides dedicated door-to-door moving, expert packing, wrapped furniture protection, and flat-rate quotes (2–3 Days Direct Okanagan Delivery).",
+      "url": "https://galaxymoversregina.ca/regina-to-kelowna-bc-movers/",
+      "provider": {
+        "@type": "MovingCompany",
+        "name": "Galaxy Movers Regina",
+        "telephone": "+1-306-450-0708",
+        "email": "galaxymoversregina@outlook.com",
+        "url": "https://galaxymoversregina.ca/"
+      },
+      "areaServed": [
+        "Regina, SK",
+        "Kelowna, BC"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does moving from Regina to Kelowna, BC take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our dedicated Regina to Kelowna, BC route covers ~1,340 km along Trans-Canada Hwy 1 & Highway 97A (Okanagan), with typical delivery in 2–3 Days Direct Okanagan Delivery. We provide confirmed loading and arrival windows for every booking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost to move from Regina to Kelowna, BC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Typical moves from Regina to Kelowna, BC range around $3,600 – $7,800 (flat-rate estimate) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you include packing, furniture disassembly, and insurance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every Regina to Kelowna, BC relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance."
+          }
+        }
+      ]
+    }
+  ],
+  "contentHtml": "<main class=\"premium-service-page corridor-route-page\">\n  <section class=\"corridor-hero\">\n    <div class=\"site-container\">\n      <span class=\"corridor-hero__eyebrow\">Interprovincial &amp; Across Canada &middot; Direct Corridor</span>\n      <h1>Regina to Kelowna, BC Movers</h1>\n      <p>Dedicated moving service from Regina into Kelowna, West Kelowna, Vernon, and Penticton across the Okanagan Valley. Count on Galaxy Movers Regina Ltd. for punctual pickup in Regina, quilted blanket wrapping, and direct delivery straight to your new address in Kelowna, BC.</p>\n      <div class=\"corridor-hero__actions\">\n        <a href=\"/get-a-quote/?from=Regina%2C%20SK&amp;to=Kelowna%2C%20BC&amp;moveType=Long%20Distance%20Moving\" class=\"button button--primary button--glow\">Get Instant Quote for This Route &rarr;</a>\n        <a href=\"tel:3064500708\" class=\"button button--outline\" style=\"color:#fff;border-color:rgba(255,255,255,0.45);\">Call (306) 450-0708</a>\n        <a href=\"/long-distance-moving-and-packing/\" class=\"button button--outline\" style=\"color:#fff;border-color:rgba(255,255,255,0.28);\">&larr; All Popular Routes</a>\n      </div>\n    </div>\n  </section>\n\n  <section class=\"corridor-stats\">\n    <div class=\"site-container\">\n      <div class=\"corridor-stats__grid\">\n        <div class=\"corridor-stat-box\">\n          <small>Corridor Route</small>\n          <strong>Regina, SK &rarr; Kelowna, BC</strong>\n        </div>\n        <div class=\"corridor-stat-box\">\n          <small>Approx. Distance</small>\n          <strong>~1,340 km via Trans-Canada Hwy 1 &amp; Highway 97A (Okanagan)</strong>\n        </div>\n        <div class=\"corridor-stat-box\">\n          <small>Delivery Schedule</small>\n          <strong>2–3 Days Direct Okanagan Delivery</strong>\n        </div>\n        <div class=\"corridor-stat-box\">\n          <small>Estimated Pricing</small>\n          <strong>$3,600 – $7,800 (flat-rate estimate)</strong>\n        </div>\n      </div>\n    </div>\n  </section>\n\n  <section class=\"corridor-overview\">\n    <div class=\"site-container\">\n      <div class=\"corridor-overview__grid\">\n        <div>\n          <p class=\"eyebrow\">Seamless Door-to-Door Service</p>\n          <h2>Trusted Long-Distance &amp; Regional Moving from Regina to Kelowna, BC</h2>\n          <p>Relocating between Regina and Kelowna, BC is smoother when one experienced team handles your entire move from start to finish. Unlike consolidated freight brokers that transfer boxes multiple times at roadside warehouses, our crew loads your belongings directly onto our clean, equipped truck and drives them safely along Trans-Canada Hwy 1 &amp; Highway 97A (Okanagan).</p>\n          <p>Whether you are moving a studio apartment, multi-bedroom house, commercial office, or heavy appliances, we pad every corner, protect flooring with clean runners, label boxes room-by-room, and reassemble beds and large fixtures upon arrival in Kelowna, BC.</p>\n          <div style=\"margin-top:20px;display:flex;gap:12px;flex-wrap:wrap;\">\n            <a href=\"/get-a-quote/?from=Regina%2C%20SK&amp;to=Kelowna%2C%20BC&amp;moveType=Long%20Distance%20Moving\" class=\"button button--primary\">Calculate Regina &rarr; Kelowna, BC Price</a>\n            <a href=\"/contact-us/\" class=\"button button--outline\">Speak With Dispatch</a>\n          </div>\n        </div>\n        <div class=\"corridor-overview__img\">\n          <img src=\"/assets/images/home/galaxy-movers-regina-moving-truck-rely-on.jpg\" alt=\"Galaxy Movers Regina truck serving Regina to Kelowna, BC route\" width=\"600\" height=\"400\" loading=\"lazy\" />\n        </div>\n      </div>\n\n      <div class=\"corridor-features-grid\">\n        <div class=\"corridor-feature-card\">\n          <h3>Dedicated Direct Truck</h3>\n          <p>Your furniture and cartons travel securely from Regina to Kelowna, BC without mixed-load delays or unexpected warehouse handoffs.</p>\n        </div>\n        <div class=\"corridor-feature-card\">\n          <h3>Full Packing &amp; Blanket Wrap</h3>\n          <p>Double-walled cartons, shrink wrap, mattress bags, and heavy quilted blankets protect fragile glassware, TVs, and heirlooms in transit.</p>\n        </div>\n        <div class=\"corridor-feature-card\">\n          <h3>Upfront Flat-Rate Estimates</h3>\n          <p>Clear quotes tailored to your exact inventory, origin pickup in Regina, and destination access in Kelowna, BC — zero hidden fees.</p>\n        </div>\n      </div>\n    </div>\n  </section>\n\n  <section class=\"section-padding svc-faq-section\" style=\"background: var(--surface);\">\n    <div class=\"container\" style=\"max-width: 1100px;\">\n      <div class=\"section-header\" style=\"text-align: center; max-width: 850px; margin: 0 auto 3rem auto;\">\n        <span class=\"badge-pill\">\n          <span class=\"badge-dot\"></span>\n          Route Answers\n        </span>\n        <h2>Frequently Asked Questions: Regina to <span>Kelowna, BC</span></h2>\n        <p>Key details on transit schedules, pricing, and packing protection for moves along the Regina–Kelowna, BC corridor.</p>\n      </div>\n      <div class=\"svc-faq-accordion\">\n<div class=\"svc-faq-card is-active\">\n  <h3>\n    <button type=\"button\" class=\"svc-faq-btn\" aria-expanded=\"true\" aria-controls=\"svc-faq-ans-0\" data-svc-faq-toggle=\"\">\n      <span class=\"svc-faq-q-text\">How long does moving from Regina to Kelowna, BC take?</span>\n      <span class=\"svc-faq-icon\" aria-hidden=\"true\">\n        <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><line x1=\"12\" y1=\"5\" x2=\"12\" y2=\"19\"></line><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line></svg>\n      </span>\n    </button>\n  </h3>\n  <div class=\"svc-faq-answer\" id=\"svc-faq-ans-0\">\n    <p>Our dedicated Regina to Kelowna, BC route covers ~1,340 km along Trans-Canada Hwy 1 &amp; Highway 97A (Okanagan), with typical delivery in 2–3 Days Direct Okanagan Delivery. We provide confirmed loading and arrival windows for every booking.</p>\n  </div>\n</div>\n<div class=\"svc-faq-card\">\n  <h3>\n    <button type=\"button\" class=\"svc-faq-btn\" aria-expanded=\"false\" aria-controls=\"svc-faq-ans-1\" data-svc-faq-toggle=\"\">\n      <span class=\"svc-faq-q-text\">How much does it cost to move from Regina to Kelowna, BC?</span>\n      <span class=\"svc-faq-icon\" aria-hidden=\"true\">\n        <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><line x1=\"12\" y1=\"5\" x2=\"12\" y2=\"19\"></line><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line></svg>\n      </span>\n    </button>\n  </h3>\n  <div class=\"svc-faq-answer\" id=\"svc-faq-ans-1\" hidden=\"\">\n    <p>Typical moves from Regina to Kelowna, BC range around $3,600 – $7,800 (flat-rate estimate) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.</p>\n  </div>\n</div>\n<div class=\"svc-faq-card\">\n  <h3>\n    <button type=\"button\" class=\"svc-faq-btn\" aria-expanded=\"false\" aria-controls=\"svc-faq-ans-2\" data-svc-faq-toggle=\"\">\n      <span class=\"svc-faq-q-text\">Do you include packing, furniture disassembly, and insurance?</span>\n      <span class=\"svc-faq-icon\" aria-hidden=\"true\">\n        <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><line x1=\"12\" y1=\"5\" x2=\"12\" y2=\"19\"></line><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line></svg>\n      </span>\n    </button>\n  </h3>\n  <div class=\"svc-faq-answer\" id=\"svc-faq-ans-2\" hidden=\"\">\n    <p>Yes. Every Regina to Kelowna, BC relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.</p>\n  </div>\n</div>\n      </div>\n    </div>\n  </section>\n</main>"
+}

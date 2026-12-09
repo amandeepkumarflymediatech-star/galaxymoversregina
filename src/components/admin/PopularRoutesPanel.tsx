@@ -234,16 +234,16 @@ export default function PopularRoutesPanel({
           <div className="admin-grid-2">
             <div className="admin-field">
               <label>Primary CTA Button Text &amp; URL</label>
-              <div style={{ display: 'flex', gap: 8 }}>
+              <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
                 <input
                   className="admin-input"
-                  style={{ flex: 1 }}
+                  style={{ flex: 1, minWidth: 160 }}
                   value={config.ctaPrimaryText}
                   onChange={(e) => setConfig({ ...config, ctaPrimaryText: e.target.value })}
                 />
                 <input
                   className="admin-input"
-                  style={{ flex: 1 }}
+                  style={{ flex: 1, minWidth: 160 }}
                   value={config.ctaPrimaryHref}
                   onChange={(e) => setConfig({ ...config, ctaPrimaryHref: e.target.value })}
                 />
@@ -251,16 +251,16 @@ export default function PopularRoutesPanel({
             </div>
             <div className="admin-field">
               <label>Phone CTA Text &amp; Link</label>
-              <div style={{ display: 'flex', gap: 8 }}>
+              <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
                 <input
                   className="admin-input"
-                  style={{ flex: 1 }}
+                  style={{ flex: 1, minWidth: 160 }}
                   value={config.ctaPhoneText}
                   onChange={(e) => setConfig({ ...config, ctaPhoneText: e.target.value })}
                 />
                 <input
                   className="admin-input"
-                  style={{ flex: 1 }}
+                  style={{ flex: 1, minWidth: 160 }}
                   value={config.ctaPhoneHref}
                   onChange={(e) => setConfig({ ...config, ctaPhoneHref: e.target.value })}
                 />
