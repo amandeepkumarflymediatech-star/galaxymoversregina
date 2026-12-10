@@ -181,6 +181,7 @@ export default function AdminDashboard({ initialAuth }: AdminDashboardProps) {
   // --- SEO ---
   const [seoSearch, setSeoSearch] = useState('');
   const [seoTypeFilter, setSeoTypeFilter] = useState('all');
+  const [seoRobotsFilter, setSeoRobotsFilter] = useState<'all' | 'index' | 'noindex'>('all');
   const [seoEditorTab, setSeoEditorTab] = useState<'meta' | 'faqs' | 'schema'>('meta');
   const [editingSeo, setEditingSeo] = useState<{
     isNew?: boolean;
@@ -834,6 +835,25 @@ export default function AdminDashboard({ initialAuth }: AdminDashboardProps) {
     }
   };
 
+  const handleToggleSeoRobots = async (route: string, currentRobots: string) => {
+    const isNoIndex = (currentRobots || '').toLowerCase().includes('noindex');
+    const nextRobots = isNoIndex ? 'index, follow' : 'noindex, nofollow';
+    const res = await fetch('/api/admin/seo/', {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ route, robots: nextRobots }),
+    });
+    const data = await res.json();
+    if (res.ok) {
+      setAllPages((prev) =>
+        prev.map((p) => (p.route === route ? { ...p, robots: nextRobots } : p))
+      );
+      showToast(`${route} set to "${nextRobots}"`);
+    } else {
+      showToast(data.error || 'Failed to update robots setting.', 'error');
+    }
+  };
+
   const handleDeleteSeo = async (route: string) => {
     if (route === '/') return;
     if (!window.confirm(`Delete page & SEO entry "${route}"?`)) return;
@@ -1058,12 +1078,15 @@ export default function AdminDashboard({ initialAuth }: AdminDashboardProps) {
     const q = seoSearch.trim().toLowerCase();
     return allPages.filter((p) => {
       if (seoTypeFilter !== 'all' && p.pageType !== seoTypeFilter) return false;
+      const isNoIndex = (p.robots || '').toLowerCase().includes('noindex');
+      if (seoRobotsFilter === 'noindex' && !isNoIndex) return false;
+      if (seoRobotsFilter === 'index' && isNoIndex) return false;
       if (q && !`${p.route} ${p.title} ${p.metaDescription}`.toLowerCase().includes(q)) {
         return false;
       }
       return true;
     });
-  }, [allPages, seoTypeFilter, seoSearch]);
+  }, [allPages, seoTypeFilter, seoRobotsFilter, seoSearch]);
 
   const mediaFolders = useMemo(() => {
     return Array.from(new Set(mediaAssets.map((m) => m.folder))).sort();
@@ -1949,11 +1972,16 @@ export default function AdminDashboard({ initialAuth }: AdminDashboardProps) {
                       </div>
                       <div className="admin-field">
                         <label>Robots</label>
-                        <input
-                          className="admin-input"
-                          value={editingPage.robots}
+                        <select
+                          className="admin-select"
+                          value={editingPage.robots || 'index, follow'}
                           onChange={(e) => setEditingPage({ ...editingPage, robots: e.target.value })}
-                        />
+                        >
+                          <option value="index, follow">index, follow</option>
+                          <option value="noindex, nofollow">noindex, nofollow</option>
+                          <option value="noindex, follow">noindex, follow</option>
+                          <option value="index, nofollow">index, nofollow</option>
+                        </select>
                       </div>
                     </div>
                     <MediaImageField
@@ -2435,11 +2463,16 @@ export default function AdminDashboard({ initialAuth }: AdminDashboardProps) {
 
                     <div className="admin-field">
                       <label>Robots</label>
-                      <input
-                        className="admin-input"
+                      <select
+                        className="admin-select"
                         value={editingBlog.robots || 'index, follow'}
                         onChange={(e) => setEditingBlog({ ...editingBlog, robots: e.target.value })}
-                      />
+                      >
+                        <option value="index, follow">index, follow</option>
+                        <option value="noindex, nofollow">noindex, nofollow</option>
+                        <option value="noindex, follow">noindex, follow</option>
+                        <option value="index, nofollow">index, nofollow</option>
+                      </select>
                     </div>
 
                     <MediaImageField
@@ -2733,6 +2766,19 @@ export default function AdminDashboard({ initialAuth }: AdminDashboardProps) {
                       <option value="blog-index">Blog Index</option>
                       <option value="blog-post">Blog Post</option>
                     </select>
+                    <select
+                      className="admin-select"
+                      style={{ maxWidth: 200 }}
+                      value={seoRobotsFilter}
+                      onChange={(e) => {
+                        setSeoRobotsFilter(e.target.value as 'all' | 'index' | 'noindex');
+                        setSeoListPage(1);
+                      }}
+                    >
+                      <option value="all">All Index Status</option>
+                      <option value="index">Indexed (index, follow)</option>
+                      <option value="noindex">Noindex (noindex, nofollow)</option>
+                    </select>
                   </div>
                   <button type="button" className="admin-btn admin-btn--primary" onClick={openNewSeo}>
                     + New SEO Page
@@ -2745,7 +2791,7 @@ export default function AdminDashboard({ initialAuth }: AdminDashboardProps) {
                       <tr>
                         <th>Route &amp; Type</th>
                         <th>Meta Title &amp; Description</th>
-                        <th>JSON-LD</th>
+                        <th>Indexing &amp; Schema</th>
                         <th>Action</th>
                       </tr>
                     </thead>
@@ -2766,8 +2812,21 @@ export default function AdminDashboard({ initialAuth }: AdminDashboardProps) {
                               )}
                             </div>
                           </td>
-                          <td data-label="JSON-LD">
+                          <td data-label="Indexing & Schema">
                             <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+                              <button
+                                type="button"
+                                className={`admin-badge ${
+                                  (p.robots || '').toLowerCase().includes('noindex')
+                                    ? 'admin-badge--warn'
+                                    : 'admin-badge--ok'
+                                }`}
+                                style={{ border: 0, cursor: 'pointer' }}
+                                title="Click to toggle index, follow / noindex, nofollow"
+                                onClick={() => handleToggleSeoRobots(p.route, p.robots)}
+                              >
+                                {p.robots || 'index, follow'}
+                              </button>
                               <span className="admin-badge">{p.jsonLdCount} schema(s)</span>
                               <span
                                 className={`admin-badge ${
@@ -2986,11 +3045,16 @@ export default function AdminDashboard({ initialAuth }: AdminDashboardProps) {
                       </div>
                       <div className="admin-field">
                         <label>Robots</label>
-                        <input
-                          className="admin-input"
-                          value={editingSeo.robots}
+                        <select
+                          className="admin-select"
+                          value={editingSeo.robots || 'index, follow'}
                           onChange={(e) => setEditingSeo({ ...editingSeo, robots: e.target.value })}
-                        />
+                        >
+                          <option value="index, follow">index, follow</option>
+                          <option value="noindex, nofollow">noindex, nofollow</option>
+                          <option value="noindex, follow">noindex, follow</option>
+                          <option value="index, nofollow">index, nofollow</option>
+                        </select>
                       </div>
                     </div>
 

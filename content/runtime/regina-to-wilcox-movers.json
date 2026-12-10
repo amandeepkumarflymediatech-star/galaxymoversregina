@@ -20,7 +20,7 @@
     "alternates": {
       "canonical": "https://galaxymoversregina.ca/regina-to-wilcox-movers/"
     },
-    "robots": "index, follow",
+    "robots": "noindex, nofollow",
     "openGraph": {
       "title": "Regina to Wilcox Movers | Long Distance Moving - Galaxy Movers Regina",
       "description": "Moving from Regina to Wilcox, SK? Galaxy Movers Regina provides dedicated door-to-door moving, expert packing, wrapped furniture protection, and flat-rate quotes (Same-Day Quick Relocation (~30 mins)).",

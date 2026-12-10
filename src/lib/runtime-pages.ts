@@ -54,6 +54,7 @@ interface SitePageRow extends RowDataPacket {
   inline_styles_json: string[] | string;
   content_html: string;
   canonical: string | null;
+  robots: string | null;
   sitemap_lastmod: string | null;
   sitemap_changefreq: string | null;
   sitemap_priority: string | number | null;
@@ -157,28 +158,43 @@ export async function getRuntimePageByRoute(rawRoute: string): Promise<RuntimePa
 
 type ChangeFreq = 'always' | 'hourly' | 'daily' | 'weekly' | 'monthly' | 'yearly' | 'never';
 
+function isNoIndexRobots(robotsVal: string | null | undefined): boolean {
+  return (robotsVal || '').toLowerCase().includes('noindex');
+}
+
 export async function getSitemapEntries(): Promise<MetadataRoute.Sitemap> {
   if (isMySqlConfigured()) {
     try {
       const pool = getPool();
       const [rows] = await pool.query<SitePageRow[]>(
-        `SELECT route, canonical, page_type, sitemap_lastmod, sitemap_changefreq, sitemap_priority
+        `SELECT route, canonical, robots, metadata_json, page_type, sitemap_lastmod, sitemap_changefreq, sitemap_priority
          FROM site_pages
          WHERE page_type != 'blog-category'
          ORDER BY route ASC`
       );
       if (rows.length > 0) {
-        return rows.map((r) => {
-          const fallbackUrl =
-            r.route === '/' ? 'https://galaxymoversregina.ca/' : `https://galaxymoversregina.ca${r.route}/`;
-          const priority = r.sitemap_priority !== null ? Number(r.sitemap_priority) : 0.7;
-          return {
-            url: r.canonical || fallbackUrl,
-            lastModified: r.sitemap_lastmod || undefined,
-            changeFrequency: (r.sitemap_changefreq || 'weekly') as ChangeFreq,
-            priority: Number.isFinite(priority) ? priority : 0.7,
-          };
-        });
+        return rows
+          .filter((r) => {
+            let metaRobots = r.robots || '';
+            if (!metaRobots && r.metadata_json) {
+              try {
+                const parsed = parseJsonColumn<RuntimePage['metadata']>(r.metadata_json);
+                metaRobots = parsed?.robots || '';
+              } catch {}
+            }
+            return !isNoIndexRobots(metaRobots);
+          })
+          .map((r) => {
+            const fallbackUrl =
+              r.route === '/' ? 'https://galaxymoversregina.ca/' : `https://galaxymoversregina.ca${r.route}/`;
+            const priority = r.sitemap_priority !== null ? Number(r.sitemap_priority) : 0.7;
+            return {
+              url: r.canonical || fallbackUrl,
+              lastModified: r.sitemap_lastmod || undefined,
+              changeFrequency: (r.sitemap_changefreq || 'weekly') as ChangeFreq,
+              priority: Number.isFinite(priority) ? priority : 0.7,
+            };
+          });
       }
     } catch (err) {
       console.warn('[MySQL] Falling back to local seo-manifest.json for sitemap:', err instanceof Error ? err.message : err);
@@ -197,6 +213,12 @@ export async function getSitemapEntries(): Promise<MetadataRoute.Sitemap> {
 
   for (const r of routes) {
     if (r.pageType === 'blog-category') continue;
+    const page = await getRuntimePageByRoute(r.route);
+    if (page && isNoIndexRobots(page.metadata?.robots)) {
+      seen.add(r.route);
+      continue;
+    }
+
     const m = manifestByRoute.get(r.route);
     if (m) {
       seen.add(r.route);
@@ -207,9 +229,7 @@ export async function getSitemapEntries(): Promise<MetadataRoute.Sitemap> {
         changeFrequency: (m.sitemap?.changefreq || 'weekly') as ChangeFreq,
         priority: Number.isFinite(priority) ? priority : 0.7,
       });
-    } else {
-      const page = await getRuntimePageByRoute(r.route);
-      if (!page) continue;
+    } else if (page) {
       seen.add(r.route);
       const fallbackUrl =
         page.route === '/' ? 'https://galaxymoversregina.ca/' : `https://galaxymoversregina.ca${page.route}/`;

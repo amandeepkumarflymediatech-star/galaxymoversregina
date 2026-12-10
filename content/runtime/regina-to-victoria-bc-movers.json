@@ -16,80 +16,80 @@
   ],
   "metadata": {
     "title": "Regina to Victoria, BC Movers | Long Distance Moving - Galaxy Movers Regina",
-    "description": "Moving from Regina to Victoria, BC? Galaxy Movers Regina provides dedicated door-to-door moving, expert packing, wrapped furniture protection, and flat-rate quotes (3–4 Days Coordinated Island Delivery).",
-    "alternates": {
-      "canonical": "https://galaxymoversregina.ca/regina-to-victoria-bc-movers/"
-    },
-    "robots": "index, follow",
-    "openGraph": {
+    "robots": "noindex, nofollow",
+    "twitter": {
+      "card": "summary_large_image",
       "title": "Regina to Victoria, BC Movers | Long Distance Moving - Galaxy Movers Regina",
-      "description": "Moving from Regina to Victoria, BC? Galaxy Movers Regina provides dedicated door-to-door moving, expert packing, wrapped furniture protection, and flat-rate quotes (3–4 Days Coordinated Island Delivery).",
+      "images": [
+        "https://galaxymoversregina.ca/assets/images/home/galaxy-movers-regina-moving-truck-rely-on.jpg"
+      ],
+      "description": "Moving from Regina to Victoria, BC? Galaxy Movers Regina provides dedicated door-to-door moving, expert packing, wrapped furniture protection, and flat-rate quotes (3–4 Days Coordinated Island Delivery)."
+    },
+    "openGraph": {
       "url": "https://galaxymoversregina.ca/regina-to-victoria-bc-movers/",
-      "siteName": "Galaxy Movers Regina",
       "type": "website",
+      "title": "Regina to Victoria, BC Movers | Long Distance Moving - Galaxy Movers Regina",
       "images": [
         {
           "url": "https://galaxymoversregina.ca/assets/images/home/galaxy-movers-regina-moving-truck-rely-on.jpg",
           "width": 1200,
           "height": 630
         }
-      ]
+      ],
+      "siteName": "Galaxy Movers Regina",
+      "description": "Moving from Regina to Victoria, BC? Galaxy Movers Regina provides dedicated door-to-door moving, expert packing, wrapped furniture protection, and flat-rate quotes (3–4 Days Coordinated Island Delivery)."
     },
-    "twitter": {
-      "card": "summary_large_image",
-      "title": "Regina to Victoria, BC Movers | Long Distance Moving - Galaxy Movers Regina",
-      "description": "Moving from Regina to Victoria, BC? Galaxy Movers Regina provides dedicated door-to-door moving, expert packing, wrapped furniture protection, and flat-rate quotes (3–4 Days Coordinated Island Delivery).",
-      "images": [
-        "https://galaxymoversregina.ca/assets/images/home/galaxy-movers-regina-moving-truck-rely-on.jpg"
-      ]
-    }
+    "alternates": {
+      "canonical": "https://galaxymoversregina.ca/regina-to-victoria-bc-movers/"
+    },
+    "description": "Moving from Regina to Victoria, BC? Galaxy Movers Regina provides dedicated door-to-door moving, expert packing, wrapped furniture protection, and flat-rate quotes (3–4 Days Coordinated Island Delivery)."
   },
   "jsonLd": [
     {
-      "@context": "https://schema.org",
-      "@type": "Service",
-      "serviceType": "Regina to Victoria, BC Moving Services",
-      "name": "Regina to Victoria, BC Movers | Long Distance Moving - Galaxy Movers Regina",
-      "description": "Moving from Regina to Victoria, BC? Galaxy Movers Regina provides dedicated door-to-door moving, expert packing, wrapped furniture protection, and flat-rate quotes (3–4 Days Coordinated Island Delivery).",
       "url": "https://galaxymoversregina.ca/regina-to-victoria-bc-movers/",
+      "name": "Regina to Victoria, BC Movers | Long Distance Moving - Galaxy Movers Regina",
+      "@type": "Service",
+      "@context": "https://schema.org",
       "provider": {
-        "@type": "MovingCompany",
+        "url": "https://galaxymoversregina.ca/",
         "name": "Galaxy Movers Regina",
-        "telephone": "+1-306-450-0708",
+        "@type": "MovingCompany",
         "email": "galaxymoversregina@outlook.com",
-        "url": "https://galaxymoversregina.ca/"
+        "telephone": "+1-306-450-0708"
       },
       "areaServed": [
         "Regina, SK",
         "Victoria, BC"
-      ]
+      ],
+      "description": "Moving from Regina to Victoria, BC? Galaxy Movers Regina provides dedicated door-to-door moving, expert packing, wrapped furniture protection, and flat-rate quotes (3–4 Days Coordinated Island Delivery).",
+      "serviceType": "Regina to Victoria, BC Moving Services"
     },
     {
-      "@context": "https://schema.org",
       "@type": "FAQPage",
+      "@context": "https://schema.org",
       "mainEntity": [
         {
-          "@type": "Question",
           "name": "How long does moving from Regina to Victoria, BC take?",
+          "@type": "Question",
           "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Our dedicated Regina to Victoria, BC route covers ~1,830 km along Trans-Canada Hwy 1 & BC Ferries (Vancouver Island), with typical delivery in 3–4 Days Coordinated Island Delivery. We provide confirmed loading and arrival windows for every booking."
+            "text": "Our dedicated Regina to Victoria, BC route covers ~1,830 km along Trans-Canada Hwy 1 & BC Ferries (Vancouver Island), with typical delivery in 3–4 Days Coordinated Island Delivery. We provide confirmed loading and arrival windows for every booking.",
+            "@type": "Answer"
           }
         },
         {
-          "@type": "Question",
           "name": "How much does it cost to move from Regina to Victoria, BC?",
+          "@type": "Question",
           "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Typical moves from Regina to Victoria, BC range around $4,600 – $9,500 (including ferry routing) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708."
+            "text": "Typical moves from Regina to Victoria, BC range around $4,600 – $9,500 (including ferry routing) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.",
+            "@type": "Answer"
           }
         },
         {
-          "@type": "Question",
           "name": "Do you include packing, furniture disassembly, and insurance?",
+          "@type": "Question",
           "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Every Regina to Victoria, BC relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance."
+            "text": "Yes. Every Regina to Victoria, BC relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.",
+            "@type": "Answer"
           }
         }
       ]

@@ -20,7 +20,7 @@
     "alternates": {
       "canonical": "https://galaxymoversregina.ca/regina-to-ottawa-on-movers/"
     },
-    "robots": "index, follow",
+    "robots": "noindex, nofollow",
     "openGraph": {
       "title": "Regina to Ottawa, ON Movers | Long Distance Moving - Galaxy Movers Regina",
       "description": "Moving from Regina to Ottawa, ON? Galaxy Movers Regina provides dedicated door-to-door moving, expert packing, wrapped furniture protection, and flat-rate quotes (4–6 Days Direct Capital Corridor).",

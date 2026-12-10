@@ -124,6 +124,42 @@ export async function PUT(req: NextRequest) {
   }
 }
 
+export async function PATCH(req: NextRequest) {
+  const authErr = await requireAdminApi();
+  if (authErr) return authErr;
+
+  try {
+    const body = (await req.json()) as { route?: string; robots?: string };
+    if (!body.route || !body.robots) {
+      return NextResponse.json({ error: 'route and robots are required.' }, { status: 400 });
+    }
+    const existing = await getRuntimePageByRoute(body.route);
+    if (!existing) {
+      return NextResponse.json({ error: 'Page not found.' }, { status: 404 });
+    }
+    const updated = await updatePageSeo(existing.route, {
+      title: existing.metadata?.title || 'Galaxy Movers Regina',
+      metaDescription: existing.metadata?.description || '',
+      canonical: existing.metadata?.alternates?.canonical || '',
+      robots: body.robots.trim(),
+    });
+    if (!updated) {
+      return NextResponse.json({ error: 'Page not found.' }, { status: 404 });
+    }
+    revalidatePath('/', 'layout');
+    revalidatePath(updated.route === '/' ? '/' : `${updated.route}/`);
+    revalidatePath('/sitemap.xml');
+    revalidatePath('/llms.txt');
+    revalidatePath('/llms.text');
+    return NextResponse.json({ ok: true, route: updated.route, robots: updated.metadata?.robots });
+  } catch (err) {
+    return NextResponse.json(
+      { error: err instanceof Error ? err.message : 'Failed to update robots directive.' },
+      { status: 400 }
+    );
+  }
+}
+
 export async function DELETE(req: NextRequest) {
   const authErr = await requireAdminApi();
   if (authErr) return authErr;

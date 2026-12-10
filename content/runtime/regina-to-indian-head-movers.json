@@ -20,7 +20,7 @@
     "alternates": {
       "canonical": "https://galaxymoversregina.ca/regina-to-indian-head-movers/"
     },
-    "robots": "index, follow",
+    "robots": "noindex, nofollow",
     "openGraph": {
       "title": "Regina to Indian Head Movers | Long Distance Moving - Galaxy Movers Regina",
       "description": "Moving from Regina to Indian Head, SK? Galaxy Movers Regina provides dedicated door-to-door moving, expert packing, wrapped furniture protection, and flat-rate quotes (Same-Day Express Move (~45 mins drive)).",

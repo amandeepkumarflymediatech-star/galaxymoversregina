@@ -20,7 +20,7 @@
     "alternates": {
       "canonical": "https://galaxymoversregina.ca/regina-to-carlyle-movers/"
     },
-    "robots": "index, follow",
+    "robots": "noindex, nofollow",
     "openGraph": {
       "title": "Regina to Carlyle Movers | Long Distance Moving - Galaxy Movers Regina",
       "description": "Moving from Regina to Carlyle, SK? Galaxy Movers Regina provides dedicated door-to-door moving, expert packing, wrapped furniture protection, and flat-rate quotes (Same-Day Direct Delivery (~2.2 hrs drive)).",
