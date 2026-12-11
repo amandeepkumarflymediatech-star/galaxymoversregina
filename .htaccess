@@ -1,0 +1,25 @@
+# Apache / LiteSpeed URL Normalization Guard for Galaxy Movers Regina
+# Redirects repeated slashes (////, //////////?), dangling empty ?, backslashes,
+# and disallowed special characters in any URL path to /404/ before proxying.
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Allow /404/ destination itself to load cleanly
+  RewriteCond %{REQUEST_URI} ^/404/?$
+  RewriteCond %{QUERY_STRING} ^$
+  RewriteRule ^ - [L]
+
+  # Allow Next.js static chunks, public assets, API endpoints, and SEO root files
+  RewriteCond %{REQUEST_URI} ^/(_next|assets|api)/ [OR]
+  RewriteCond %{REQUEST_URI} ^/(sitemap\.xml|robots\.txt|llms\.txt|llms\.text|favicon\.ico)$
+  RewriteRule ^ - [L]
+
+  # 1. Repeated slashes anywhere in the raw HTTP request line (e.g. ////, //////////?, /page///)
+  RewriteCond %{THE_REQUEST} ^(?:GET|HEAD)\s+[^\s?]*//+ [NC,OR]
+  # 2. Empty trailing question mark (e.g. /?, /page/?, //////////?)
+  RewriteCond %{THE_REQUEST} ^(?:GET|HEAD)\s+[^\s?]+\?\s [NC,OR]
+  # 3. Disallowed special characters or backslashes in raw URL path (outside [a-zA-Z0-9-_/])
+  RewriteCond %{THE_REQUEST} ^(?:GET|HEAD)\s+/[^\s?]*[^a-zA-Z0-9\-_/\s?]
+  RewriteRule ^ /404/ [R=302,L,QSD]
+</IfModule>
