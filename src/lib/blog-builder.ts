@@ -205,7 +205,7 @@ export function buildBlogPostHtml(fields: BlogPostFields): string {
                     </p>
                 </div>
                 <div class="blog-cta-banner__actions">
-                    <a href="/contact-us/" class="blog-cta-btn-primary">
+                    <a href="/get-a-quote/" class="blog-cta-btn-primary">
                         <span>Get Free Quote</span>
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
@@ -231,7 +231,7 @@ export function buildBlogPostHtml(fields: BlogPostFields): string {
                     </div>
                 </a>
                 <div style="font-size: 12px; color: #94a3b8; margin-bottom: 16px;">Mon - Sun: 7:00 AM - 9:00 PM</div>
-                <a href="/contact-us/" class="blog-cta-btn-primary" style="width: 100%; justify-content: center; box-shadow: none;">
+                <a href="/get-a-quote/" class="blog-cta-btn-primary" style="width: 100%; justify-content: center; box-shadow: none;">
                     Request Moving Quote &rarr;
                 </a>
             </div>

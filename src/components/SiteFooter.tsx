@@ -191,6 +191,17 @@ export default function SiteFooter({ siteGlobals }: { siteGlobals: SiteGlobalsCo
       <div className="footer-bottom">
         <div className="site-container footer-bottom__inner">
           <p>{footer.copyright}</p>
+          <p className="footer-bottom__credit">
+            Designed &amp; Marketed by{' '}
+            <a
+              href="https://flymediatech.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-bottom__brand-link"
+            >
+              Flymedia Technology
+            </a>
+          </p>
         </div>
       </div>
     </footer>

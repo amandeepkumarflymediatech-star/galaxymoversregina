@@ -266,4 +266,27 @@
         overflow-wrap: anywhere;
     }
 
+    .footer-bottom__inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 8px;
+    }
+
+}
+
+.footer-bottom__credit {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.footer-bottom__brand-link {
+    color: #FF8E65;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 160ms ease;
+}
+
+.footer-bottom__brand-link:hover,
+.footer-bottom__brand-link:focus-visible {
+    color: #FFFFFF;
+    text-decoration: underline;
 }

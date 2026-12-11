@@ -73,13 +73,14 @@
 
     .nav-toggle__icon span {
         display: block;
-        height: 1px;
-        background: var(--heading);
+        height: 2px;
+        background: #FFFFFF;
+        border-radius: 2px;
         transition: transform 160ms ease, opacity 160ms ease;
     }
 
     .nav-toggle[aria-expanded="true"] .nav-toggle__icon span:nth-child(1) {
-        transform: translateY(5px) rotate(45deg);
+        transform: translateY(6px) rotate(45deg);
     }
 
     .nav-toggle[aria-expanded="true"] .nav-toggle__icon span:nth-child(2) {
@@ -87,7 +88,7 @@
     }
 
     .nav-toggle[aria-expanded="true"] .nav-toggle__icon span:nth-child(3) {
-        transform: translateY(-5px) rotate(-45deg);
+        transform: translateY(-6px) rotate(-45deg);
     }
 
     .nav-menu {
@@ -363,25 +364,19 @@
 
     .process-grid {
         grid-template-columns: 1fr;
-        gap: 34px;
+        gap: 20px;
     }
 
     .process-step {
-        padding: 0 0 0 63px;
+        padding: 26px 22px;
     }
 
     .process-step:not(:last-child)::after {
-        top: 48px;
-        right: auto;
-        left: 19px;
-        width: 1px;
-        height: calc(100% - 5px);
+        display: none;
     }
 
     .process-step__number {
-        position: absolute;
-        top: 0;
-        left: 0;
+        position: static;
         margin: 0;
     }
 

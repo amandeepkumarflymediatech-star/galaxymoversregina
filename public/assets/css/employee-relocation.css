@@ -1,6 +1,4 @@
 
-        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
-
         :root {
             --primary: #C93632;
             --primary-dark: #9F2525;
@@ -63,6 +61,7 @@
             background: #1C1A19;
             color: #FFFFFF;
             overflow: hidden;
+            width: 100%;
             border-bottom: 1px solid rgba(255, 255, 255, 0.1);
         }
 
@@ -108,10 +107,10 @@
         }
 
         .hero h1 {
-            font-size: 3.6rem;
+            font-size: clamp(2.1rem, 4.8vw, 3.6rem);
             line-height: 1.1;
             margin-bottom: 0;
-            color: #FFFFFF;
+            color: #FFFFFF !important;
             font-weight: 600;
         }
 
@@ -145,7 +144,7 @@
         /* Grids */
         .grid-3 {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 2rem;
         }
 
@@ -154,6 +153,7 @@
             border: 1px solid var(--border);
             padding: 2.2rem;
             border-radius: 10px;
+            min-width: 0;
             transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
 
@@ -197,7 +197,7 @@
         /* Check list styling with sleek cards */
         .check-grid {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 1.5rem;
             margin-top: 2rem;
         }
@@ -210,7 +210,13 @@
             padding: 1.5rem;
             border-radius: 8px;
             border: 1px solid var(--border);
+            min-width: 0;
             transition: all 0.2s ease;
+        }
+
+        .check-text {
+            min-width: 0;
+            flex: 1 1 0%;
         }
 
         .check-item:hover {
@@ -294,31 +300,46 @@
         @media (max-width: 1024px) {
             .grid-3,
             .check-grid {
-                grid-template-columns: 1fr;
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .check-grid > *,
+            .grid-3 > * {
+                grid-column: auto !important;
             }
 
             .cta-banner {
                 flex-direction: column;
                 text-align: center;
-                padding: 2.5rem;
+                padding: 2.5rem 1.5rem;
             }
 
             .hero h1 {
-                font-size: 2.8rem;
+                font-size: clamp(2rem, 7vw, 2.8rem);
             }
         }
 
         @media (max-width: 600px) {
             .container {
-                padding: 0 1.25rem;
+                padding: 0 16px;
             }
 
             .hero {
                 padding: 2.5rem 0;
             }
 
+            .section-padding {
+                padding: 3.25rem 0;
+            }
+
             .section-header h2 {
-                font-size: 2.2rem;
+                font-size: 2rem;
+            }
+
+            .highlight-box,
+            .feature-card,
+            .check-item {
+                padding: 1.35rem 1.15rem;
             }
         }
     

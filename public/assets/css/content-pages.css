@@ -1,17 +1,23 @@
+.editorial-page {
+    overflow-x: clip;
+    background: var(--background);
+}
+
 .editorial-content {
-    padding: 96px 0 112px;
+    padding: 84px 0 100px;
 }
 
 .editorial-content__grid {
     display: grid;
     grid-template-columns: minmax(220px, 0.7fr) minmax(0, 1.3fr);
     align-items: start;
-    gap: clamp(48px, 8vw, 120px);
+    gap: clamp(36px, 6vw, 96px);
 }
 
 .editorial-intro {
     position: sticky;
     top: 30px;
+    min-width: 0;
 }
 
 .editorial-intro h2 {
@@ -33,6 +39,7 @@
 
 .editorial-article {
     max-width: 780px;
+    min-width: 0;
     color: var(--muted);
     font-size: 16px;
     line-height: 1.8;
