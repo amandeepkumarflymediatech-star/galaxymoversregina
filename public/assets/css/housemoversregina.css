@@ -170,7 +170,8 @@
             background: #FFFFFF;
             border: 1px solid var(--border);
             border-radius: 16px;
-            padding: 2.5rem;
+            padding: 0;
+            overflow: hidden;
             box-shadow: 0 20px 40px rgba(37, 35, 33, 0.05);
             position: relative;
             min-width: 0;

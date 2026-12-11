@@ -185,7 +185,9 @@ button {
 
 .nav-link:hover,
 .nav-link:focus-visible,
-.nav-item:focus-within > .nav-parent .nav-link {
+.nav-item:has(:focus-visible) > .nav-parent .nav-link,
+.nav-item:hover > .nav-parent .nav-link,
+.nav-item:has(> .submenu.is-open) > .nav-parent .nav-link {
     color: var(--primary);
 }
 
@@ -220,7 +222,7 @@ button {
     transition: transform 160ms ease;
 }
 
-.nav-item:focus-within .submenu-toggle > span:last-child,
+.nav-item:has(:focus-visible) .submenu-toggle > span:last-child,
 .submenu-toggle[aria-expanded="true"] > span:last-child {
     transform: rotate(225deg) translate(-1px, -1px);
 }
@@ -246,11 +248,18 @@ button {
 }
 
 .nav-item:hover > .submenu,
-.nav-item:focus-within > .submenu,
+.nav-item:has(:focus-visible) > .submenu,
 .submenu.is-open {
     visibility: visible;
     opacity: 1;
     transform: translateY(0);
+}
+
+.nav-item.submenu-dismissed > .submenu {
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+    transform: translateY(5px) !important;
 }
 
 .submenu__list {

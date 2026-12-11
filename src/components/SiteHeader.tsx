@@ -20,6 +20,7 @@ export default function SiteHeader({ siteGlobals }: { siteGlobals: SiteGlobalsCo
   const navRef = useRef<HTMLElement | null>(null);
   const [menuOpen, setMenuOpen] = useState(false);
   const [openSubmenu, setOpenSubmenu] = useState<string | null>(null);
+  const [dismissedSubmenu, setDismissedSubmenu] = useState<string | null>(null);
 
   useEffect(() => {
     setMenuOpen(false);
@@ -38,10 +39,19 @@ export default function SiteHeader({ siteGlobals }: { siteGlobals: SiteGlobalsCo
   useEffect(() => {
     const mobileBp = window.matchMedia('(max-width: 920px)');
 
+    const blurActiveNavControl = () => {
+      const active = document.activeElement as HTMLElement | null;
+      if (active && navRef.current?.contains(active)) {
+        active.blur();
+      }
+    };
+
     const handleDocClick = (event: MouseEvent) => {
-      if (mobileBp.matches && navRef.current && !navRef.current.contains(event.target as Node)) {
+      if (navRef.current && !navRef.current.contains(event.target as Node)) {
         setMenuOpen(false);
         setOpenSubmenu(null);
+        setDismissedSubmenu(null);
+        blurActiveNavControl();
       }
     };
 
@@ -49,6 +59,8 @@ export default function SiteHeader({ siteGlobals }: { siteGlobals: SiteGlobalsCo
       if (event.key === 'Escape') {
         setMenuOpen(false);
         setOpenSubmenu(null);
+        setDismissedSubmenu(null);
+        blurActiveNavControl();
       }
     };
 
@@ -223,12 +235,19 @@ export default function SiteHeader({ siteGlobals }: { siteGlobals: SiteGlobalsCo
 
           <div className={`nav-menu${menuOpen ? ' is-open' : ''}`} id="primary-menu" data-menu>
             {navigation.map((item) => {
+              const handleNavLinkClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+                setOpenSubmenu(null);
+                setMenuOpen(false);
+                e.currentTarget.blur();
+              };
+
               if (!item.children || item.children.length === 0) {
                 return (
                   <Link
                     key={item.href + item.label}
                     className={item.className || 'nav-link'}
                     href={item.href}
+                    onClick={handleNavLinkClick}
                   >
                     {item.label}
                   </Link>
@@ -237,11 +256,42 @@ export default function SiteHeader({ siteGlobals }: { siteGlobals: SiteGlobalsCo
 
               const submenuId = slugifySubmenuId(item.label);
               const isOpen = openSubmenu === submenuId;
+              const isDismissed = dismissedSubmenu === submenuId;
+
+              const handleChildLinkClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+                setOpenSubmenu(null);
+                setMenuOpen(false);
+                setDismissedSubmenu(submenuId);
+                e.currentTarget.blur();
+              };
 
               return (
-                <div key={item.label} className="nav-item nav-item--has-children">
-                  <div className="nav-parent">
-                    <Link className={item.className || 'nav-link'} href={item.href}>
+                <div
+                  key={item.label}
+                  className={`nav-item nav-item--has-children${isDismissed ? ' submenu-dismissed' : ''}`}
+                  onMouseLeave={(e) => {
+                    if (!window.matchMedia('(max-width: 920px)').matches) {
+                      if (openSubmenu === submenuId) setOpenSubmenu(null);
+                      const active = document.activeElement as HTMLElement | null;
+                      if (active && e.currentTarget.contains(active)) {
+                        active.blur();
+                      }
+                    }
+                  }}
+                >
+                  <div
+                    className="nav-parent"
+                    onMouseEnter={() => {
+                      if (dismissedSubmenu === submenuId) {
+                        setDismissedSubmenu(null);
+                      }
+                    }}
+                  >
+                    <Link
+                      className={item.className || 'nav-link'}
+                      href={item.href}
+                      onClick={handleChildLinkClick}
+                    >
                       {item.label}
                     </Link>
                     <button
@@ -250,7 +300,15 @@ export default function SiteHeader({ siteGlobals }: { siteGlobals: SiteGlobalsCo
                       aria-expanded={isOpen}
                       aria-controls={submenuId}
                       data-submenu-toggle
-                      onClick={() => setOpenSubmenu(isOpen ? null : submenuId)}
+                      onClick={(e) => {
+                        setDismissedSubmenu(null);
+                        const nextOpen = isOpen ? null : submenuId;
+                        setOpenSubmenu(nextOpen);
+                        if (!nextOpen) {
+                          setDismissedSubmenu(submenuId);
+                          e.currentTarget.blur();
+                        }
+                      }}
                     >
                       <span className="sr-only">Toggle {item.label} menu</span>
                       <span aria-hidden="true"></span>
@@ -260,7 +318,9 @@ export default function SiteHeader({ siteGlobals }: { siteGlobals: SiteGlobalsCo
                     <ul className="submenu__list">
                       {item.children.map((child) => (
                         <li key={child.href}>
-                          <Link href={child.href}>{child.label}</Link>
+                          <Link href={child.href} onClick={handleChildLinkClick}>
+                            {child.label}
+                          </Link>
                         </li>
                       ))}
                     </ul>
