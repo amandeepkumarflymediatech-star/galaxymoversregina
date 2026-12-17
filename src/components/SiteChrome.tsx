@@ -1,7 +1,8 @@
 'use client';
 
 import { usePathname } from 'next/navigation';
-import { Suspense } from 'react';
+import { Suspense, useEffect } from 'react';
+import { ChristmasSnowfall, ChristmasTree } from '@/components/ChristmasTheme';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 import InteractiveEnhancements from '@/components/InteractiveEnhancements';
 import SiteFooter from '@/components/SiteFooter';
@@ -18,12 +19,19 @@ export default function SiteChrome({
   const pathname = usePathname();
   const isAdmin = pathname?.startsWith('/admin');
 
+  useEffect(() => {
+    document.documentElement.classList.toggle('christmas-theme', !isAdmin);
+  }, [isAdmin]);
+
   if (isAdmin) {
     return <>{children}</>;
   }
 
   return (
     <>
+      <link rel="stylesheet" href="/assets/css/christmas-theme.css?v=1.0" precedence="christmas" />
+      <ChristmasSnowfall />
+      <ChristmasTree />
       <SiteHeader siteGlobals={siteGlobals} />
       {children}
       <SiteFooter siteGlobals={siteGlobals} />

@@ -63,7 +63,14 @@ export default function SiteFooter({ siteGlobals }: { siteGlobals: SiteGlobalsCo
             </span>
           </Link>
           <p>{brandCol?.description || 'Reliable moving services in Regina and surrounding areas.'}</p>
-          <div className="social-links social-links--footer" role="group" aria-label="Social media">
+          <div className="footer-holiday-badge">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" aria-hidden="true">
+              <path d="M12 2.5 16.5 9h-2.4l3.4 5h-2.6l3.6 5.5H5.5L9.1 14H6.5l3.4-5H7.5L12 2.5Z" fill="#22c55e" stroke="#fde68a" strokeWidth="1.2" strokeLinejoin="round" />
+              <rect x="10.8" y="19.5" width="2.4" height="2.5" fill="#d97706" />
+            </svg>
+            <span>Merry Christmas &amp; Happy Holidays from Regina&apos;s Moving Team</span>
+          </div>
+          <div className="social-links social-links--footer" role="group" aria-label="Social media" style={{ marginTop: '18px' }}>
             <a
               href="https://www.facebook.com/galaxymoversregina/"
               target="_blank"

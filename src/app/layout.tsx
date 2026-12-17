@@ -37,6 +37,7 @@ export default async function RootLayout({
       : envTsKey || '0x4AAAAAAGhDFeKEsUoPWhNj';
   const reqHeaders = await headers();
   const currentPathname = reqHeaders.get('x-current-pathname') || '';
+  const isAdminRoute = currentPathname.startsWith('/admin');
   const [globalScripts, siteGlobals, headJsonLd] = await Promise.all([
     getGlobalScripts(),
     getSiteGlobalsAsync(),
@@ -44,7 +45,7 @@ export default async function RootLayout({
   ]);
 
   return (
-    <html lang="en">
+    <html lang="en" className={isAdminRoute ? undefined : 'christmas-theme'}>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
+import { ChristmasLights, useChristmasSnowPreference } from '@/components/ChristmasTheme';
 import type { SiteGlobalsConfig } from '@/lib/global-settings';
 
 function slugifySubmenuId(label: string) {
@@ -82,9 +83,44 @@ export default function SiteHeader({ siteGlobals }: { siteGlobals: SiteGlobalsCo
   }, []);
 
   const { topbar, navigation } = siteGlobals;
+  const { snowEnabled, reducedMotion, toggleSnow } = useChristmasSnowPreference();
 
   return (
     <header className="site-header">
+      <div className="xmas-ribbon" role="region" aria-label="Holiday announcement">
+        <div className="site-container xmas-ribbon__inner">
+          <div className="xmas-ribbon__message">
+            <span className="xmas-ribbon__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93 4.93 19.07" />
+              </svg>
+            </span>
+            <span>
+              <strong>Merry Christmas!</strong> Wishing you a joyful holiday season &amp; stress-free moves across Regina.
+            </span>
+          </div>
+          <div className="xmas-ribbon__actions">
+            {!reducedMotion && (
+              <button
+                type="button"
+                className="xmas-snow-toggle"
+                aria-pressed={snowEnabled}
+                onClick={toggleSnow}
+                title={snowEnabled ? 'Turn off snowfall effect' : 'Turn on snowfall effect'}
+              >
+                <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+                  <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93 4.93 19.07" />
+                </svg>
+                <span>{snowEnabled ? 'Snow: On' : 'Snow: Off'}</span>
+              </button>
+            )}
+            <Link className="xmas-ribbon__cta" href="/get-a-quote/">
+              Holiday Quote &rarr;
+            </Link>
+          </div>
+        </div>
+      </div>
+
       <div className="topbar">
         <div className="site-container topbar__inner">
           <Link className="site-logo" href="/" aria-label="Galaxy Movers Regina home">
@@ -94,6 +130,13 @@ export default function SiteHeader({ siteGlobals }: { siteGlobals: SiteGlobalsCo
                 src={topbar.logo.localPublicPath || topbar.logo.src}
                 alt={topbar.logo.alt}
               />
+              <svg className="xmas-logo-holly" viewBox="0 0 32 32" aria-hidden="true">
+                <path d="M16 14c-3-6-11-6-13-1 3 2 5 5 5 9 4-2 7-4 8-8Z" fill="#15803d" stroke="#064e3b" strokeWidth="1" />
+                <path d="M16 14c5-5 12-3 13 3-4 1-6 4-7 7-3-3-5-6-6-10Z" fill="#166534" stroke="#064e3b" strokeWidth="1" />
+                <circle cx="16" cy="14" r="3" fill="#dc2626" stroke="#7f1d1d" strokeWidth="0.9" />
+                <circle cx="12.5" cy="16.5" r="2.5" fill="#b91c1c" stroke="#7f1d1d" strokeWidth="0.9" />
+                <circle cx="19.5" cy="16.5" r="2.5" fill="#ef4444" stroke="#7f1d1d" strokeWidth="0.9" />
+              </svg>
             </span>
           </Link>
 
@@ -331,6 +374,7 @@ export default function SiteHeader({ siteGlobals }: { siteGlobals: SiteGlobalsCo
           </div>
         </div>
       </nav>
+      <ChristmasLights />
     </header>
   );
 }
