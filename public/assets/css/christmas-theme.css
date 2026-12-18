@@ -818,20 +818,50 @@ html.christmas-theme .reading-progress-bar {
   background: linear-gradient(90deg, #b91c1c 0%, #d4af37 55%, #15803d 100%);
 }
 
-html.christmas-theme .blog-hero {
+html.christmas-theme .blog-single-page .blog-hero {
   background: linear-gradient(180deg, #ffffff 0%, #eef4f0 100%);
   border-bottom-color: #d4e0d9;
 }
 
-html.christmas-theme .blog-hero__badge,
+html.christmas-theme .blog-single-page .blog-hero__title {
+  color: #10241d !important;
+}
+
+html.christmas-theme .blog-index-page .blog-hero {
+  background:
+    radial-gradient(ellipse at 14% 12%, rgba(185, 28, 28, 0.26), transparent 45%),
+    radial-gradient(ellipse at 86% 85%, rgba(212, 175, 55, 0.16), transparent 42%),
+    linear-gradient(145deg, #071e17 0%, #0e3328 100%) !important;
+  color: #ffffff !important;
+  border-bottom: 3px solid rgba(212, 175, 55, 0.3) !important;
+}
+
+html.christmas-theme .blog-index-page .blog-hero::before {
+  display: none;
+}
+
+html.christmas-theme .blog-index-page .blog-hero__badge {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: #fde68a !important;
+  border-color: rgba(251, 191, 36, 0.38) !important;
+}
+
+html.christmas-theme .blog-index-page .blog-hero__title {
+  color: #ffffff !important;
+}
+
+html.christmas-theme .blog-index-page .blog-hero__title span {
+  color: #fbbf24 !important;
+}
+
+html.christmas-theme .blog-index-page .blog-hero__lead {
+  color: rgba(255, 255, 255, 0.84) !important;
+}
+
 html.christmas-theme .blog-hero__category {
   background: rgba(20, 83, 45, 0.08);
   color: #14532d;
   border-color: rgba(20, 83, 45, 0.24);
-}
-
-html.christmas-theme .blog-hero__title span {
-  color: #b91c1c;
 }
 
 html.christmas-theme .blog-pill--active {
