@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
+import { openChristmasOfferModal } from '@/components/ChristmasOffer';
 import { ChristmasLights, useChristmasSnowPreference } from '@/components/ChristmasTheme';
 import type { SiteGlobalsConfig } from '@/lib/global-settings';
 
@@ -96,10 +97,17 @@ export default function SiteHeader({ siteGlobals }: { siteGlobals: SiteGlobalsCo
               </svg>
             </span>
             <span>
-              <strong>Merry Christmas!</strong> Wishing you a joyful holiday season &amp; stress-free moves across Regina.
+              <strong>Merry Christmas &amp; New Year: 10% OFF*</strong> holiday moves — Valid until Jan 10, 2027.
             </span>
           </div>
           <div className="xmas-ribbon__actions">
+            <button
+              type="button"
+              className="xmas-ribbon__offer-btn"
+              onClick={openChristmasOfferModal}
+            >
+              View Offer
+            </button>
             {!reducedMotion && (
               <button
                 type="button"
@@ -114,8 +122,8 @@ export default function SiteHeader({ siteGlobals }: { siteGlobals: SiteGlobalsCo
                 <span>{snowEnabled ? 'Snow: On' : 'Snow: Off'}</span>
               </button>
             )}
-            <Link className="xmas-ribbon__cta" href="/get-a-quote/">
-              Holiday Quote &rarr;
+            <Link className="xmas-ribbon__cta" href="/get-a-quote/?offer=christmas-10-off">
+              Claim 10% OFF &rarr;
             </Link>
           </div>
         </div>

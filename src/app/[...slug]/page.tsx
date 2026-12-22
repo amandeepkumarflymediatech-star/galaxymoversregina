@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import { ChristmasOfferSection } from '@/components/ChristmasOffer';
 import PageRenderer from '@/components/PageRenderer';
 import { applyDynamicBlogViews } from '@/lib/blog-views';
 import { applyDynamicFaqsToPage } from '@/lib/faqs-store';
@@ -49,5 +50,10 @@ export default async function DynamicPage({ params }: DynamicPageProps) {
   const withFaqs = await applyDynamicFaqsToPage(rawPage);
   const withViews = await applyDynamicBlogViews(withFaqs);
   const page = await applyDynamicPopularRoutesToPage(withViews);
-  return <PageRenderer page={page} />;
+  return (
+    <>
+      <PageRenderer page={page} />
+      {page.route === '/get-a-quote' ? <ChristmasOfferSection /> : null}
+    </>
+  );
 }

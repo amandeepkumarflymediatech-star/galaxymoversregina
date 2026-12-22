@@ -721,6 +721,29 @@ export default function InteractiveEnhancements() {
       }
     }
 
+    // Prefill & highlight Christmas & New Year 10% OFF offer when routed from promo CTA
+    const offerParam = searchParams.get('offer');
+    if (offerParam === 'christmas-10-off') {
+      const commentsField = rootEl.querySelector<HTMLTextAreaElement>('#quote-comments, textarea[name="comments"]');
+      if (commentsField && !commentsField.value.trim()) {
+        commentsField.value = 'Christmas & New Year 10% OFF Offer (Valid until 10th January 2027)';
+      }
+      const quoteForm = rootEl.querySelector<HTMLFormElement>('.quote-form');
+      if (quoteForm && !quoteForm.querySelector('.xmas-quote-applied-banner')) {
+        const banner = document.createElement('div');
+        banner.className = 'xmas-quote-applied-banner';
+        banner.innerHTML =
+          '<span><strong>10% OFF* Christmas &amp; New Year Offer Selected</strong> — Valid until 10th January 2027.</span>';
+        const formGrid = quoteForm.querySelector('.form-grid');
+        if (formGrid && formGrid.parentNode) {
+          formGrid.parentNode.insertBefore(banner, formGrid);
+        } else {
+          quoteForm.prepend(banner);
+        }
+        cleanups.push(() => banner.remove());
+      }
+    }
+
     return () => {
       cleanups.forEach((fn) => fn());
     };

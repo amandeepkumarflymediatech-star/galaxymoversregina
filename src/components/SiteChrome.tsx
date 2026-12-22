@@ -2,6 +2,7 @@
 
 import { usePathname } from 'next/navigation';
 import { Suspense, useEffect } from 'react';
+import { ChristmasOfferModal } from '@/components/ChristmasOffer';
 import { ChristmasSnowfall, ChristmasTree } from '@/components/ChristmasTheme';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 import InteractiveEnhancements from '@/components/InteractiveEnhancements';
@@ -29,9 +30,10 @@ export default function SiteChrome({
 
   return (
     <>
-      <link rel="stylesheet" href="/assets/css/christmas-theme.css?v=1.0" precedence="christmas" />
+      <link rel="stylesheet" href="/assets/css/christmas-theme.css?v=1.1" precedence="christmas" />
       <ChristmasSnowfall />
       <ChristmasTree />
+      <ChristmasOfferModal />
       <SiteHeader siteGlobals={siteGlobals} />
       {children}
       <SiteFooter siteGlobals={siteGlobals} />
