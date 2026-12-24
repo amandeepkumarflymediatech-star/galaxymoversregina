@@ -137,6 +137,8 @@ export default function SiteHeader({ siteGlobals }: { siteGlobals: SiteGlobalsCo
                 className="site-logo__image"
                 src={topbar.logo.localPublicPath || topbar.logo.src}
                 alt={topbar.logo.alt}
+                width={288}
+                height={85}
               />
               <svg className="xmas-logo-holly" viewBox="0 0 32 32" aria-hidden="true">
                 <path d="M16 14c-3-6-11-6-13-1 3 2 5 5 5 9 4-2 7-4 8-8Z" fill="#15803d" stroke="#064e3b" strokeWidth="1" />

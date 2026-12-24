@@ -6,6 +6,7 @@ import { useEffect, useRef } from 'react';
 declare global {
   interface Window {
     turnstile?: {
+      ready?: (cb: () => void) => void;
       render: (container: HTMLElement, options: Record<string, unknown>) => string;
       reset: (widgetId: string) => void;
       remove?: (widgetId: string) => void;
@@ -562,28 +563,50 @@ export default function InteractiveEnhancements() {
       if (!tsSiteKey || !window.turnstile) return;
       const widgetBox = form.querySelector<HTMLElement>('.galaxy-turnstile-widget');
       if (!widgetBox || !widgetBox.isConnected || widgetBox.getAttribute('data-ts-rendered') === '1') return;
-      widgetBox.innerHTML = '';
-      widgetBox.setAttribute('data-ts-rendered', '1');
-      const sizeMode = form.offsetWidth > 0 && form.offsetWidth < 310 ? 'compact' : 'flexible';
-      try {
-        const wid = window.turnstile.render(widgetBox, {
-          sitekey: tsSiteKey,
-          theme: 'light',
-          size: sizeMode,
-          callback: () => showTurnstileError(form, ''),
-          'expired-callback': () =>
-            showTurnstileError(form, 'Security verification expired. Please verify again.'),
-          'error-callback': () =>
-            showTurnstileError(form, 'Could not load security check. Please refresh and try again.'),
-        });
-        form.setAttribute('data-ts-widget-id', wid);
-      } catch {
-        widgetBox.removeAttribute('data-ts-rendered');
+      const invokeRender = () => {
+        if (!widgetBox.isConnected || widgetBox.getAttribute('data-ts-rendered') === '1' || !window.turnstile) return;
+        widgetBox.innerHTML = '';
+        widgetBox.setAttribute('data-ts-rendered', '1');
+        const sizeMode = form.offsetWidth > 0 && form.offsetWidth < 310 ? 'compact' : 'flexible';
+        try {
+          const wid = window.turnstile.render(widgetBox, {
+            sitekey: tsSiteKey,
+            theme: 'light',
+            size: sizeMode,
+            callback: () => showTurnstileError(form, ''),
+            'expired-callback': () =>
+              showTurnstileError(form, 'Security verification expired. Please verify again.'),
+            'error-callback': () =>
+              showTurnstileError(form, 'Could not load security check. Please refresh and try again.'),
+          });
+          form.setAttribute('data-ts-widget-id', wid);
+        } catch {
+          widgetBox.removeAttribute('data-ts-rendered');
+        }
+      };
+
+      if (typeof window.turnstile.ready === 'function') {
+        window.turnstile.ready(invokeRender);
+      } else {
+        invokeRender();
       }
     };
 
+    const visibleForms = new Set<HTMLFormElement>();
+    const ensureTurnstileScript = () => {
+      if (!tsSiteKey || window.turnstile) return;
+      if (document.querySelector('script[src*="challenges.cloudflare.com/turnstile/v0/api.js"]')) {
+        return;
+      }
+      const script = document.createElement('script');
+      script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad';
+      script.async = true;
+      script.defer = true;
+      document.body.appendChild(script);
+    };
+
     const renderAllTurnstiles = () => {
-      forms.forEach(renderTurnstileIfAvailable);
+      visibleForms.forEach((f) => renderTurnstileIfAvailable(f));
     };
 
     let tsRafId = 0;
@@ -603,6 +626,24 @@ export default function InteractiveEnhancements() {
         } else {
           form.appendChild(tsWrap);
         }
+      }
+
+      if (tsSiteKey) {
+        const activateFormTurnstile = () => {
+          visibleForms.add(form);
+          ensureTurnstileScript();
+          renderTurnstileIfAvailable(form);
+        };
+        form.addEventListener('focusin', activateFormTurnstile, { once: true });
+        form.addEventListener('pointerdown', activateFormTurnstile, { once: true });
+        form.addEventListener('touchstart', activateFormTurnstile, { once: true, passive: true });
+        form.addEventListener('pointerenter', activateFormTurnstile, { once: true });
+        cleanups.push(() => {
+          form.removeEventListener('focusin', activateFormTurnstile);
+          form.removeEventListener('pointerdown', activateFormTurnstile);
+          form.removeEventListener('touchstart', activateFormTurnstile);
+          form.removeEventListener('pointerenter', activateFormTurnstile);
+        });
       }
 
       cleanups.push(() => {
@@ -629,6 +670,13 @@ export default function InteractiveEnhancements() {
             window.turnstile &&
             form.querySelector('.galaxy-turnstile-widget[data-ts-rendered="1"]')
         );
+        if (tsSiteKey && !hasRenderedTurnstile) {
+          visibleForms.add(form);
+          ensureTurnstileScript();
+          renderTurnstileIfAvailable(form);
+          showTurnstileError(form, 'Please complete the security check above before submitting.');
+          return;
+        }
         if (hasRenderedTurnstile) {
           const tsInput = form.querySelector<HTMLInputElement>('input[name="cf-turnstile-response"]');
           const tsToken = tsInput ? tsInput.value.trim() : '';
