@@ -17,6 +17,7 @@ const CSP_HEADER = [
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   trailingSlash: true,
+  serverExternalPackages: ['mysql2', 'nodemailer'],
   images: {
     unoptimized: true,
   },

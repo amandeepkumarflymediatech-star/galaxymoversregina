@@ -13,9 +13,20 @@ function scrollPageToTop(href: string) {
 export default function SiteFooter({ siteGlobals }: { siteGlobals: SiteGlobalsConfig }) {
   const { topbar, footer } = siteGlobals;
   const brandCol = footer.columns[0];
-  const linkCols = footer.columns.filter(
-    (c) => c.title && c.className !== 'footer-column footer-contact'
+  const hasPrivacyLink = footer.columns.some((col) =>
+    col.links?.some((l) => l.href.replace(/\/+$/, '') === '/privacy-policy')
   );
+  const linkCols = footer.columns
+    .filter((c) => c.title && c.className !== 'footer-column footer-contact')
+    .map((col, idx) => {
+      if (idx === 0 && !hasPrivacyLink) {
+        return {
+          ...col,
+          links: [...col.links, { label: 'Privacy Policy', href: '/privacy-policy/' }],
+        };
+      }
+      return col;
+    });
 
   return (
     <footer className="site-footer">

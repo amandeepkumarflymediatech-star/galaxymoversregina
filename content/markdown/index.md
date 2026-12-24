@@ -60,13 +60,13 @@ Preferred Date
 Request Instant Quote
 ↗
 
-15+
+12+
 Years Experience
 
 7,500+
 Moves Completed
 
-4.9+
+4.9
 Customer Rating
 
 55+
@@ -127,7 +127,7 @@ No matter the time or day, our support team is already here to help. Our super-f
 100% Certified
 Regina's Top Rated Movers
 
-15+
+12+
 Years of Trusted Moves
 
 Trusted moving company in Regina
