@@ -4,6 +4,7 @@ import type { RowDataPacket } from 'mysql2/promise';
 import type { Metadata } from 'next';
 import type { MetadataRoute } from 'next';
 import { getPool, isMySqlConfigured } from '@/lib/db';
+import { getOrLoadCached, invalidateCacheKey, invalidateCachePrefix } from '@/lib/server-cache';
 import seoManifest from '../../seo/seo-manifest.json';
 import siteGlobalsData from '../../content/site-globals.json';
 
@@ -66,8 +67,14 @@ declare global {
   var __gmRuntimeVersion: number | undefined;
 }
 
-export function invalidateRuntimeCache(_route?: string) {
+export function invalidateRuntimeCache(route?: string) {
   globalThis.__gmRuntimeVersion = (globalThis.__gmRuntimeVersion || 0) + 1;
+  invalidateCacheKey('routes:all');
+  if (route) {
+    invalidateCacheKey(`page:${normalizeRoutePath(route)}`);
+  } else {
+    invalidateCachePrefix('page:');
+  }
 }
 
 function parseJsonColumn<T>(val: T | string): T {
@@ -92,68 +99,80 @@ export function normalizeRoutePath(input: string): string {
 }
 
 export async function getAllRoutes(): Promise<RouteEntry[]> {
-  if (isMySqlConfigured()) {
-    try {
-      const pool = getPool();
-      const [rows] = await pool.query<SitePageRow[]>(
-        'SELECT route, slug, page_type FROM site_pages ORDER BY route ASC'
-      );
-      if (rows.length > 0) {
-        return rows.map((r) => ({
-          route: r.route,
-          slug: r.slug,
-          pageType: r.page_type,
-          runtimeFile: `${r.slug}.json`,
-        }));
+  return getOrLoadCached('routes:all', async () => {
+    if (isMySqlConfigured()) {
+      try {
+        const pool = getPool();
+        const [rows] = await pool.query<SitePageRow[]>(
+          'SELECT route, slug, page_type FROM site_pages ORDER BY route ASC'
+        );
+        if (rows.length > 0) {
+          return rows.map((r) => ({
+            route: r.route,
+            slug: r.slug,
+            pageType: r.page_type,
+            runtimeFile: `${r.slug}.json`,
+          }));
+        }
+      } catch (err) {
+        console.warn('[MySQL] Falling back to local routes.json:', err instanceof Error ? err.message : err);
       }
-    } catch (err) {
-      console.warn('[MySQL] Falling back to local routes.json:', err instanceof Error ? err.message : err);
     }
-  }
 
-  const raw = fs.readFileSync(path.join(RUNTIME_DIR, 'routes.json'), 'utf8');
-  return JSON.parse(raw) as RouteEntry[];
+    const raw = fs.readFileSync(path.join(RUNTIME_DIR, 'routes.json'), 'utf8');
+    return JSON.parse(raw) as RouteEntry[];
+  });
 }
 
 export async function getRuntimePageByRoute(rawRoute: string): Promise<RuntimePage | null> {
   const norm = normalizeRoutePath(rawRoute);
-
-  if (isMySqlConfigured()) {
-    try {
-      const pool = getPool();
-      const [rows] = await pool.execute<SitePageRow[]>(
-        `SELECT route, slug, page_type, metadata_json, json_ld_json,
-                stylesheets_json, inline_styles_json, content_html
-         FROM site_pages
-         WHERE route = ?
-         LIMIT 1`,
-        [norm]
-      );
-      if (rows.length > 0) {
-        const row = rows[0];
-        return {
-          route: row.route,
-          slug: row.slug,
-          pageType: row.page_type,
-          stylesheets: parseJsonColumn(row.stylesheets_json),
-          inlineStyles: parseJsonColumn(row.inline_styles_json),
-          metadata: parseJsonColumn(row.metadata_json),
-          jsonLd: parseJsonColumn(row.json_ld_json),
-          contentHtml: row.content_html,
-        };
+  const page = await getOrLoadCached<RuntimePage | null>(`page:${norm}`, async () => {
+    if (isMySqlConfigured()) {
+      try {
+        const pool = getPool();
+        const [rows] = await pool.execute<SitePageRow[]>(
+          `SELECT route, slug, page_type, metadata_json, json_ld_json,
+                  stylesheets_json, inline_styles_json, content_html
+           FROM site_pages
+           WHERE route = ?
+           LIMIT 1`,
+          [norm]
+        );
+        if (rows.length > 0) {
+          const row = rows[0];
+          return {
+            route: row.route,
+            slug: row.slug,
+            pageType: row.page_type,
+            stylesheets: parseJsonColumn(row.stylesheets_json),
+            inlineStyles: parseJsonColumn(row.inline_styles_json),
+            metadata: parseJsonColumn(row.metadata_json),
+            jsonLd: parseJsonColumn(row.json_ld_json),
+            contentHtml: row.content_html,
+          };
+        }
+      } catch (err) {
+        console.warn(`[MySQL] Falling back to local JSON for ${norm}:`, err instanceof Error ? err.message : err);
       }
-    } catch (err) {
-      console.warn(`[MySQL] Falling back to local JSON for ${norm}:`, err instanceof Error ? err.message : err);
     }
-  }
 
-  const routes = await getAllRoutes();
-  const match = routes.find((r) => r.route === norm);
-  if (!match) return null;
+    const routes = await getAllRoutes();
+    const match = routes.find((r) => r.route === norm);
+    if (!match) return null;
 
-  const filePath = path.join(RUNTIME_DIR, match.runtimeFile);
-  if (!fs.existsSync(filePath)) return null;
-  return JSON.parse(fs.readFileSync(filePath, 'utf8')) as RuntimePage;
+    const filePath = path.join(RUNTIME_DIR, match.runtimeFile);
+    if (!fs.existsSync(filePath)) return null;
+    return JSON.parse(fs.readFileSync(filePath, 'utf8')) as RuntimePage;
+  });
+
+  if (!page) return null;
+  return {
+    ...page,
+    stylesheets: [...page.stylesheets],
+    inlineStyles: [...page.inlineStyles],
+    metadata: { ...page.metadata },
+    jsonLd: [...page.jsonLd],
+  };
 }
 
 type ChangeFreq = 'always' | 'hourly' | 'daily' | 'weekly' | 'monthly' | 'yearly' | 'never';

@@ -3,6 +3,7 @@ import path from 'path';
 import type { RowDataPacket } from 'mysql2/promise';
 import { getPool, isMySqlConfigured } from '@/lib/db';
 import { getRuntimePageByRoute, type RuntimePage } from '@/lib/runtime-pages';
+import { getOrLoadCached, invalidateCacheKey } from '@/lib/server-cache';
 
 export interface FaqItemRecord {
   id: string;
@@ -293,8 +294,10 @@ async function readRawFaqsStore(): Promise<FaqsStoreData | null> {
 }
 
 export async function getFaqsStore(): Promise<FaqsStoreData> {
-  const raw = (await readRawFaqsStore()) || { items: [], seededRoutes: [] };
-  return seedMissingRoutesFromRuntime(raw);
+  return getOrLoadCached('faqs:store', async () => {
+    const raw = (await readRawFaqsStore()) || { items: [], seededRoutes: [] };
+    return seedMissingRoutesFromRuntime(raw);
+  });
 }
 
 export async function saveFaqsStore(
@@ -335,6 +338,7 @@ export async function saveFaqsStore(
 
   fs.mkdirSync(path.dirname(FAQS_PATH), { recursive: true });
   fs.writeFileSync(FAQS_PATH, JSON.stringify(normalized, null, 2), 'utf8');
+  invalidateCacheKey('faqs:store');
   return normalized;
 }
 

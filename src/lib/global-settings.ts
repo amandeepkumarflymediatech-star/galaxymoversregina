@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import type { RowDataPacket } from 'mysql2/promise';
 import { getPool, isMySqlConfigured } from '@/lib/db';
+import { getOrLoadCached, invalidateCacheKey } from '@/lib/server-cache';
 import defaultGlobals from '../../content/site-globals.json';
 
 export type SiteGlobalsConfig = typeof defaultGlobals;
@@ -13,30 +14,32 @@ interface SiteGlobalRow extends RowDataPacket {
 const GLOBALS_PATH = path.join(process.cwd(), 'content', 'site-globals.json');
 
 export async function getSiteGlobalsAsync(): Promise<SiteGlobalsConfig> {
-  if (isMySqlConfigured()) {
-    try {
-      const pool = getPool();
-      const [rows] = await pool.execute<SiteGlobalRow[]>(
-        `SELECT config_json FROM site_globals WHERE config_key = 'default' LIMIT 1`
-      );
-      if (rows.length > 0) {
-        const raw = rows[0].config_json;
-        return typeof raw === 'string' ? (JSON.parse(raw) as SiteGlobalsConfig) : raw;
+  return getOrLoadCached('globals:default', async () => {
+    if (isMySqlConfigured()) {
+      try {
+        const pool = getPool();
+        const [rows] = await pool.execute<SiteGlobalRow[]>(
+          `SELECT config_json FROM site_globals WHERE config_key = 'default' LIMIT 1`
+        );
+        if (rows.length > 0) {
+          const raw = rows[0].config_json;
+          return typeof raw === 'string' ? (JSON.parse(raw) as SiteGlobalsConfig) : raw;
+        }
+      } catch (err) {
+        console.warn('[MySQL] Falling back to local site-globals.json:', err instanceof Error ? err.message : err);
       }
-    } catch (err) {
-      console.warn('[MySQL] Falling back to local site-globals.json:', err instanceof Error ? err.message : err);
     }
-  }
 
-  if (fs.existsSync(GLOBALS_PATH)) {
-    try {
-      return JSON.parse(fs.readFileSync(GLOBALS_PATH, 'utf8')) as SiteGlobalsConfig;
-    } catch {
-      return defaultGlobals;
+    if (fs.existsSync(GLOBALS_PATH)) {
+      try {
+        return JSON.parse(fs.readFileSync(GLOBALS_PATH, 'utf8')) as SiteGlobalsConfig;
+      } catch {
+        return defaultGlobals;
+      }
     }
-  }
 
-  return defaultGlobals;
+    return defaultGlobals;
+  });
 }
 
 export async function saveSiteGlobals(nextGlobals: SiteGlobalsConfig): Promise<SiteGlobalsConfig> {
@@ -52,5 +55,6 @@ export async function saveSiteGlobals(nextGlobals: SiteGlobalsConfig): Promise<S
 
   fs.mkdirSync(path.dirname(GLOBALS_PATH), { recursive: true });
   fs.writeFileSync(GLOBALS_PATH, JSON.stringify(nextGlobals, null, 2), 'utf8');
+  invalidateCacheKey('globals:default');
   return nextGlobals;
 }

@@ -47,26 +47,32 @@ export default async function RootLayout({
   return (
     <html lang="en" className={isAdminRoute ? undefined : 'christmas-theme'}>
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          id="galaxy-google-fonts"
-          rel="stylesheet"
-          media="print"
-          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap"
+          rel="preload"
+          as="font"
+          type="font/woff2"
+          href="/assets/fonts/dm-sans-normal-3.woff2"
+          crossOrigin="anonymous"
         />
-        <script
+        <link
+          rel="preload"
+          as="font"
+          type="font/woff2"
+          href="/assets/fonts/cormorant-garamond-normal-2.woff2"
+          crossOrigin="anonymous"
+        />
+        <link
+          rel="preload"
+          as="font"
+          type="font/woff2"
+          href="/assets/fonts/manrope-normal-4.woff2"
+          crossOrigin="anonymous"
+        />
+        <style
           dangerouslySetInnerHTML={{
-            __html:
-              "var gf=document.getElementById('galaxy-google-fonts');if(gf){if(gf.sheet){gf.media='all';}else{gf.addEventListener('load',function(){gf.media='all';});}}",
+            __html: `@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:swap;src:url(/assets/fonts/cormorant-garamond-italic-1.woff2) format('woff2');}@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500 700;font-display:swap;src:url(/assets/fonts/cormorant-garamond-normal-2.woff2) format('woff2');}@font-face{font-family:'DM Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/dm-sans-normal-3.woff2) format('woff2');}@font-face{font-family:'Manrope';font-style:normal;font-weight:500 700;font-display:swap;src:url(/assets/fonts/manrope-normal-4.woff2) format('woff2');}`,
           }}
         />
-        <noscript>
-          <link
-            rel="stylesheet"
-            href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap"
-          />
-        </noscript>
         {headJsonLd.map((schema, idx) => (
           <script
             key={`head-jsonld-${idx}`}
