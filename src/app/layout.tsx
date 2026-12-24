@@ -50,9 +50,23 @@ export default async function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
+          id="galaxy-google-fonts"
           rel="stylesheet"
+          media="print"
           href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap"
         />
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "var gf=document.getElementById('galaxy-google-fonts');if(gf){if(gf.sheet){gf.media='all';}else{gf.addEventListener('load',function(){gf.media='all';});}}",
+          }}
+        />
+        <noscript>
+          <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap"
+          />
+        </noscript>
         {headJsonLd.map((schema, idx) => (
           <script
             key={`head-jsonld-${idx}`}
@@ -87,13 +101,6 @@ export default async function RootLayout({
               {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', '${gaId}');`}
             </Script>
           </>
-        )}
-
-        {tsSiteKey && (
-          <Script
-            src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad"
-            strategy="afterInteractive"
-          />
         )}
       </body>
     </html>
