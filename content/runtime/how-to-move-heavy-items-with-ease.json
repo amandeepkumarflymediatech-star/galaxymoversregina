@@ -17,15 +17,15 @@
   ],
   "inlineStyles": [],
   "metadata": {
-    "title": "How to Move Heavy Furniture Safely | Galaxy Movers",
+    "title": "How to Move Heavy Furniture Safely | Galaxy Movers Regina",
     "description": "Learn practical ways to move heavy furniture and bulky items using safer lifting techniques, packing materials, sliders and proper planning.",
     "alternates": {
       "canonical": "https://galaxymoversregina.ca/how-to-move-heavy-items-with-ease/"
     },
     "robots": "index, follow",
     "openGraph": {
-      "title": "How to Move Heavy Furniture Safely | Galaxy Movers",
-      "description": "Use this heavy-item moving guide to reduce strain, protect floors and furniture, and understand when professional moving support may be useful.",
+      "title": "How to Move Heavy Furniture Safely | Galaxy Movers Regina",
+      "description": "Learn practical ways to move heavy furniture and bulky items using safer lifting techniques, packing materials, sliders and proper planning.",
       "url": "https://galaxymoversregina.ca/how-to-move-heavy-items-with-ease/",
       "siteName": "Galaxy Movers Regina",
       "type": "article",
@@ -39,8 +39,8 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "How to Move Heavy Furniture Safely | Galaxy Movers",
-      "description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "title": "How to Move Heavy Furniture Safely | Galaxy Movers Regina",
+      "description": "Learn practical ways to move heavy furniture and bulky items using safer lifting techniques, packing materials, sliders and proper planning.",
       "images": [
         "https://galaxymoversregina.ca/assets/images/social-share.png"
       ]
@@ -48,64 +48,64 @@
   },
   "jsonLd": [
     {
-      "@context": "https://schema.org",
       "@type": "BlogPosting",
-      "headline": "How to move heavy items with ease?",
-      "description": "Learn practical ways to move heavy furniture and bulky items using safer lifting techniques, packing materials, sliders and proper planning.",
       "image": "https://galaxymoversregina.ca/assets/images/common/galaxy-movers-regina-logo.png",
       "author": {
-        "@type": "Organization",
+        "url": "https://galaxymoversregina.ca/",
         "name": "Galaxy Movers Regina",
-        "url": "https://galaxymoversregina.ca/"
+        "@type": "Organization"
       },
+      "@context": "https://schema.org",
+      "headline": "How to move heavy items with ease?",
       "publisher": {
-        "@type": "Organization",
-        "name": "Galaxy Movers Regina",
         "logo": {
-          "@type": "ImageObject",
-          "url": "https://galaxymoversregina.ca/assets/images/common/galaxy-movers-regina-logo.png"
-        }
+          "url": "https://galaxymoversregina.ca/assets/images/common/galaxy-movers-regina-logo.png",
+          "@type": "ImageObject"
+        },
+        "name": "Galaxy Movers Regina",
+        "@type": "Organization"
       },
+      "description": "Learn practical ways to move heavy furniture and bulky items using safer lifting techniques, packing materials, sliders and proper planning.",
+      "datePublished": "2026-11-02",
       "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://galaxymoversregina.ca/how-to-move-heavy-items-with-ease"
-      },
-      "datePublished": "2026-11-02"
+        "@id": "https://galaxymoversregina.ca/how-to-move-heavy-items-with-ease",
+        "@type": "WebPage"
+      }
     },
     {
-      "@context": "https://schema.org",
       "@type": "FAQPage",
+      "@context": "https://schema.org",
       "mainEntity": [
         {
-          "@type": "Question",
           "name": "What type of equipment is used to lift the furniture?",
+          "@type": "Question",
           "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The equipment used for lifting the furniture includes sliders and dollies."
+            "text": "The equipment used for lifting the furniture includes sliders and dollies.",
+            "@type": "Answer"
           }
         },
         {
-          "@type": "Question",
           "name": "How can heavy objects be lifted without hurting the back?",
+          "@type": "Question",
           "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "To lift heavy objects without hurting your back, use your legs; bend at your knees, but remember not to bend at the waist."
+            "text": "To lift heavy objects without hurting your back, use your legs; bend at your knees, but remember not to bend at the waist.",
+            "@type": "Answer"
           }
         },
         {
-          "@type": "Question",
           "name": "Which method is better: push or pull the object?",
+          "@type": "Question",
           "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You can push the heavy object, but avoid pulling it backwards."
+            "text": "You can push the heavy object, but avoid pulling it backwards.",
+            "@type": "Answer"
           }
         },
         {
-          "@type": "Question",
           "name": "How to make heavy items lighter and make the lifting easier?",
+          "@type": "Question",
           "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "To make heavy items lighter, remove the detachable items, keep them empty and disassemble if possible."
+            "text": "To make heavy items lighter, remove the detachable items, keep them empty and disassemble if possible.",
+            "@type": "Answer"
           }
         }
       ]

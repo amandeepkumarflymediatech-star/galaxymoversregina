@@ -1,0 +1,6 @@
+{
+  "headScripts": "<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"MovingCompany\",\n  \"name\": \"Galaxy Movers Regina\",\n  \"telephone\": \"+1(306) 450 0708\",\n  \"email\": \"galaxymoversregina@outlook.com\",\n  \"url\": \"https://galaxymoversregina.ca/\",\n  \"logo\": \"https://galaxymoversregina.ca/assets/images/common/galaxy-movers-regina-logo.png\",\n  \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"streetAddress\": \"2601 14 Ave unit 8\",\n    \"addressLocality\": \"Regina\",\n    \"addressRegion\": \"SK\",\n    \"postalCode\": \"S4P 2V2\",\n    \"addressCountry\": \"CA\"\n  },\n  \"openingHoursSpecification\": {\n    \"@type\": \"OpeningHoursSpecification\",\n    \"dayOfWeek\": [\n      \"Monday\",\n      \"Tuesday\",\n      \"Wednesday\",\n      \"Thursday\",\n      \"Friday\",\n      \"Saturday\",\n      \"Sunday\"\n    ],\n    \"opens\": \"07:00\",\n    \"closes\": \"21:00\"\n  },\n  \"priceRange\": \"$$\"\n}\n</script>\n\n",
+  "bodyTopScripts": "",
+  "footerScripts": "",
+  "updatedAt": "2026-12-09T05:08:28.718Z"
+}

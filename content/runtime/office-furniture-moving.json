@@ -17,14 +17,14 @@
   ],
   "inlineStyles": [],
   "metadata": {
-    "title": "Office Furniture Moving Regina | Local Office Movers Near Me",
+    "title": "Office Furniture Moving Regina | Local Office Movers Near Regina",
     "description": "Our company handles everything from desks to tech with care and competitive pricing for moving office furniture and equipment in Regina, Saskatchewan.",
     "alternates": {
       "canonical": "https://galaxymoversregina.ca/office-furniture-moving/"
     },
     "robots": "index, follow",
     "openGraph": {
-      "title": "Office Furniture Moving Regina | Local Office Movers Near Me",
+      "title": "Office Furniture Moving Regina | Local Office Movers Near Regina",
       "description": "Our company handles everything from desks to tech with care and competitive pricing for moving office furniture and equipment in Regina, Saskatchewan.",
       "url": "https://galaxymoversregina.ca/office-furniture-moving/",
       "siteName": "Galaxy Movers Regina",
@@ -39,8 +39,8 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Galaxy Movers Regina",
-      "description": "Galaxy Movers Regina offers professional moving services in Regina and across Saskatchewan.",
+      "title": "Office Furniture Moving Regina | Local Office Movers Near Regina",
+      "description": "Our company handles everything from desks to tech with care and competitive pricing for moving office furniture and equipment in Regina, Saskatchewan.",
       "images": [
         "https://galaxymoversregina.ca/assets/images/social-share.png"
       ]
@@ -48,20 +48,20 @@
   },
   "jsonLd": [
     {
-      "@context": "https://schema.org",
-      "@type": "MovingCompany",
-      "name": "Galaxy Movers Regina",
       "url": "https://galaxymoversregina.ca/",
       "logo": "https://galaxymoversregina.ca/assets/images/common/galaxy-movers-regina-logo.png",
-      "telephone": "306 450 0708",
+      "name": "Galaxy Movers Regina",
+      "@type": "MovingCompany",
       "email": "galaxymoversregina@outlook.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
-        "addressLocality": "Regina",
         "addressRegion": "SK",
-        "addressCountry": "CA"
+        "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+        "addressCountry": "CA",
+        "addressLocality": "Regina"
       },
+      "@context": "https://schema.org",
+      "telephone": "306 450 0708",
       "priceRange": "$$"
     }
   ],

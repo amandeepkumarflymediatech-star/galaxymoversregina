@@ -20,14 +20,14 @@
   ],
   "metadata": {
     "title": "Get a Free Moving Quote | Galaxy Movers Regina",
-    "description": "Request a free, no-obligation moving quote from Galaxy Movers Regina. Transparent pricing for local, commercial, and long-distance moves across SK.",
+    "description": "Request a free, no obligation moving quote from Galaxy Movers Regina. Transparent pricing for local, commercial, and long-distance moves across SK.",
     "alternates": {
       "canonical": "https://galaxymoversregina.ca/get-a-quote/"
     },
     "robots": "index, follow",
     "openGraph": {
-      "title": "Galaxy Movers Regina",
-      "description": "Request a free, no-obligation moving quote from Galaxy Movers Regina. Transparent pricing, reliable movers for residential, commercial & long-distance relocations in Regina, SK.",
+      "title": "Get a Free Moving Quote | Galaxy Movers Regina",
+      "description": "Request a free, no obligation moving quote from Galaxy Movers Regina. Transparent pricing for local, commercial, and long-distance moves across SK.",
       "url": "https://galaxymoversregina.ca/get-a-quote/",
       "siteName": "Galaxy Movers Regina",
       "type": "website",
@@ -41,29 +41,29 @@
     },
     "twitter": {
       "card": "summary_large_image",
-      "title": "Galaxy Movers Regina",
-      "description": "Request a free, no-obligation moving quote from Galaxy Movers Regina. Transparent pricing, reliable movers for residential, commercial & long-distance relocations in Regina, SK.",
+      "title": "Get a Free Moving Quote | Galaxy Movers Regina",
+      "description": "Request a free, no obligation moving quote from Galaxy Movers Regina. Transparent pricing for local, commercial, and long-distance moves across SK.",
       "images": [
-        "https://galaxymoversregina.ca/assets/images/social-share.png"
+        "/assets/images/common/galaxy-movers-regina-logo.png"
       ]
     }
   },
   "jsonLd": [
     {
-      "@context": "https://schema.org",
-      "@type": "MovingCompany",
-      "name": "Galaxy Movers Regina",
       "url": "https://galaxymoversregina.ca/",
       "logo": "https://galaxymoversregina.ca/assets/images/common/galaxy-movers-regina-logo.png",
-      "telephone": "306 450 0708",
+      "name": "Galaxy Movers Regina",
+      "@type": "MovingCompany",
       "email": "galaxymoversregina@outlook.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
-        "addressLocality": "Regina",
         "addressRegion": "SK",
-        "addressCountry": "CA"
+        "streetAddress": "2601 14 Ave unit 8, Regina, SK S4P 2V2",
+        "addressCountry": "CA",
+        "addressLocality": "Regina"
       },
+      "@context": "https://schema.org",
+      "telephone": "306 450 0708",
       "priceRange": "$$"
     }
   ],
