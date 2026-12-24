@@ -561,7 +561,8 @@ export default function InteractiveEnhancements() {
     const renderTurnstileIfAvailable = (form: HTMLFormElement) => {
       if (!tsSiteKey || !window.turnstile) return;
       const widgetBox = form.querySelector<HTMLElement>('.galaxy-turnstile-widget');
-      if (!widgetBox || widgetBox.getAttribute('data-ts-rendered') === '1') return;
+      if (!widgetBox || !widgetBox.isConnected || widgetBox.getAttribute('data-ts-rendered') === '1') return;
+      widgetBox.innerHTML = '';
       widgetBox.setAttribute('data-ts-rendered', '1');
       const sizeMode = form.offsetWidth > 0 && form.offsetWidth < 310 ? 'compact' : 'flexible';
       try {
@@ -585,6 +586,7 @@ export default function InteractiveEnhancements() {
       forms.forEach(renderTurnstileIfAvailable);
     };
 
+    let tsRafId = 0;
     if (tsSiteKey) {
       window.galaxyOnTurnstileLoad = renderAllTurnstiles;
     }
@@ -602,7 +604,6 @@ export default function InteractiveEnhancements() {
           form.appendChild(tsWrap);
         }
       }
-      renderTurnstileIfAvailable(form);
 
       cleanups.push(() => {
         const wid = form.getAttribute('data-ts-widget-id');
@@ -612,7 +613,11 @@ export default function InteractiveEnhancements() {
           } catch {}
         }
         form.removeAttribute('data-ts-widget-id');
-        form.querySelector('.galaxy-turnstile-widget')?.removeAttribute('data-ts-rendered');
+        const box = form.querySelector('.galaxy-turnstile-widget');
+        if (box) {
+          box.removeAttribute('data-ts-rendered');
+          box.innerHTML = '';
+        }
       });
 
       const onSubmit = async (e: SubmitEvent) => {
@@ -696,6 +701,15 @@ export default function InteractiveEnhancements() {
       form.addEventListener('submit', onSubmit);
       cleanups.push(() => form.removeEventListener('submit', onSubmit));
     });
+
+    if (tsSiteKey) {
+      tsRafId = window.requestAnimationFrame(() => {
+        renderAllTurnstiles();
+      });
+      cleanups.push(() => {
+        if (tsRafId) window.cancelAnimationFrame(tsRafId);
+      });
+    }
 
     // Prefill /get-a-quote/ pickup, dropoff & move type when routed from Popular Routes chips
     const fromParam = searchParams.get('from');
