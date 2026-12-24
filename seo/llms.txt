@@ -99,7 +99,7 @@
 - FAQs: https://galaxymoversregina.ca/faqs/
 - Locations Directory: https://galaxymoversregina.ca/locations/
 - Blog: https://galaxymoversregina.ca/blog/
-- License Information: https://galaxymoversregina.ca/licensee/
+- Careers & Recruitment: https://galaxymoversregina.ca/licensee/
 - Insurance & Policy Claims: https://galaxymoversregina.ca/insurance-and-policy-claims/
 - XML Sitemap: https://galaxymoversregina.ca/sitemap.xml
 

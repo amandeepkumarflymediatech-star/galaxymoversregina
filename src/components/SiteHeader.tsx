@@ -370,7 +370,9 @@ export default function SiteHeader({ siteGlobals }: { siteGlobals: SiteGlobalsCo
                       {item.children.map((child) => (
                         <li key={child.href}>
                           <Link href={child.href} onClick={handleChildLinkClick}>
-                            {child.label}
+                            {child.href.replace(/\/+$/, '') === '/licensee' && child.label === 'Licensee'
+                              ? 'Careers'
+                              : child.label}
                           </Link>
                         </li>
                       ))}
