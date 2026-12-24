@@ -62,6 +62,14 @@ export default async function RootLayout({
             }}
           />
         ))}
+        {tsSiteKey && (
+          <script
+            dangerouslySetInnerHTML={{
+              __html:
+                'window.galaxyOnTurnstileLoad=window.galaxyOnTurnstileLoad||function(){window.__galaxyTsLoaded=true;};',
+            }}
+          />
+        )}
         <GlobalScriptsHead html={globalScripts.headScripts} />
       </head>
       <body>
