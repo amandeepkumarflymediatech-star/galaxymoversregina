@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import type { RowDataPacket } from 'mysql2/promise';
 import { getPool, isMySqlConfigured } from '@/lib/db';
+import { getOrLoadCached, invalidateCacheKey } from '@/lib/server-cache';
 
 export interface GlobalScriptsConfig {
   headScripts: string;
@@ -23,42 +24,44 @@ const DEFAULT_SCRIPTS: GlobalScriptsConfig = {
 };
 
 export async function getGlobalScripts(): Promise<GlobalScriptsConfig> {
-  if (isMySqlConfigured()) {
-    try {
-      const pool = getPool();
-      const [rows] = await pool.execute<SiteGlobalRow[]>(
-        `SELECT config_json FROM site_globals WHERE config_key = 'global_scripts' LIMIT 1`
-      );
-      if (rows.length > 0) {
-        const raw = rows[0].config_json;
-        const parsed = typeof raw === 'string' ? (JSON.parse(raw) as GlobalScriptsConfig) : raw;
+  return getOrLoadCached('globals:scripts', async () => {
+    if (isMySqlConfigured()) {
+      try {
+        const pool = getPool();
+        const [rows] = await pool.execute<SiteGlobalRow[]>(
+          `SELECT config_json FROM site_globals WHERE config_key = 'global_scripts' LIMIT 1`
+        );
+        if (rows.length > 0) {
+          const raw = rows[0].config_json;
+          const parsed = typeof raw === 'string' ? (JSON.parse(raw) as GlobalScriptsConfig) : raw;
+          return {
+            headScripts: parsed.headScripts || '',
+            bodyTopScripts: parsed.bodyTopScripts || '',
+            footerScripts: parsed.footerScripts || '',
+            updatedAt: parsed.updatedAt,
+          };
+        }
+      } catch (err) {
+        console.warn('[MySQL] Falling back to local global-scripts.json:', err instanceof Error ? err.message : err);
+      }
+    }
+
+    if (fs.existsSync(FALLBACK_PATH)) {
+      try {
+        const parsed = JSON.parse(fs.readFileSync(FALLBACK_PATH, 'utf8')) as GlobalScriptsConfig;
         return {
           headScripts: parsed.headScripts || '',
           bodyTopScripts: parsed.bodyTopScripts || '',
           footerScripts: parsed.footerScripts || '',
           updatedAt: parsed.updatedAt,
         };
+      } catch {
+        return DEFAULT_SCRIPTS;
       }
-    } catch (err) {
-      console.warn('[MySQL] Falling back to local global-scripts.json:', err instanceof Error ? err.message : err);
     }
-  }
 
-  if (fs.existsSync(FALLBACK_PATH)) {
-    try {
-      const parsed = JSON.parse(fs.readFileSync(FALLBACK_PATH, 'utf8')) as GlobalScriptsConfig;
-      return {
-        headScripts: parsed.headScripts || '',
-        bodyTopScripts: parsed.bodyTopScripts || '',
-        footerScripts: parsed.footerScripts || '',
-        updatedAt: parsed.updatedAt,
-      };
-    } catch {
-      return DEFAULT_SCRIPTS;
-    }
-  }
-
-  return DEFAULT_SCRIPTS;
+    return DEFAULT_SCRIPTS;
+  });
 }
 
 export async function saveGlobalScripts(input: Partial<GlobalScriptsConfig>): Promise<GlobalScriptsConfig> {
@@ -81,6 +84,7 @@ export async function saveGlobalScripts(input: Partial<GlobalScriptsConfig>): Pr
 
   fs.mkdirSync(path.dirname(FALLBACK_PATH), { recursive: true });
   fs.writeFileSync(FALLBACK_PATH, JSON.stringify(nextConfig, null, 2), 'utf8');
+  invalidateCacheKey('globals:scripts');
 
   return nextConfig;
 }
