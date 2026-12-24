@@ -14,7 +14,7 @@ export const dynamic = 'force-dynamic';
 export const metadata: Metadata = {
   metadataBase: new URL('https://galaxymoversregina.ca'),
   title: {
-    default: 'Packers and Movers Regina | #1 Moving Company Saskatchewan',
+    default: 'Movers in Regina, SK | Galaxy Movers Regina',
     template: '%s',
   },
   description:

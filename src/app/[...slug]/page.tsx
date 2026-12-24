@@ -29,7 +29,7 @@ function isSystemOrAssetPath(slug: string[]): boolean {
     return true;
   }
   const last = slug[slug.length - 1] || '';
-  return /\.(js|css|map|png|jpg|jpeg|webp|gif|svg|ico|woff2?|ttf)$/i.test(last);
+  return /\.(js|css|map|png|jpg|jpeg|webp|gif|svg|ico|woff2?|ttf|php|xml|html|txt|asp|aspx)$/i.test(last);
 }
 
 export async function generateMetadata({ params }: DynamicPageProps): Promise<Metadata> {

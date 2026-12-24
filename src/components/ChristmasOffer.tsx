@@ -4,11 +4,18 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 
-const OFFER_SEEN_KEY = 'gm_xmas_offer_seen_v1';
+const OFFER_DISMISSED_KEY = 'gm_xmas_bar_dismissed_v1';
 const OPEN_OFFER_EVENT = 'gm-open-christmas-offer';
+// Offer valid until end of January 10, 2027 (CST = UTC-6)
+const OFFER_EXPIRES_AT_MS = Date.parse('2027-01-11T06:00:00.000Z');
+const PROMO_WEBP = '/assets/images/promotions/christmas-new-year-offer-2026.webp';
+
+export function isHolidayOfferActive(): boolean {
+  return Date.now() <= OFFER_EXPIRES_AT_MS;
+}
 
 export function openChristmasOfferModal() {
-  if (typeof window !== 'undefined') {
+  if (typeof window !== 'undefined' && isHolidayOfferActive()) {
     window.dispatchEvent(new CustomEvent(OPEN_OFFER_EVENT));
   }
 }
@@ -17,49 +24,38 @@ export function ChristmasOfferModal() {
   const pathname = usePathname();
   const dialogRef = useRef<HTMLDialogElement | null>(null);
   const [isOpen, setIsOpen] = useState(false);
+  const [barDismissed, setBarDismissed] = useState(false);
+  const offerActive = isHolidayOfferActive();
 
   const openModal = () => {
     setIsOpen(true);
-    try {
-      window.sessionStorage.setItem(OFFER_SEEN_KEY, '1');
-    } catch {
-      // ignore storage errors
-    }
   };
 
   const closeModal = () => {
     setIsOpen(false);
+  };
+
+  const dismissBar = () => {
+    setBarDismissed(true);
     try {
-      window.sessionStorage.setItem(OFFER_SEEN_KEY, '1');
+      window.sessionStorage.setItem(OFFER_DISMISSED_KEY, '1');
     } catch {
       // ignore storage errors
     }
   };
 
   useEffect(() => {
-    const onOpenEvent = () => openModal();
-    window.addEventListener(OPEN_OFFER_EVENT, onOpenEvent);
-    return () => window.removeEventListener(OPEN_OFFER_EVENT, onOpenEvent);
-  }, []);
-
-  useEffect(() => {
-    if (pathname?.startsWith('/admin') || pathname?.startsWith('/get-a-quote')) {
-      return;
-    }
     try {
-      if (window.sessionStorage.getItem(OFFER_SEEN_KEY) === '1') {
-        return;
+      if (window.sessionStorage.getItem(OFFER_DISMISSED_KEY) === '1') {
+        setBarDismissed(true);
       }
     } catch {
       // ignore storage errors
     }
-
-    const timer = window.setTimeout(() => {
-      openModal();
-    }, 950);
-
-    return () => window.clearTimeout(timer);
-  }, [pathname]);
+    const onOpenEvent = () => openModal();
+    window.addEventListener(OPEN_OFFER_EVENT, onOpenEvent);
+    return () => window.removeEventListener(OPEN_OFFER_EVENT, onOpenEvent);
+  }, []);
 
   useEffect(() => {
     const dialog = dialogRef.current;
@@ -78,8 +74,48 @@ export function ChristmasOfferModal() {
     }
   }, [isOpen]);
 
+  if (!offerActive || pathname?.startsWith('/admin')) {
+    return null;
+  }
+
   return (
     <>
+      {!barDismissed && (
+        <div className="xmas-slim-bar" role="region" aria-label="Holiday moving discount">
+          <div className="site-container xmas-slim-bar__inner">
+            <p className="xmas-slim-bar__text">
+              <span className="xmas-slim-bar__badge">10% OFF*</span>
+              <span>
+                Holiday Moving Offer: Moving, Packing &amp; Storage until <strong>Jan 10, 2027</strong>
+              </span>
+            </p>
+            <div className="xmas-slim-bar__actions">
+              <button
+                type="button"
+                className="xmas-slim-bar__link-btn"
+                onClick={openModal}
+              >
+                View Flyer
+              </button>
+              <Link
+                href="/get-a-quote/?offer=christmas-10-off"
+                className="xmas-slim-bar__cta"
+              >
+                Claim 10% OFF &rarr;
+              </Link>
+              <button
+                type="button"
+                className="xmas-slim-bar__close"
+                onClick={dismissBar}
+                aria-label="Dismiss holiday offer bar"
+              >
+                ×
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
       <button
         type="button"
         className="xmas-offer-fab"
@@ -118,10 +154,15 @@ export function ChristmasOfferModal() {
 
           <div className="xmas-offer-dialog__grid">
             <div className="xmas-offer-dialog__media">
-              <img
-                src="/assets/images/promotions/christmas-new-year-offer-2026.jpg"
-                alt="Celebrate Christmas & New Year with 10% OFF at Galaxy Movers Regina Ltd. Offer valid until 10th January 2027."
-              />
+              {isOpen && (
+                <img
+                  src={PROMO_WEBP}
+                  alt="Celebrate Christmas & New Year with 10% OFF at Galaxy Movers Regina Ltd. Offer valid until 10th January 2027."
+                  loading="lazy"
+                  width={720}
+                  height={900}
+                />
+              )}
             </div>
 
             <div className="xmas-offer-dialog__body">
@@ -176,6 +217,8 @@ export function ChristmasOfferModal() {
 }
 
 export function ChristmasOfferSection() {
+  if (!isHolidayOfferActive()) return null;
+
   return (
     <section className="xmas-offer-section" id="holiday-offer" aria-labelledby="holiday-offer-heading">
       <div className="site-container">
@@ -188,9 +231,11 @@ export function ChristmasOfferSection() {
               aria-label="Enlarge Christmas & New Year 10% OFF flyer"
             >
               <img
-                src="/assets/images/promotions/christmas-new-year-offer-2026.jpg"
+                src={PROMO_WEBP}
                 alt="Celebrate Christmas & New Year with 10% OFF at Galaxy Movers Regina Ltd. Offer valid until 10th January 2027."
                 loading="lazy"
+                width={720}
+                height={900}
               />
             </button>
           </div>

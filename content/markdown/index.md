@@ -522,16 +522,6 @@ liam jones
 
 “
 
-I hired Galaxy to move from a 3-bedroom apartment to a 3-bedroom house. It's probably the absolute worst experience I had with movers. They laid the new floors… I hired Galaxy to move from a 3-bedroom apartment to a 3-bedroom house. It's probably the absolute worst experience I had with movers. They laid the new floors in my newly bought home. They broke my furniture in the move and were more worried about getting paid than taking care of my stuff. Despite my twenty-something-year-old nephew and me helping to coordinate and carry a lot of boxes. They took a long time, and I had to pay for more time than needed while the guys moved at turtle speed. It's very unprofessional! I wouldn't hire them again even if I had to move it myself with a U-haul (which I did before with some friends and no stuff was broken).
-
-Read more 
-↗
-L
-Lotus Vu
- Verified Client 
-
-“
-
 Moved with zero stress thanks to this amazing team They made a stressful move feel smooth and hassle-free. Highly recommended They turned my house move into a breeze… Moved with zero stress thanks to this amazing team They made a stressful move feel smooth and hassle-free. Highly recommended They turned my house move into a breeze everything arrived safe and on time No damage, no delays, just peace of mind. Incredible service
 
 Read more 

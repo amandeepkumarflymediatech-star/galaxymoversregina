@@ -432,6 +432,12 @@
     "runtimeFile": "pre-move-floor-plan-furniture-measurement-for-senior-moving-will-your-furniture-actually-fit.json"
   },
   {
+    "route": "/privacy-policy",
+    "slug": "privacy-policy",
+    "pageType": "core",
+    "runtimeFile": "privacy-policy.json"
+  },
+  {
     "route": "/regina-to-alberta-movers",
     "slug": "regina-to-alberta-movers",
     "pageType": "location",
@@ -592,6 +598,12 @@
     "slug": "transportation-of-items",
     "pageType": "service",
     "runtimeFile": "transportation-of-items.json"
+  },
+  {
+    "route": "/update",
+    "slug": "update",
+    "pageType": "core",
+    "runtimeFile": "update.json"
   },
   {
     "route": "/upland",

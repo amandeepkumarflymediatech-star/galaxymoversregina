@@ -33,5 +33,12 @@
     "permanent": true,
     "originalUrl": "https://galaxymoversregina.ca/interprovincial-moving/contact-us/",
     "finalUrl": "https://galaxymoversregina.ca/interprovincial-moving/"
+  },
+  {
+    "source": "/upland",
+    "destination": "/movers-in-uplands",
+    "permanent": true,
+    "originalUrl": "https://galaxymoversregina.ca/upland/",
+    "finalUrl": "https://galaxymoversregina.ca/movers-in-uplands/"
   }
 ]

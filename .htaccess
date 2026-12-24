@@ -19,7 +19,26 @@
   RewriteCond %{THE_REQUEST} ^(?:GET|HEAD)\s+[^\s?]*//+ [NC,OR]
   # 2. Empty trailing question mark (e.g. /?, /page/?, //////////?)
   RewriteCond %{THE_REQUEST} ^(?:GET|HEAD)\s+[^\s?]+\?\s [NC,OR]
-  # 3. Disallowed special characters or backslashes in raw URL path (outside [a-zA-Z0-9-_/])
-  RewriteCond %{THE_REQUEST} ^(?:GET|HEAD)\s+/[^\s?]*[^a-zA-Z0-9\-_/\s?]
+  # 3. Dot-dot traversal or disallowed special characters in raw URL path (clean .php/.xml pass through to direct 404)
+  RewriteCond %{THE_REQUEST} ^(?:GET|HEAD)\s+/[^\s?]*\.\. [OR]
+  RewriteCond %{THE_REQUEST} ^(?:GET|HEAD)\s+/[^\s?]*[^a-zA-Z0-9\-_./\s?]
   RewriteRule ^ /404/ [R=302,L,QSD]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always unset X-Powered-By
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
 </IfModule>

@@ -22,7 +22,7 @@
     "alternates": {
       "canonical": "https://galaxymoversregina.ca/thank-you/"
     },
-    "robots": "index, follow",
+    "robots": "noindex, nofollow",
     "openGraph": {
       "title": "Thank You! - GalaxyMoversRegina",
       "description": "Thank you! for choosing Galaxy Movers Regina. Your trust drives our commitment to safe, reliable, and stress-free moves. We look forward to making your next relocation an exceptional experience.",

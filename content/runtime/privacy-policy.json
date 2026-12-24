@@ -1,0 +1,51 @@
+{
+  "route": "/privacy-policy",
+  "slug": "privacy-policy",
+  "pageType": "core",
+  "stylesheets": [
+    "/assets/css/style.css?v=2.5",
+    "/assets/css/header.css?v=2.5",
+    "/assets/css/footer.css?v=2.5",
+    "/assets/css/home.css?v=2.5",
+    "/assets/css/faq.css?v=2.5",
+    "/assets/css/about.css?v=2.5",
+    "/assets/css/content-pages.css?v=2.5",
+    "/assets/css/service-page.css?v=2.5",
+    "/assets/css/blog-single.css?v=2.5",
+    "/assets/css/contact.css?v=2.5",
+    "/assets/css/responsive.css?v=2.5"
+  ],
+  "inlineStyles": [],
+  "metadata": {
+    "title": "Privacy Policy | Galaxy Movers Regina Ltd.",
+    "description": "Read how Galaxy Movers Regina Ltd. collects, uses, and protects your contact details, moving addresses, and quote inquiry information.",
+    "alternates": {
+      "canonical": "https://galaxymoversregina.ca/privacy-policy/"
+    },
+    "robots": "index, follow",
+    "openGraph": {
+      "title": "Privacy Policy | Galaxy Movers Regina Ltd.",
+      "description": "Read how Galaxy Movers Regina Ltd. collects, uses, and protects your contact details, moving addresses, and quote inquiry information.",
+      "url": "https://galaxymoversregina.ca/privacy-policy/",
+      "siteName": "Galaxy Movers Regina",
+      "type": "website",
+      "images": [
+        {
+          "url": "/assets/images/common/galaxy-movers-regina-logo.png",
+          "width": 1200,
+          "height": 630
+        }
+      ]
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": "Privacy Policy | Galaxy Movers Regina Ltd.",
+      "description": "Read how Galaxy Movers Regina Ltd. collects, uses, and protects your contact details and moving inquiry information.",
+      "images": [
+        "https://galaxymoversregina.ca/assets/images/social-share.png"
+      ]
+    }
+  },
+  "jsonLd": [],
+  "contentHtml": "<main class=\"editorial-page\">\n    <section class=\"faq-hero\">\n        <div class=\"site-container faq-hero__inner\">\n            <div class=\"faq-hero__content\">\n                <p class=\"faq-eyebrow\">Privacy &amp; Data Protection</p>\n                <h1>Privacy <span>Policy</span></h1>\n                <p>How Galaxy Movers Regina Ltd. collects, uses, and safeguards your contact and relocation information.</p>\n            </div>\n            <div class=\"faq-hero__mark\" aria-hidden=\"true\"><span>P</span></div>\n        </div>\n    </section>\n\n    <section class=\"editorial-content\">\n        <div class=\"site-container editorial-content__grid\">\n            <aside class=\"editorial-intro\">\n                <p class=\"faq-eyebrow\">Your privacy matters</p>\n                <h2>Transparent handling of your move details.</h2>\n                <p>Information submitted through our quote and contact forms is used solely to prepare your moving estimate and coordinate relocation services.</p>\n                <a class=\"faq-contact-link\" href=\"/contact-us/\">Contact Us <span aria-hidden=\"true\">↗</span></a>\n            </aside>\n\n            <article class=\"editorial-article\">\n                <h2 class=\"editorial-title\">Privacy Policy – Galaxy Movers Regina Ltd.</h2>\n                <p>Galaxy Movers Regina Ltd. respects your privacy and handles personal information in accordance with Canadian privacy principles, including the Personal Information Protection and Electronic Documents Act (PIPEDA).</p>\n\n                <div class=\"editorial-section\">\n                    <p class=\"faq-eyebrow\">Information we collect</p>\n                    <h2>What Details We Collect</h2>\n                    <p>When you request a moving quote, submit an inquiry, or contact our dispatch team, we may collect:</p>\n                    <ul class=\"editorial-checklist\">\n                        <li>Your name, phone number, and email address so our coordinators can respond to your request.</li>\n                        <li>Pickup address, destination address, preferred moving date, and service type to estimate labour, truck capacity, and transit timing.</li>\n                        <li>Optional move notes or inventory details you choose to share in your message.</li>\n                        <li>Basic technical security verification data (Cloudflare Turnstile anti-spam verification) and anonymized website analytics.</li>\n                    </ul>\n                </div>\n\n                <div class=\"editorial-section\">\n                    <p class=\"faq-eyebrow\">How information is used</p>\n                    <h2>Purpose &amp; Retention</h2>\n                    <p>We use your information strictly to provide moving, packing, and storage estimates, schedule confirmed bookings, communicate updates regarding your relocation, and protect our forms against automated spam. We do not sell, rent, or trade your personal information to third-party marketers.</p>\n                </div>\n\n                <div class=\"editorial-section\">\n                    <p class=\"faq-eyebrow\">Security &amp; inquiries</p>\n                    <h2>Questions or Data Requests</h2>\n                    <p>All form submissions are transmitted over encrypted HTTPS connections. If you would like to update, verify, or request deletion of inquiry details you previously submitted, please reach us at <a href=\"mailto:galaxymoversregina@outlook.com\">galaxymoversregina@outlook.com</a> or call <a href=\"tel:3064500708\">306 450 0708</a>.</p>\n                </div>\n\n                <div class=\"editorial-contact\">\n                    <h2>Need a Moving Estimate?</h2>\n                    <p>Ready to plan your residential, commercial, or long-distance relocation in Regina or across Canada?</p>\n                    <a class=\"faq-button faq-button--solid\" href=\"/get-a-quote/\">Get a Free Quote <span aria-hidden=\"true\">↗</span></a>\n                </div>\n            </article>\n        </div>\n    </section>\n</main>"
+}

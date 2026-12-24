@@ -14,8 +14,8 @@ const ALLOWED_ROOT_FILES = new Set([
 
 const SYSTEM_PREFIXES = ['/_next/', '/assets/', '/api/'];
 
-// Allowed page pathname characters: alphanumeric, hyphens, underscores, single forward slashes.
-const VALID_PAGE_PATH_RE = /^\/[a-zA-Z0-9\-_\/]*$/;
+// Allowed page pathname characters: alphanumeric, hyphens, underscores, single dots (extensions), single slashes.
+const VALID_PAGE_PATH_RE = /^\/[a-zA-Z0-9\-_./]*$/;
 
 // Control characters, backslashes, or dangerous special characters in query strings.
 const BAD_QUERY_CHARS_RE = /[\\<>{}|^`\x00-\x1f]/;
@@ -74,8 +74,9 @@ export function shouldRedirectTo404(rawUrl) {
     return true;
   }
 
-  // Reject encoded repeated slashes (/%2f%2f) or any special character outside [a-zA-Z0-9-_/].
-  if (/\/\/+/.test(decodedPathname) || !VALID_PAGE_PATH_RE.test(decodedPathname)) {
+  // Reject encoded repeated slashes (/%2f%2f), dot-segments (..), or special characters outside [a-zA-Z0-9-_./].
+  // Clean unknown .php / .xml paths pass through so Next.js returns HTTP 404 directly.
+  if (/\/\/+/.test(decodedPathname) || decodedPathname.includes('..') || !VALID_PAGE_PATH_RE.test(decodedPathname)) {
     return true;
   }
 

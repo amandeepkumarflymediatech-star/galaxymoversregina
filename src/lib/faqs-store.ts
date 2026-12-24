@@ -555,13 +555,10 @@ export async function getHeadFaqDataForPath(pathname: string): Promise<{
     .filter((f) => normalizeFaqRoute(f.route) === normRoute && f.isActive)
     .sort((a, b) => a.sortOrder - b.sortOrder);
 
-  const fallbackFaqs = routeFaqs.length > 0 ? [] : getFallbackHeadFaqs(store);
-  const effectiveFaqs = routeFaqs.length > 0 ? routeFaqs : fallbackFaqs;
-
   return {
-    effectiveFaqs,
-    source: routeFaqs.length > 0 ? 'page' : 'fallback',
-    jsonLd: mergeFaqJsonLd(page?.jsonLd || [], effectiveFaqs),
+    effectiveFaqs: routeFaqs,
+    source: 'page',
+    jsonLd: mergeFaqJsonLd(page?.jsonLd || [], routeFaqs),
   };
 }
 
