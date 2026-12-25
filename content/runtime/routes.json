@@ -600,12 +600,6 @@
     "runtimeFile": "transportation-of-items.json"
   },
   {
-    "route": "/update",
-    "slug": "update",
-    "pageType": "core",
-    "runtimeFile": "update.json"
-  },
-  {
     "route": "/upland",
     "slug": "upland",
     "pageType": "location",
