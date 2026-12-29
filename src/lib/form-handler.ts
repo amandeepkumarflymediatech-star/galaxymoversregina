@@ -84,6 +84,7 @@ export async function handleLeadSubmission(req: NextRequest, formType: 'quote' |
 
     // 2. Send email notification (and optional auto-reply) via Nodemailer
     let emailResult: { sent: boolean; skipped?: boolean } = { sent: false, skipped: true };
+    let emailErrorMsg = '';
     try {
       emailResult = await sendLeadEmail(formType, data);
       await updateLeadEmailStatus(
@@ -92,29 +93,41 @@ export async function handleLeadSubmission(req: NextRequest, formType: 'quote' |
         emailResult.sent ? 'sent' : 'skipped_smtp_not_configured'
       );
     } catch (mailErr) {
-      const msg = mailErr instanceof Error ? mailErr.message : 'Email send failed';
-      await updateLeadEmailStatus(submissionId, false, `error: ${msg}`);
-      throw mailErr;
+      emailErrorMsg = mailErr instanceof Error ? mailErr.message : 'Email send failed';
+      console.error(`[Mailer] Lead #${submissionId ?? 'unsaved'} email failed:`, emailErrorMsg);
+      await updateLeadEmailStatus(submissionId, false, `error: ${emailErrorMsg}`);
     }
 
     // 3. Optional webhook forwarding (e.g., Zapier, Make, CRM)
+    let webhookSent = false;
     const webhookUrl = process.env.FORM_WEBHOOK_URL;
     if (webhookUrl) {
-      await fetch(webhookUrl, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          formType,
-          submissionId,
-          submittedAt: new Date().toISOString(),
-          data,
-        }),
-      });
+      try {
+        const whRes = await fetch(webhookUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            formType,
+            submissionId,
+            submittedAt: new Date().toISOString(),
+            data,
+          }),
+        });
+        webhookSent = whRes.ok;
+      } catch (whErr) {
+        console.error('[Webhook] Forwarding failed:', whErr);
+      }
+    }
+
+    // Only fail the request if the lead could not be saved OR delivered anywhere
+    if (!submissionId && !emailResult.sent && !webhookSent) {
+      throw new Error(emailErrorMsg || 'Unable to store or send submission.');
     }
 
     return NextResponse.json({
       success: true,
       submissionId,
+      emailSent: emailResult.sent,
       message:
         formType === 'quote'
           ? 'Thank you! Your moving quote request has been received. Our coordinator will contact you shortly.'

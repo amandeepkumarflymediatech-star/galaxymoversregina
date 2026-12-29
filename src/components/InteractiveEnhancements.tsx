@@ -61,9 +61,22 @@ export default function InteractiveEnhancements() {
   }, [pathname, searchKey]);
 
   useEffect(() => {
-    const cleanups: Array<() => void> = [];
-    const rootEl = document.getElementById('__page_shell__');
-    if (!rootEl) return;
+    const envTsKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
+    const tsSiteKey =
+      envTsKey === 'disabled' || envTsKey === 'none'
+        ? ''
+        : envTsKey || '0x4AAAAAAGhDFeKEsUoPWhNj';
+
+    let activeCleanup: (() => void) | null = null;
+    let mountedShell: HTMLElement | null = null;
+    let mountedRoute = '';
+    let mountedContentLen = -1;
+
+    const mountShell = (rootEl: HTMLElement) => {
+      const cleanups: Array<() => void> = [];
+      mountedShell = rootEl;
+      mountedRoute = rootEl.getAttribute('data-route') || pathname;
+      mountedContentLen = rootEl.innerHTML.length;
 
     // 1. Intercept internal links inside rendered HTML for Next.js client navigation
     const handleInternalClick = (event: MouseEvent) => {
@@ -529,12 +542,6 @@ export default function InteractiveEnhancements() {
       cleanups.push(() => input.removeEventListener('change', onChange));
     });
 
-    const envTsKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
-    const tsSiteKey =
-      envTsKey === 'disabled' || envTsKey === 'none'
-        ? ''
-        : envTsKey || '0x4AAAAAAGhDFeKEsUoPWhNj';
-
     const forms = Array.from(
       new Set(
         rootEl.querySelectorAll<HTMLFormElement>(
@@ -629,6 +636,16 @@ export default function InteractiveEnhancements() {
       }
 
       if (tsSiteKey) {
+        const rect = form.getBoundingClientRect();
+        const isDedicatedFormPage =
+          pathname.startsWith('/contact-us') ||
+          pathname.startsWith('/get-a-quote') ||
+          mountedRoute.startsWith('/contact-us') ||
+          mountedRoute.startsWith('/get-a-quote');
+        if (isDedicatedFormPage || rect.top < window.innerHeight + 300) {
+          visibleForms.add(form);
+          ensureTurnstileScript();
+        }
         const activateFormTurnstile = () => {
           visibleForms.add(form);
           ensureTurnstileScript();
@@ -713,12 +730,16 @@ export default function InteractiveEnhancements() {
             turnstile_reset?: boolean;
           };
           if (result?.success) {
+            const isContactForm =
+              form.classList.contains('contact-form') ||
+              (form.getAttribute('action') || '').includes('/api/contact');
+            const successHeading = isContactForm ? 'Message Received!' : 'Quote Request Received!';
             form.innerHTML = `
               <div style="text-align: center; padding: 36px 20px; background: rgba(22, 163, 74, 0.08); border: 1px solid rgba(22, 163, 74, 0.25); border-radius: 14px; color: #15803d;">
                 <div style="width: 52px; height: 52px; background: #16a34a; border-radius: 50%; display: grid; place-items: center; margin: 0 auto 16px auto; color: #FFFFFF;">
                   <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
                 </div>
-                <h3 style="margin: 0 0 8px 0; font-family: 'Cormorant Garamond', serif; font-size: 26px; color: #166534;">Quote Request Received!</h3>
+                <h3 style="margin: 0 0 8px 0; font-family: 'Cormorant Garamond', serif; font-size: 26px; color: #166534;">${successHeading}</h3>
                 <p style="font-size: 14px; margin: 0; color: #15803d; line-height: 1.6;">${result.message || 'Thank you! Our moving coordinator will contact you shortly.'}</p>
               </div>
             `;
@@ -806,8 +827,60 @@ export default function InteractiveEnhancements() {
       }
     }
 
+      return () => {
+        cleanups.forEach((fn) => fn());
+      };
+    };
+
+    const syncShellMount = () => {
+      const currentShell = document.getElementById('__page_shell__');
+      if (!currentShell) {
+        if (activeCleanup) {
+          activeCleanup();
+          activeCleanup = null;
+        }
+        mountedShell = null;
+        return;
+      }
+      const nextRoute = currentShell.getAttribute('data-route') || pathname;
+      const nextHasForms = currentShell.querySelectorAll('form').length;
+      const alreadyBoundForms = currentShell.querySelectorAll('.galaxy-turnstile-wrap').length;
+      const needsRebind =
+        currentShell !== mountedShell ||
+        nextRoute !== mountedRoute ||
+        (tsSiteKey && nextHasForms > 0 && alreadyBoundForms === 0) ||
+        (mountedContentLen === 0 && currentShell.innerHTML.length > 0);
+
+      if (needsRebind) {
+        if (activeCleanup) {
+          activeCleanup();
+          activeCleanup = null;
+        }
+        activeCleanup = mountShell(currentShell);
+      }
+    };
+
+    syncShellMount();
+
+    let mutRaf = 0;
+    const observer = new MutationObserver((mutations) => {
+      const isOwnMutation = mutations.every(
+        (m) =>
+          m.target instanceof Element &&
+          (m.target.classList.contains('galaxy-turnstile-wrap') ||
+            m.target.classList.contains('galaxy-turnstile-widget') ||
+            m.target.classList.contains('galaxy-turnstile-error'))
+      );
+      if (isOwnMutation) return;
+      if (mutRaf) cancelAnimationFrame(mutRaf);
+      mutRaf = requestAnimationFrame(() => syncShellMount());
+    });
+    observer.observe(document.body, { childList: true, subtree: true });
+
     return () => {
-      cleanups.forEach((fn) => fn());
+      observer.disconnect();
+      if (mutRaf) cancelAnimationFrame(mutRaf);
+      if (activeCleanup) activeCleanup();
     };
   }, [pathname, searchKey, router]);
 
