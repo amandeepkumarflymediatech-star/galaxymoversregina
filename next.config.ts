@@ -11,6 +11,8 @@ const CSP_HEADER = [
   "img-src 'self' data: blob: https:",
   "font-src 'self' data: https://fonts.gstatic.com",
   "connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://challenges.cloudflare.com",
+  "worker-src 'self' blob: https://challenges.cloudflare.com",
+  "child-src 'self' blob: https://challenges.cloudflare.com https://www.google.com https://maps.google.com",
   "frame-src 'self' https://challenges.cloudflare.com https://www.google.com https://maps.google.com",
 ].join('; ');
 

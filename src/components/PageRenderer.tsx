@@ -15,7 +15,12 @@ export default function PageRenderer({ page }: PageRendererProps) {
         <style key={idx} dangerouslySetInnerHTML={{ __html: css }} />
       ))}
 
-      <div id="__page_shell__" dangerouslySetInnerHTML={{ __html: page.contentHtml }} />
+      <div
+        id="__page_shell__"
+        key={page.route}
+        data-route={page.route}
+        dangerouslySetInnerHTML={{ __html: page.contentHtml }}
+      />
     </>
   );
 }

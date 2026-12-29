@@ -1,3 +1,5 @@
+import dns from 'node:dns/promises';
+import net from 'node:net';
 import nodemailer from 'nodemailer';
 
 function escapeHtml(value: string): string {
@@ -34,7 +36,7 @@ const HIDDEN_KEYS = new Set([
 
 let cachedTransporter: nodemailer.Transporter | null = null;
 
-function getTransporter(): nodemailer.Transporter | null {
+async function getTransporter(): Promise<nodemailer.Transporter | null> {
   const host = process.env.SMTP_HOST;
   const user = process.env.SMTP_USER;
   const pass = process.env.SMTP_PASS;
@@ -47,10 +49,26 @@ function getTransporter(): nodemailer.Transporter | null {
     const port = Number(process.env.SMTP_PORT || 587);
     const secure = process.env.SMTP_SECURE === 'true' || port === 465;
 
+    let resolvedHost = host;
+    if (!net.isIP(host)) {
+      try {
+        const lookup = await dns.lookup(host, { family: 4 });
+        if (lookup?.address) {
+          resolvedHost = lookup.address;
+        }
+      } catch {
+        resolvedHost = host;
+      }
+    }
+
     cachedTransporter = nodemailer.createTransport({
-      host,
+      host: resolvedHost,
       port,
       secure,
+      connectionTimeout: 8000,
+      greetingTimeout: 8000,
+      socketTimeout: 12000,
+      tls: { servername: host },
       auth: { user, pass },
     });
   }
@@ -62,7 +80,7 @@ export async function sendLeadEmail(
   formType: 'quote' | 'contact',
   data: Record<string, string>
 ): Promise<{ sent: boolean; skipped?: boolean }> {
-  const transporter = getTransporter();
+  const transporter = await getTransporter();
   if (!transporter) {
     console.warn(
       `[Mailer] SMTP_HOST/SMTP_USER/SMTP_PASS not configured. Skipping email for ${formType} submission.`
