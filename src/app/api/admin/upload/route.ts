@@ -5,6 +5,14 @@ import { requireAdminApi } from '@/lib/admin-auth';
 
 const ALLOWED_EXTS = new Set(['.jpg', '.jpeg', '.png', '.webp', '.gif', '.avif']);
 const ALLOWED_FOLDERS = new Set(['blog', 'seo', 'general']);
+const MIME_TO_EXT: Record<string, string> = {
+  'image/jpeg': '.jpg',
+  'image/jpg': '.jpg',
+  'image/png': '.png',
+  'image/webp': '.webp',
+  'image/gif': '.gif',
+  'image/avif': '.avif',
+};
 
 export async function POST(req: NextRequest) {
   const authErr = await requireAdminApi();
@@ -20,7 +28,8 @@ export async function POST(req: NextRequest) {
     const rawFolder = String(formData.get('folder') || 'blog').toLowerCase().trim();
     const folder = ALLOWED_FOLDERS.has(rawFolder) ? rawFolder : 'blog';
 
-    const ext = path.extname(file.name).toLowerCase();
+    const rawExt = path.extname(file.name).toLowerCase();
+    const ext = ALLOWED_EXTS.has(rawExt) ? rawExt : MIME_TO_EXT[file.type.toLowerCase()] || '';
     if (!ALLOWED_EXTS.has(ext)) {
       return NextResponse.json(
         { error: 'Unsupported file type. Allowed: jpg, jpeg, png, webp, gif, avif.' },
