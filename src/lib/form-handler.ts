@@ -70,8 +70,9 @@ export async function handleLeadSubmission(req: NextRequest, formType: 'quote' |
         method: 'POST',
         body: verifyBody,
       });
-      const verifyJson = (await verifyRes.json()) as { success?: boolean };
+      const verifyJson = (await verifyRes.json()) as { success?: boolean; 'error-codes'?: string[] };
       if (!verifyJson.success) {
+        console.warn('[Turnstile] Verification failed:', verifyJson['error-codes'] || 'unknown');
         return NextResponse.json(
           { success: false, turnstile_reset: true, message: 'Security verification failed. Please try again.' },
           { status: 400 }

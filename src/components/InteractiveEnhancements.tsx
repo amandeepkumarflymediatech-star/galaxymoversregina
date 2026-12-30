@@ -567,56 +567,68 @@ export default function InteractiveEnhancements() {
     };
 
     const renderTurnstileIfAvailable = (form: HTMLFormElement) => {
-      if (!tsSiteKey || !window.turnstile) return;
+      if (!tsSiteKey || typeof window.turnstile?.render !== 'function') return;
       const widgetBox = form.querySelector<HTMLElement>('.galaxy-turnstile-widget');
       if (!widgetBox || !widgetBox.isConnected || widgetBox.getAttribute('data-ts-rendered') === '1') return;
-      const invokeRender = () => {
-        if (!widgetBox.isConnected || widgetBox.getAttribute('data-ts-rendered') === '1' || !window.turnstile) return;
-        widgetBox.innerHTML = '';
-        widgetBox.setAttribute('data-ts-rendered', '1');
-        const sizeMode = form.offsetWidth > 0 && form.offsetWidth < 310 ? 'compact' : 'flexible';
-        try {
-          const wid = window.turnstile.render(widgetBox, {
-            sitekey: tsSiteKey,
-            theme: 'light',
-            size: sizeMode,
-            callback: () => showTurnstileError(form, ''),
-            'expired-callback': () =>
-              showTurnstileError(form, 'Security verification expired. Please verify again.'),
-            'error-callback': () =>
-              showTurnstileError(form, 'Could not load security check. Please refresh and try again.'),
-          });
-          form.setAttribute('data-ts-widget-id', wid);
-        } catch {
-          widgetBox.removeAttribute('data-ts-rendered');
-        }
-      };
 
-      if (typeof window.turnstile.ready === 'function') {
-        window.turnstile.ready(invokeRender);
-      } else {
-        invokeRender();
+      widgetBox.innerHTML = '';
+      widgetBox.setAttribute('data-ts-rendered', '1');
+      const sizeMode = form.offsetWidth > 0 && form.offsetWidth < 310 ? 'compact' : 'flexible';
+      try {
+        const wid = window.turnstile.render(widgetBox, {
+          sitekey: tsSiteKey,
+          theme: 'light',
+          size: sizeMode,
+          callback: () => showTurnstileError(form, ''),
+          'expired-callback': () =>
+            showTurnstileError(form, 'Security verification expired. Please verify again.'),
+          'error-callback': (errorCode?: unknown) => {
+            const codeText = errorCode ? ` (code ${String(errorCode)})` : '';
+            const isLocalHost =
+              window.location.hostname === 'localhost' ||
+              window.location.hostname === '127.0.0.1';
+            showTurnstileError(
+              form,
+              isLocalHost
+                ? `Cloudflare Turnstile failed on localhost${codeText}. Add localhost to Turnstile Hostname Management in Cloudflare or set NEXT_PUBLIC_TURNSTILE_SITE_KEY=disabled in .env.local.`
+                : `Could not load security check${codeText}. Please refresh and try again.`
+            );
+          },
+        });
+        form.setAttribute('data-ts-widget-id', wid);
+      } catch {
+        widgetBox.removeAttribute('data-ts-rendered');
       }
     };
 
     const visibleForms = new Set<HTMLFormElement>();
-    const ensureTurnstileScript = () => {
-      if (!tsSiteKey || window.turnstile) return;
-      if (document.querySelector('script[src*="challenges.cloudflare.com/turnstile/v0/api.js"]')) {
-        return;
-      }
-      const script = document.createElement('script');
-      script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad';
-      script.async = true;
-      script.defer = true;
-      document.body.appendChild(script);
-    };
-
     const renderAllTurnstiles = () => {
       visibleForms.forEach((f) => renderTurnstileIfAvailable(f));
     };
 
+    const ensureTurnstileScript = () => {
+      if (!tsSiteKey || window.turnstile) return;
+      const existing = document.querySelector<HTMLScriptElement>(
+        'script[src*="challenges.cloudflare.com/turnstile/v0/api.js"]'
+      );
+      if (existing) {
+        return;
+      }
+      const script = document.createElement('script');
+      script.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=galaxyOnTurnstileLoad';
+      script.addEventListener('error', () => {
+        visibleForms.forEach((f) =>
+          showTurnstileError(
+            f,
+            'Could not load Cloudflare Turnstile script. Check network/ad-blocker settings and try again.'
+          )
+        );
+      });
+      document.body.appendChild(script);
+    };
+
     let tsRafId = 0;
+    let tsPollId = 0;
     if (tsSiteKey) {
       window.galaxyOnTurnstileLoad = renderAllTurnstiles;
     }
@@ -691,7 +703,13 @@ export default function InteractiveEnhancements() {
           visibleForms.add(form);
           ensureTurnstileScript();
           renderTurnstileIfAvailable(form);
-          showTurnstileError(form, 'Please complete the security check above before submitting.');
+          showTurnstileError(
+            form,
+            window.turnstile
+              ? 'Please complete the security check above before submitting.'
+              : 'Loading security check... Please complete it above and submit again.'
+          );
+          form.querySelector('.galaxy-turnstile-wrap')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
           return;
         }
         if (hasRenderedTurnstile) {
@@ -699,6 +717,7 @@ export default function InteractiveEnhancements() {
           const tsToken = tsInput ? tsInput.value.trim() : '';
           if (!tsToken) {
             showTurnstileError(form, 'Please complete the security check above before submitting.');
+            form.querySelector('.galaxy-turnstile-wrap')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
             return;
           }
         }
@@ -775,8 +794,27 @@ export default function InteractiveEnhancements() {
       tsRafId = window.requestAnimationFrame(() => {
         renderAllTurnstiles();
       });
+      let polls = 0;
+      tsPollId = window.setInterval(() => {
+        polls += 1;
+        if (window.turnstile) {
+          renderAllTurnstiles();
+          const pending = Array.from(visibleForms).some(
+            (f) => !f.querySelector('.galaxy-turnstile-widget[data-ts-rendered="1"]')
+          );
+          if (!pending) {
+            window.clearInterval(tsPollId);
+            tsPollId = 0;
+          }
+        }
+        if (polls >= 25) {
+          window.clearInterval(tsPollId);
+          tsPollId = 0;
+        }
+      }, 200);
       cleanups.push(() => {
         if (tsRafId) window.cancelAnimationFrame(tsRafId);
+        if (tsPollId) window.clearInterval(tsPollId);
       });
     }
 
