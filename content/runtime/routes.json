@@ -670,5 +670,11 @@
     "slug": "wondering-whats-included-in-professional-moving-services-read-to-know",
     "pageType": "blog-post",
     "runtimeFile": "wondering-whats-included-in-professional-moving-services-read-to-know.json"
+  },
+  {
+    "route": "/what-are-the-4-tips-that-should-be-known-when-planning-for-a-winter-move",
+    "slug": "what-are-the-4-tips-that-should-be-known-when-planning-for-a-winter-move",
+    "pageType": "blog-post",
+    "runtimeFile": "what-are-the-4-tips-that-should-be-known-when-planning-for-a-winter-move.json"
   }
 ]

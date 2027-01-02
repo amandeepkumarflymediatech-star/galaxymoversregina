@@ -1,0 +1,1720 @@
+{
+  "items": [
+    {
+      "id": "about-us-1",
+      "route": "/about-us",
+      "question": "How do you safely load our belongings during relocation?",
+      "answer": "Our team of professional packers and movers in Regina uses proven strategies to protect your belongings from damage. We carefully pack your items in specialized boxes and load them strategically, placing heavier items at the bottom and lighter items on top to ensure everything remains secure throughout the move.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "about-us-2",
+      "route": "/about-us",
+      "question": "Is it costly to opt for long-distance moving services?",
+      "answer": "Generally, the cost of long-distance moving services can be much higher than other moving services, as the cost of moving services is determined according to the distance and volume of your belongings. Contact us for a thorough analysis of our price structure for long-distance moving services.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "about-us-3",
+      "route": "/about-us",
+      "question": "How much do your residential moving services cost in Regina?",
+      "answer": "Residential moving costs in Regina can vary depending on the size and requirements of your move. Prices generally start at around $1,600. You can get better guidance regarding the price structure of residential moving services in Regina by contacting us directly.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "about-us-4",
+      "route": "/about-us",
+      "question": "Do your professionals carry important documents during relocation?",
+      "answer": "No, our professional movers and packers do not carry your important documents during the relocation process, as this is associated with your safety. Please carry important documents yourself so they remain secure.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "about-us-5",
+      "route": "/about-us",
+      "question": "Which high-quality packing materials are used?",
+      "answer": "Our experienced crew carefully selects corrugated cartons, bubble wrap, moving blankets and sturdy wooden crates based on the type and fragility of each item, helping keep your possessions secure during the move.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "about-us-6",
+      "route": "/about-us",
+      "question": "What is included in your student move services?",
+      "answer": "Student moving services include a stress-free moving process with careful handling of belongings. We can pack, load, unload and unpack your things carefully to provide a hassle-free move to your new place.",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "about-us-7",
+      "route": "/about-us",
+      "question": "How do you help load belongings into the truck?",
+      "answer": "With specific loading strategies, we load your items into trucks with precision and accuracy. We take extra care when loading heavy furniture to help prevent damage.",
+      "sortOrder": 7,
+      "isActive": true
+    },
+    {
+      "id": "about-us-8",
+      "route": "/about-us",
+      "question": "Can you provide storage if our new home is not ready?",
+      "answer": "Yes, we provide storage solutions when your new home is not ready. Your belongings can remain protected in a secure place during long-term storage.",
+      "sortOrder": 8,
+      "isActive": true
+    },
+    {
+      "id": "about-us-9",
+      "route": "/about-us",
+      "question": "What is a sign of a reputable moving company?",
+      "answer": "Signs of a reputable moving company include a specific physical address and positive reviews on the internet, helping simplify the process of choosing the right moving company.",
+      "sortOrder": 9,
+      "isActive": true
+    },
+    {
+      "id": "about-us-10",
+      "route": "/about-us",
+      "question": "What is your strategy for moving heavy furniture?",
+      "answer": "Our professional team analyzes your home or office structure and uses careful strategies to move heavy furniture. We can also disassemble pieces for easier transit without causing damage.",
+      "sortOrder": 10,
+      "isActive": true
+    },
+    {
+      "id": "antique-and-art-moving-1",
+      "route": "/antique-and-art-moving",
+      "question": "How do you protect valuable oil paintings and framed artwork during a move?",
+      "answer": "We wrap paintings in acid-free glassine paper to protect the canvas, apply custom corner protectors, and encase them in heavy-duty telescoping picture boxes or custom wood crates.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "antique-and-art-moving-2",
+      "route": "/antique-and-art-moving",
+      "question": "Can you build custom wooden crates for delicate sculptures and mirrors in Regina?",
+      "answer": "Yes, our team builds custom timber crates lined with high-density shock-absorbing foam designed specifically for fragile art and glass items.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "antique-and-art-moving-3",
+      "route": "/antique-and-art-moving",
+      "question": "Are antique furniture pieces protected against scratches and humidity?",
+      "answer": "Yes, we use breathable microfiber blankets and specialized packing wraps to protect delicate wood patinas without trapping harmful moisture.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "antique-and-art-moving-4",
+      "route": "/antique-and-art-moving",
+      "question": "Do you offer high-value insurance for fine art and antiques?",
+      "answer": "Yes, we offer comprehensive valuation coverage options tailored to your appraised antique and artwork values for total financial security.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "antique-and-art-moving-5",
+      "route": "/antique-and-art-moving",
+      "question": "How experienced are your movers with heavy antique armoires and grandfather clocks?",
+      "answer": "Our movers are specially trained in securing internal clock pendulums, disassembling delicate finials, and moving heavy solid wood antiques with zero stress.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "appliances-moving-1",
+      "route": "/appliances-moving",
+      "question": "Do you disconnect the appliances?",
+      "answer": "Most moving companies mainly only transport the appliances, but we disconnect and connect the appliances.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "appliances-moving-2",
+      "route": "/appliances-moving",
+      "question": "How far in advance should the appliances be prepared before moving?",
+      "answer": "The appliances should be prepared 24 to 48 hours in advance before moving.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "appliances-moving-3",
+      "route": "/appliances-moving",
+      "question": "What type of equipment is used for moving the heavy appliances?",
+      "answer": "The equipment used for moving the heavy appliances includes ratchet straps, an appliance dolly, moving blankets and so on, depending on the size and type of appliance.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "appliances-moving-4",
+      "route": "/appliances-moving",
+      "question": "For how much time do we have to wait after plugging in at a new location?",
+      "answer": "At least 3 to 4 hours after plugging it in, you have to wait at the new location.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "appliances-moving-5",
+      "route": "/appliances-moving",
+      "question": "How are the washing machines prepared before moving?",
+      "answer": "To prepare the washing machine before moving, drain the water and disconnect the power supply.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "appliances-moving-6",
+      "route": "/appliances-moving",
+      "question": "Is it recommended to move the gas dryer by myself?",
+      "answer": "It is not recommended to move the gas dryer by yourself.",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "condo-and-apartment-moving-1",
+      "route": "/condo-and-apartment-moving",
+      "question": "How do you handle elevator bookings and building regulations for condo moves?",
+      "answer": "We coordinate closely with your building property management to meet elevator reservation slots, padding requirements, and loading dock rules in Regina condo complexes.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "condo-and-apartment-moving-2",
+      "route": "/condo-and-apartment-moving",
+      "question": "Can you provide a Certificate of Insurance (COI) for my condo board?",
+      "answer": "Yes, Galaxy Movers is fully licensed and insured, and we can provide the required liability insurance documentation for your building management prior to move day.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "condo-and-apartment-moving-3",
+      "route": "/condo-and-apartment-moving",
+      "question": "How do you navigate tight apartment staircases and long hallways?",
+      "answer": "Our team utilizes specialized slimline dollies, corner guards, and team-lifting methods to maneuver large items through narrow hallways and stairwells without damaging walls.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "condo-and-apartment-moving-4",
+      "route": "/condo-and-apartment-moving",
+      "question": "What measures do you take to protect common areas and carpets?",
+      "answer": "We lay down protective neoprene floor runners along common hallways and elevator lobbies to protect building carpets and flooring, ensuring your security deposit remains safe.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "condo-and-apartment-moving-5",
+      "route": "/condo-and-apartment-moving",
+      "question": "What is the best time of day to schedule an apartment move?",
+      "answer": "Morning slots are usually ideal to secure elevator access and beat peak building traffic, though we accommodate afternoon and weekend bookings based on your building rules.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "faqs-1",
+      "route": "/faqs",
+      "question": "What exactly do we do?",
+      "answer": "Galaxy Movers Regina. assists you with end-to-end relocation services. From residential to commercial, we work with all.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "faqs-2",
+      "route": "/faqs",
+      "question": "What equipment and resources do you use?",
+      "answer": "We are committed to using high-quality tools and premium packing materials for the safety of your belongings during the move.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "faqs-3",
+      "route": "/faqs",
+      "question": "When is the best time to move?",
+      "answer": "The best time for relocation, be it office or house, depends on your location. Our expert movers can assist you in choosing the best time.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "faqs-4",
+      "route": "/faqs",
+      "question": "What packing materials do you use?",
+      "answer": "To ensure utmost safety, we use various packing materials, cushioning, boxes, bubble wraps, safety straps, etc.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "faqs-5",
+      "route": "/faqs",
+      "question": "Do you only work with movers?",
+      "answer": "In addition to skilled movers, we also work with packers and seasoned drivers who can assist with the best routes.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "faqs-6",
+      "route": "/faqs",
+      "question": "What are the different types of packing?",
+      "answer": "The different types of packing involve full-service packing, fragile-only packing, as well as customized services.",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "faqs-7",
+      "route": "/faqs",
+      "question": "Can you keep my items secure outside my house?",
+      "answer": "At Galaxy Movers Regina, we offer you temporary storage solutions nearby to protect your belongings at an affordable rate.",
+      "sortOrder": 7,
+      "isActive": true
+    },
+    {
+      "id": "faqs-8",
+      "route": "/faqs",
+      "question": "When should I begin contacting you?",
+      "answer": "The sooner the better. At Galaxy Movers Regina, we are always ready to assist you and start the process as soon as you contact us.",
+      "sortOrder": 8,
+      "isActive": true
+    },
+    {
+      "id": "faqs-9",
+      "route": "/faqs",
+      "question": "How will the moving process start?",
+      "answer": "Once you contact us, the moving process starts with a thorough assessment and evaluation of your belongings.",
+      "sortOrder": 9,
+      "isActive": true
+    },
+    {
+      "id": "faqs-10",
+      "route": "/faqs",
+      "question": "How do I pack my appliances for moving?",
+      "answer": "With us, you don’t have to do a thing. Our movers will pack all your belongings, offering utmost care, in addition to moving.",
+      "sortOrder": 10,
+      "isActive": true
+    },
+    {
+      "id": "furniture-transportation-1",
+      "route": "/furniture-transportation",
+      "question": "Can you disassemble and reassemble my bed frames and tables?",
+      "answer": "Yes! Our moving team arrives with standard toolkits to quickly take apart bed frames, desks, and dining sets, and reassembles them at your new destination.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "furniture-transportation-2",
+      "route": "/furniture-transportation",
+      "question": "Can you transport a single piece of furniture like a sofa or refrigerator?",
+      "answer": "Yes, we offer single-item and small furniture delivery services throughout Regina and surrounding Saskatchewan communities.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "furniture-transportation-3",
+      "route": "/furniture-transportation",
+      "question": "How do you protect upholstered fabric and leather couches during transit?",
+      "answer": "We cover all upholstered sofas and leather sectionals in heavy quilted moving blankets followed by a protective layer of stretch film to prevent dirt, tears, and moisture.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "furniture-transportation-4",
+      "route": "/furniture-transportation",
+      "question": "Do you offer retail pickup from furniture stores in Regina?",
+      "answer": "Yes, we provide same-day and scheduled retail pickup and in-home delivery from major furniture stores and private marketplace sellers.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "furniture-transportation-5",
+      "route": "/furniture-transportation",
+      "question": "Is furniture transportation covered by insurance?",
+      "answer": "Yes, Galaxy Movers provides full cargo insurance coverage on all furniture during loading, transport, and unloading.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "get-a-quote-1",
+      "route": "/get-a-quote",
+      "question": "How quickly will I receive my moving estimate?",
+      "answer": "Our Regina moving coordinators usually review and send customized quotes within 1 to 2 hours during normal operating hours (7:00 AM – 9:00 PM). If you need an immediate quote, please call us directly at 306 450 0708.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "get-a-quote-2",
+      "route": "/get-a-quote",
+      "question": "Is this moving quote 100% free with no obligation?",
+      "answer": "Yes, absolutely. All quotes from Galaxy Movers Regina are completely free and carry no obligation. You can review the details, ask questions, and decide when you are ready.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "get-a-quote-3",
+      "route": "/get-a-quote",
+      "question": "Are there any hidden fuel, stair, or travel charges?",
+      "answer": "No. We believe in 100% transparent pricing. Your estimate clearly outlines all rates, travel time, and equipment inclusions before your move day so there are never any surprise charges.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "get-a-quote-4",
+      "route": "/get-a-quote",
+      "question": "Can I change my moving date after requesting a quote?",
+      "answer": "Yes. We understand moving schedules can change. Just let your coordinator know as soon as your dates adjust, and we will happily reschedule to fit your timeline.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "get-a-quote-5",
+      "route": "/get-a-quote",
+      "question": "Do you provide packing materials and moving boxes?",
+      "answer": "Yes! We offer full packing and unpacking services, heavy-duty furniture blankets, mattress bags, floor runners, shrink wrap, tape, and sturdy moving boxes.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "get-a-quote-6",
+      "route": "/get-a-quote",
+      "question": "How is a local moving quote calculated in Regina?",
+      "answer": "Local moves are typically based on clear hourly rates depending on the crew size (2 or 3 movers) and truck size needed, with transparent travel time and zero hidden fees.",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "house-removal-1",
+      "route": "/house-removal",
+      "question": "Do you provide moving service beyond Regina as well?",
+      "answer": "Yes, we do provide moving services beyond Regina as well, including the implementation of effortless and smart moving strategies.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "house-removal-2",
+      "route": "/house-removal",
+      "question": "Do you charge extra for covering the long-distance miles?",
+      "answer": "Usually, long-distance moving prices are quite different from local ones, and the charges can vary due to the distance.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "house-removal-3",
+      "route": "/house-removal",
+      "question": "Are your moving team insured or not?",
+      "answer": "Yes, our moving team members are insured, leaving you with zero worries regarding your items' safety.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "house-removal-4",
+      "route": "/house-removal",
+      "question": "Should I book the movers in advance to get better services?",
+      "answer": "You can book the movers 2-4 weeks in advance to ensure that you have your early bookings done, which can sometimes become difficult if your move is around the corner.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "house-removal-5",
+      "route": "/house-removal",
+      "question": "Are your moving quotes free or not?",
+      "answer": "Yes, we make sure to provide you with free moving quotes before starting the moving process.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "house-removal-6",
+      "route": "/house-removal",
+      "question": "What is included in your educational institute moving?",
+      "answer": "Our educational institute moving includes moving schools and other public areas, including administrative offices and libraries, for safe relocation.",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "house-removal-7",
+      "route": "/house-removal",
+      "question": "Does the local move get completed within a single day or not?",
+      "answer": "Yes, most local moves can be completed within a single day, depending on the specific house size.",
+      "sortOrder": 7,
+      "isActive": true
+    },
+    {
+      "id": "how-to-move-heavy-items-with-ease-1",
+      "route": "/how-to-move-heavy-items-with-ease",
+      "question": "What type of equipment is used to lift the furniture?",
+      "answer": "The equipment used for lifting the furniture includes sliders and dollies.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "how-to-move-heavy-items-with-ease-2",
+      "route": "/how-to-move-heavy-items-with-ease",
+      "question": "How can heavy objects be lifted without hurting the back?",
+      "answer": "To lift heavy objects without hurting your back, use your legs; bend at your knees, but remember not to bend at the waist.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "how-to-move-heavy-items-with-ease-3",
+      "route": "/how-to-move-heavy-items-with-ease",
+      "question": "Which method is better: push or pull the object?",
+      "answer": "You can push the heavy object, but avoid pulling it backwards.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "how-to-move-heavy-items-with-ease-4",
+      "route": "/how-to-move-heavy-items-with-ease",
+      "question": "How to make heavy items lighter and make the lifting easier?",
+      "answer": "To make heavy items lighter, remove the detachable items, keep them empty and disassemble if possible.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "home-1",
+      "route": "/",
+      "question": "How do I book Galaxy Movers Regina?",
+      "answer": "The booking process in Galaxy Movers Regina is very easy. You can visit us directly, or call us. You can even fill the online form including selected service, moving details etc. Rest everything can be handled by our team.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "home-2",
+      "route": "/",
+      "question": "Is Galaxy Movers Regina fully insured?",
+      "answer": "Yes, we are fully verified and licensed. We ensure complete safety of your items during the relocation. We serve both residential and commercial moves regardless of the size.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "home-3",
+      "route": "/",
+      "question": "Do you offer packing and unpacking services?",
+      "answer": "Yes, we offer both packing and unpacking services to make your move comfortable and smooth as much as possible.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "home-4",
+      "route": "/",
+      "question": "What areas does Galaxy Movers Regina serve?",
+      "answer": "Galaxy movers Regina serves Regina and its surrounding areas. If you want to know where we serve your area or not. Contact us to confirm service availability in your area.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "home-5",
+      "route": "/",
+      "question": "Can I get a free moving estimate?",
+      "answer": "Yes, we offer a free moving estimate. Contact us with your move details we will provide you with a unique quote as per your needs.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "home-6",
+      "route": "/",
+      "question": "What do professional movers and packers do?",
+      "answer": "You can engage with the Galaxy Movers Regina, having professional movers and packers in Regina, who are determined to provide you with the safe moving of your belongings to specific destinations. We ensure that each item is held carefully to protect it from any kind of damage.",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "home-7",
+      "route": "/",
+      "question": "What is basically included in the charges of packing and moving services?",
+      "answer": "We include the charges for packing your heavy items with the use of specialised material, then loading those items. Along with this, after reaching your destination, we also help you unload your belongings safely.",
+      "sortOrder": 7,
+      "isActive": true
+    },
+    {
+      "id": "home-8",
+      "route": "/",
+      "question": "How should I engage with your moving services?",
+      "answer": "You can reach out to our professional movers and packers in Regina by contacting us via call, and be clear about your requirements. You can discuss your specific queries and preferred charges on a call. Afterwards, you’ll get an email from us, reflecting that we have accepted your booking and will be there soon at your given time.",
+      "sortOrder": 8,
+      "isActive": true
+    },
+    {
+      "id": "home-9",
+      "route": "/",
+      "question": "How is packing done in a professional manner for safe handling?",
+      "answer": "By engaging with Galaxy Movers Regina- the best moving company in Regina, you can remain stress-free regarding the careful packing of your crucial items while moving. We use specialised materials such as bubble wrap and sturdy boxes to provide a protective shield for your belongings.",
+      "sortOrder": 9,
+      "isActive": true
+    },
+    {
+      "id": "home-10",
+      "route": "/",
+      "question": "Are you an expert in handling items such as pianos, antiques and pool tables?",
+      "answer": "Yes, the professional movers and packers of the best moving company in Regina provide you with the skilled and expert movers that are proficient in handling items such as pianos, antiques and pool tables. We ensure that such items are handle efficiently and carefully in order to avoid damaging the quality of such items.",
+      "sortOrder": 10,
+      "isActive": true
+    },
+    {
+      "id": "home-11",
+      "route": "/",
+      "question": "What is the best time to book movers and packers for a stress-free",
+      "answer": "You can book the excellent moving services four to six days in advance to experience the stress-free and trouble-free shifting of your belongings. Booking at early dates can prevent you from any hassle, thus providing you with peace of mind that your belongings are transferred safely.",
+      "sortOrder": 11,
+      "isActive": true
+    },
+    {
+      "id": "home-12",
+      "route": "/",
+      "question": "Do you provide any solutions for damaged or stolen goods during transit?",
+      "answer": "Since we are bound to specific insurance policies, all the damage caused to your items during transit will be covered under the policy, hence providing effective solutions for your damaged or stolen goods. Make sure to ask about such queries with our professionals beforehand for a hassle-free transit of your goods.",
+      "sortOrder": 12,
+      "isActive": true
+    },
+    {
+      "id": "home-13",
+      "route": "/",
+      "question": "Is it necessary for me to be present during the packing and unpacking of my belongings?",
+      "answer": "Yes, it is important for you to be present during the packing and unpacking of your belongings in order to get a thorough analysis of our services. Along with this, it is crucial to guide our movers and packers regarding the careful handling of your fragile items.",
+      "sortOrder": 13,
+      "isActive": true
+    },
+    {
+      "id": "home-14",
+      "route": "/",
+      "question": "Can you safely secure my items when there’s some time before delivery?",
+      "answer": "Yes, we ensure that your items are secured safely when there’s some time before the delivery with the aim of protecting them from harsh weather conditions. The professionals have better knowledge for properly securing your fragile items, thus providing you with an effective storage solution.",
+      "sortOrder": 14,
+      "isActive": true
+    },
+    {
+      "id": "home-15",
+      "route": "/",
+      "question": "Carrying heavy items from home to the dorm room is a daunting task for me. Do professional movers provide help in this?",
+      "answer": "Yes, engaging with the best moving company can provide you with this amazing service of moving heavy items for students, thus easing their load. Through this comprehensive approach, it is ensured that, as a student, your precious time is saved by taking the responsibility of transferring your goods to the dorm rooms.",
+      "sortOrder": 15,
+      "isActive": true
+    },
+    {
+      "id": "home-16",
+      "route": "/",
+      "question": "Which household appliances do professional movers carry to land them safely?",
+      "answer": "Professional movers are trained to carry household appliances such as refrigerators and washing machines to transfer them securely without causing any damage. Along with this, dishwashers and microwaves are also moved professionally to place them safely in your new location.",
+      "sortOrder": 16,
+      "isActive": true
+    },
+    {
+      "id": "home-17",
+      "route": "/",
+      "question": "How are household appliances lifted safely?",
+      "answer": "We make sure that your household items, such as freezers and water heaters, are packed in a protective shield, like moving blankets, hence protecting them from sudden shifts and dents. The professionals understand the need to wrap your household items in a secure manner; therefore, each item remains protected from dents and other kinds of damage.",
+      "sortOrder": 17,
+      "isActive": true
+    },
+    {
+      "id": "home-18",
+      "route": "/",
+      "question": "I am very possessive regarding the lifting of my antiques and art, so can I trust professional movers with that?",
+      "answer": "Certainly, professional movers understand your possessiveness regarding this; therefore, they ensure that your collection of antiques and art is carried safely without causing any damage to them.",
+      "sortOrder": 18,
+      "isActive": true
+    },
+    {
+      "id": "home-19",
+      "route": "/",
+      "question": "What type of packing material do professionals use for carrying books safely?",
+      "answer": "The professionals use cardboard boxes, which are available according to the size of your belongings, therefore providing the best protective shield for your books.",
+      "sortOrder": 19,
+      "isActive": true
+    },
+    {
+      "id": "home-20",
+      "route": "/",
+      "question": "How do professionals cover house or office furniture to avoid any damage?",
+      "answer": "The professionals understand your concern regarding protecting house or office furniture from any damage; therefore, the comprehensive use of moving blankets is recommended. This can efficiently protect your furniture from getting damaged during transit.",
+      "sortOrder": 20,
+      "isActive": true
+    },
+    {
+      "id": "junk-removal-1",
+      "route": "/junk-removal",
+      "question": "During a junk pickup, what type of items can your experts remove?",
+      "answer": "Our expert team removes old heavy furniture, sofas, mattresses, office furniture and common household clutter. To remove these items, our team uses machinery if needed.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "junk-removal-2",
+      "route": "/junk-removal",
+      "question": "What do you do with usable furniture?",
+      "answer": "We focus on environmentally friendly service, as we actively partner with local Regina Charities and shelters to donate usable furniture and clothes whenever possible.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "junk-removal-3",
+      "route": "/junk-removal",
+      "question": "What is the method of calculating your price for junk removal?",
+      "answer": "Price totally depends upon the volume of space your items take up in the trucks, including all labour, loading, and disposal fees, with zero hidden charges.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "junk-removal-4",
+      "route": "/junk-removal",
+      "question": "Do I need to move the items out of my location for you?",
+      "answer": "No, you do not have to do anything; our team will remove items from wherever they are located inside your home, office or basement.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "junk-removal-5",
+      "route": "/junk-removal",
+      "question": "Can you provide same-day service of junk removal in Regina?",
+      "answer": "Yes, we do provide service same day or next day depending on the daily truck schedule in Regina.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "junk-removal-6",
+      "route": "/junk-removal",
+      "question": "What items are not accepted?",
+      "answer": "Hazardous Items such as motor oil, fuel, and carbon batteries are banned because these require specialized disposal.",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "long-distance-moving-and-packing-1",
+      "route": "/long-distance-moving-and-packing",
+      "question": "Do your movers cost a lot for a long-distance move or not?",
+      "answer": "Generally, our movers charge on the basis of the specific distance and total weight of the goods, which is provided to you through the exact quotes. Flat-rate pricing for long-distance moving is around $3,000 to $10,000, which can vary according to the distance and specific route.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "long-distance-moving-and-packing-2",
+      "route": "/long-distance-moving-and-packing",
+      "question": "Is it possible to book your movers during the festive season?",
+      "answer": "Yes, you can book our movers during the festive season as well; however, the scheduling depends on how far in advance you book and the availability of the slot.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "long-distance-moving-and-packing-3",
+      "route": "/long-distance-moving-and-packing",
+      "question": "Do you also help in carrying the vehicles during long-distance moves or not?",
+      "answer": "Our long-distance move includes all the office and house belongings; however, there are no specialized services for moving cars or vehicles.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "long-distance-moving-and-packing-4",
+      "route": "/long-distance-moving-and-packing",
+      "question": "Will I get a refund after canceling my long-distance move or not?",
+      "answer": "It entirely depends on the cancellation terms and refund policies written specifically in your moving contract.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "long-distance-moving-and-packing-5",
+      "route": "/long-distance-moving-and-packing",
+      "question": "Does a long-distance move take up to two days?",
+      "answer": "Yes, a long-distance move can last up to two days if it's between two different provinces; however, the exact time depends on the particular distance that needs to be covered.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "long-distance-moving-and-packing-6",
+      "route": "/long-distance-moving-and-packing",
+      "question": "Should I not carry the perishable items during a long-distance move?",
+      "answer": "No, you must not carry perishable items on your long-distance move, as it is totally avoided by the experts.",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "long-distance-moving-and-packing-7",
+      "route": "/long-distance-moving-and-packing",
+      "question": "What is generally included in the moving contract for a long-distance move?",
+      "answer": "Generally, different terms and conditions are included in the moving contract, such as a binding and non-binding estimate, along with specific services, pickup date and cancellation and refund policies.",
+      "sortOrder": 7,
+      "isActive": true
+    },
+    {
+      "id": "manpower-only-1",
+      "route": "/manpower-only",
+      "question": "What does the term manpower only mean?",
+      "answer": "It means you only hire the workers to help you carry heavy appliances you can't carry due to their physical strength. You plan the arrangements of trucks and containers yourself; the crew will be responsible for the heavy lifting, carrying, truck loading, or unloading for you.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "manpower-only-2",
+      "route": "/manpower-only",
+      "question": "Do you provide moving help and transportation?",
+      "answer": "Our task is to carry heavy objects and make sure the clients are stress-free during the moving process. For transport, you have to arrange it yourself.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "manpower-only-3",
+      "route": "/manpower-only",
+      "question": "Is it possible to hire you only for moving my heavy furniture inside my house?",
+      "answer": "Yes, you can hire our Manpower Moving Service Regina crew to move your furniture up and down the stairs and rearrange your home.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "manpower-only-4",
+      "route": "/manpower-only",
+      "question": "How do you calculate the price for manpower services?",
+      "answer": "The calculations are simple; we use an hourly rate depending on the number of helpers you need, since there is no moving truck involved. If a small job takes less time, your bill stays low.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "manpower-only-5",
+      "route": "/manpower-only",
+      "question": "Do I have to pay extra money when the process takes longer than we have planned?",
+      "answer": "When the task extends the time frame you agreed to, you only calculate the working hours they took to move your furniture.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "manpower-only-6",
+      "route": "/manpower-only",
+      "question": "When I hire the manpower moving team, do I have to provide protective equipment such as PPE?",
+      "answer": "There is no need to bring it; they will come prepared. They know which types of tools to carry when they go to work daily.",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "manpower-only-7",
+      "route": "/manpower-only",
+      "question": "Can you help clear out the heavy junk in my garage?",
+      "answer": "Yes, the manpower performs great work lifting heavy objects. We can remove all the junk and unwanted broken objects out of the garage and ensure it looks good and clean.",
+      "sortOrder": 7,
+      "isActive": true
+    },
+    {
+      "id": "manpower-only-8",
+      "route": "/manpower-only",
+      "question": "What happens if your crew fails to lift a specific appliance?",
+      "answer": "They cannot lift dangerous objects, which is done to protect their own safety. When you have heavy appliances, you have to tell us on time so that we can bring the right team.",
+      "sortOrder": 8,
+      "isActive": true
+    },
+    {
+      "id": "moving-from-regina-to-calgary-safety-tips-you-need-to-know-for-moving-heavy-machinery-1",
+      "route": "/moving-from-regina-to-calgary-safety-tips-you-need-to-know-for-moving-heavy-machinery",
+      "question": "What to check before moving the heavy machinery from Regina to Calgary?",
+      "answer": "Before moving the heavy machinery, always read the guidelines from the manufacturer, secure vulnerable parts and verify the exact dimensions.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "moving-from-regina-to-calgary-safety-tips-you-need-to-know-for-moving-heavy-machinery-2",
+      "route": "/moving-from-regina-to-calgary-safety-tips-you-need-to-know-for-moving-heavy-machinery",
+      "question": "How can the machine's centre of gravity be found?",
+      "answer": "Rather than guessing the machine’s centre of gravity, it's better to consult the manufacturer's documentation.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "moving-from-regina-to-calgary-safety-tips-you-need-to-know-for-moving-heavy-machinery-3",
+      "route": "/moving-from-regina-to-calgary-safety-tips-you-need-to-know-for-moving-heavy-machinery",
+      "question": "Which equipment is used for handling the heavy objects?",
+      "answer": "The equipment used for handling the heavy objects includes machinery skates, toe jacks, rollers and overhead cranes.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "moving-from-regina-to-calgary-safety-tips-you-need-to-know-for-moving-heavy-machinery-4",
+      "route": "/moving-from-regina-to-calgary-safety-tips-you-need-to-know-for-moving-heavy-machinery",
+      "question": "How can the machinery get secured onto a flatbed trailer?",
+      "answer": "The machinery gets secured onto a flatbed trailer by using rated chains that exceed the total weight of the load.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "moving-from-regina-to-calgary-safety-tips-you-need-to-know-for-moving-heavy-machinery-5",
+      "route": "/moving-from-regina-to-calgary-safety-tips-you-need-to-know-for-moving-heavy-machinery",
+      "question": "Which transport vehicle is used for transporting heavy machinery?",
+      "answer": "The type of transport vehicle used depends on the profile of the machine and the loading setup, but basically, hydraulic trailers and low-deck trailers are used for transporting heavy machinery.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "moving-from-regina-to-winnipeg-what-changes-in-the-plan-1",
+      "route": "/moving-from-regina-to-winnipeg-what-changes-in-the-plan",
+      "question": "Which one is a better option: to rent a truck or hire a professional moving company?",
+      "answer": "If you rent a truck, it means you have to pack and carry your belongings alone and drive a massive distance. Hiring a full-service team like Galaxy Movers Regina changes your plan completely because they do all the tasks, from packing and lifting heavy appliances to loading the truck safely, and drive the heavy truck across the provincial border for you.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "moving-from-regina-to-winnipeg-what-changes-in-the-plan-2",
+      "route": "/moving-from-regina-to-winnipeg-what-changes-in-the-plan",
+      "question": "What is the distance between Regina and Winnipeg?",
+      "answer": "Moving to these 2 cities covers roughly 575 kilometres on highways; time taken changes because of the conditions of the road, traffic conditions, changes in weather and your speed.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "moving-from-regina-to-winnipeg-what-changes-in-the-plan-3",
+      "route": "/moving-from-regina-to-winnipeg-what-changes-in-the-plan",
+      "question": "What is the process for setting up electricity and heating at my new place?",
+      "answer": "Arranging your home services is actually easier in Winnipeg because a single provider, Manitoba Hydro, takes care of both your electricity and your gas heating. This is a nice change from Regina, where you have to manage two separate accounts with different companies to keep your lights and heat on.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "moving-from-regina-to-winnipeg-what-changes-in-the-plan-4",
+      "route": "/moving-from-regina-to-winnipeg-what-changes-in-the-plan",
+      "question": "How can I prepare to settle down in Winnipeg?",
+      "answer": "You have to set up your government services, such as applying for Manitoba health services during your first week and update your address by changing it with the CRA, your bank, and your employer so your mail and tax documents go to the right place",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "packaging-materials-1",
+      "route": "/packaging-materials",
+      "question": "Which type of packing materials are found in the bundled kit?",
+      "answer": "It is a collection of all the packing materials needed when you want to move. It saves you from moving up and down looking for them, and it also saves time and labor.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "packaging-materials-2",
+      "route": "/packaging-materials",
+      "question": "What if I use the free grocery store boxes to pack my fragile kitchenware and wardrobe glasses?",
+      "answer": "These types of boxes are very soft and thin, and they get affected easily by moisture. If you use them for packing heavy items, they collapse, which instantly damages the fragile items.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "packaging-materials-3",
+      "route": "/packaging-materials",
+      "question": "What’s the difference between the commercial grade boxes and a typical grocery box?",
+      "answer": "During transit, they prevent the movement of items that can break and, because of how they are made, can protect the glasses and fragile items. Grocery boxes can easily get damaged by moisture.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "packaging-materials-4",
+      "route": "/packaging-materials",
+      "question": "What is the reason for using unprinted packing paper instead of any newspaper?",
+      "answer": "They are safe and cannot leave any ink on the items used to wrap them. They are also clean; when you reach to your new home, you can place them in the correct position without washing again.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "packaging-materials-5",
+      "route": "/packaging-materials",
+      "question": "How do hanging boxes protect my clothes in transit, and what's the right way to load them into the truck?",
+      "answer": "It is a place where you put clothes that cannot be folded in suitcases, and it prevents clothes from getting wrinkled. Movers set it down on the truck floor, lean it against the wall and tie it so it won't fall.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "packaging-materials-6",
+      "route": "/packaging-materials",
+      "question": "Why do movers suggest we should not put empty boxes inside the truck?",
+      "answer": "When a box has empty air pockets, those items inside obviously move and smash into each other during the drive. The best option is to fill the empty spaces with crushed packing paper.",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "packaging-materials-7",
+      "route": "/packaging-materials",
+      "question": "Can your moving team help me pack my stuff, or do I have to do it myself?",
+      "answer": "Yes, Galaxy Movers Regina offers packing services, and it is up to you to choose a few options depending on the type of help you want. You can pack yourself, and the moving crew will handle the fragile packages.",
+      "sortOrder": 7,
+      "isActive": true
+    },
+    {
+      "id": "packaging-materials-8",
+      "route": "/packaging-materials",
+      "question": "Can you deliver my packing materials right in front of the door in Regina?",
+      "answer": "Yes, we do deliver your packing materials to your doorstep anywhere in Regina. If you are not at home, you can tell our moving crew to leave them wherever you think it is safe, for example, in the garage, or follow any instructions from you.",
+      "sortOrder": 8,
+      "isActive": true
+    },
+    {
+      "id": "piano-moving-1",
+      "route": "/piano-moving",
+      "question": "Can I move my piano with the help of my friends?",
+      "answer": "No, it's not heavy, but if you don’t know how to handle it, you can damage it because it is a machine that has a lot of moving parts. Without the use of dollies, it can move, leading to permanent injuries and permanent damage to the piano.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "piano-moving-2",
+      "route": "/piano-moving",
+      "question": "Do you provide insurance for my piano during transit?",
+      "answer": "We do provide insurance because there are unpredictable accidents that happen. So we make sure to move prepared to cover those incidents.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "piano-moving-3",
+      "route": "/piano-moving",
+      "question": "What are the protective measures that can be done to protect my floor, walls and the instrument itself?",
+      "answer": "For your floors, they will remain in good condition because we use mats that can protect them; for walls, our team knows how to move it around the corners of the house. The piano will be in the safest truck that is comfortable, and the driver knows how to drive around sharp corners to avoid shifting and movement that can destroy it.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "piano-moving-4",
+      "route": "/piano-moving",
+      "question": "What do I do after my piano arrives?",
+      "answer": "You can play your piano after it has been set up in its new room; all you need to do is wait before getting it tuned.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "piano-moving-5",
+      "route": "/piano-moving",
+      "question": "What happens if the weather becomes very bad on the moving day?",
+      "answer": "Regina weather changes every time; it can be raining or snowing. We use extra wrapping layers for waterproofing to protect the piano during the short walk to the truck and transport it via a dry vehicle.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "piano-moving-6",
+      "route": "/piano-moving",
+      "question": "Do you pay for extra charges when moving the piano in and out of the room?",
+      "answer": "We offer free upfront quotes with absolutely no hidden fees. The standard work of moving your piano in and out of the room is completely covered in your initial price!",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "piano-moving-7",
+      "route": "/piano-moving",
+      "question": "Do you have to remove all the inside parts of the piano to transport it?",
+      "answer": "Our movers know when to remove them. Removing these components would damage the piano and throw it permanently out of tune.",
+      "sortOrder": 7,
+      "isActive": true
+    },
+    {
+      "id": "pre-move-floor-plan-furniture-measurement-for-senior-moving-will-your-furniture-actually-fit-1",
+      "route": "/pre-move-floor-plan-furniture-measurement-for-senior-moving-will-your-furniture-actually-fit",
+      "question": "Do movers in Regina charge high during the peak season?",
+      "answer": "Yes, movers in Regina charge more during the peak season; the actual price rises by 20% to 30% due to their tight schedules and back-to-back moves.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "pre-move-floor-plan-furniture-measurement-for-senior-moving-will-your-furniture-actually-fit-2",
+      "route": "/pre-move-floor-plan-furniture-measurement-for-senior-moving-will-your-furniture-actually-fit",
+      "question": "Do movers in Regina have access to donation organizations for donating usable items?",
+      "answer": "Yes, most of the movers in Regina have easy access to different organizations for donating your usable items.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "pre-move-floor-plan-furniture-measurement-for-senior-moving-will-your-furniture-actually-fit-3",
+      "route": "/pre-move-floor-plan-furniture-measurement-for-senior-moving-will-your-furniture-actually-fit",
+      "question": "How to reduce the moving cost in Regina?",
+      "answer": "You can simply exclude the packing services from your full-moving services, along with reducing the weight of your belongings by sorting some of them for donation, sale, or disposal.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "pre-move-floor-plan-furniture-measurement-for-senior-moving-will-your-furniture-actually-fit-4",
+      "route": "/pre-move-floor-plan-furniture-measurement-for-senior-moving-will-your-furniture-actually-fit",
+      "question": "Does measuring the furniture before moving charge extra in the moving cost in Regina?",
+      "answer": "No, furniture measuring before moving does not charge you extra in the moving cost; in fact, measurement can help the movers place the furniture in the new place precisely.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-alberta-movers-1",
+      "route": "/regina-to-alberta-movers",
+      "question": "How long does moving from Regina to Alberta take?",
+      "answer": "Our dedicated Regina to All Alberta (Calgary, Edmonton, Red Deer, Lethbridge) route covers 750 – 850 km along Trans-Canada Hwy 1 & Yellowhead Hwy 16, with typical delivery in 1–2 Days Direct Door-to-Door. We provide confirmed loading and arrival windows for every booking.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-alberta-movers-2",
+      "route": "/regina-to-alberta-movers",
+      "question": "How much does it cost to move from Regina to Alberta?",
+      "answer": "Typical moves from Regina to Alberta range around $2,500 – $6,200 (flat-rate options) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-alberta-movers-3",
+      "route": "/regina-to-alberta-movers",
+      "question": "Do you include packing, furniture disassembly, and insurance?",
+      "answer": "Yes. Every Regina to Alberta relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-brampton-on-movers-1",
+      "route": "/regina-to-brampton-on-movers",
+      "question": "How long does moving from Regina to Brampton, ON take?",
+      "answer": "Our dedicated Regina to Brampton, ON route covers ~2,670 km along Trans-Canada East & Ontario Hwy 401 / 410, with typical delivery in 4–6 Days Door-to-Door Direct. We provide confirmed loading and arrival windows for every booking.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-brampton-on-movers-2",
+      "route": "/regina-to-brampton-on-movers",
+      "question": "How much does it cost to move from Regina to Brampton, ON?",
+      "answer": "Typical moves from Regina to Brampton, ON range around $5,300 – $10,500 (transparent quote) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-brampton-on-movers-3",
+      "route": "/regina-to-brampton-on-movers",
+      "question": "Do you include packing, furniture disassembly, and insurance?",
+      "answer": "Yes. Every Regina to Brampton, ON relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-carlyle-movers-1",
+      "route": "/regina-to-carlyle-movers",
+      "question": "How long does moving from Regina to Carlyle take?",
+      "answer": "Our dedicated Regina to Carlyle, SK route covers ~195 km along Highway 48 / Highway 13 & Highway 9, with typical delivery in Same-Day Direct Delivery (~2.2 hrs drive). We provide confirmed loading and arrival windows for every booking.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-carlyle-movers-2",
+      "route": "/regina-to-carlyle-movers",
+      "question": "How much does it cost to move from Regina to Carlyle?",
+      "answer": "Typical moves from Regina to Carlyle range around $850 – $2,350 (by home size) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-carlyle-movers-3",
+      "route": "/regina-to-carlyle-movers",
+      "question": "Do you include packing, furniture disassembly, and insurance?",
+      "answer": "Yes. Every Regina to Carlyle relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-edmonton-ab-movers-1",
+      "route": "/regina-to-edmonton-ab-movers",
+      "question": "How long does moving from Regina to Edmonton, AB take?",
+      "answer": "Our dedicated Regina to Edmonton, AB route covers ~785 km along Highway 11 & Highway 16 (Yellowhead Hwy), with typical delivery in Next-Day Guaranteed Window (1–2 Days). We provide confirmed loading and arrival windows for every booking.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-edmonton-ab-movers-2",
+      "route": "/regina-to-edmonton-ab-movers",
+      "question": "How much does it cost to move from Regina to Edmonton, AB?",
+      "answer": "Typical moves from Regina to Edmonton, AB range around $2,600 – $5,800 (dedicated truck) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-edmonton-ab-movers-3",
+      "route": "/regina-to-edmonton-ab-movers",
+      "question": "Do you include packing, furniture disassembly, and insurance?",
+      "answer": "Yes. Every Regina to Edmonton, AB relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-estevan-movers-1",
+      "route": "/regina-to-estevan-movers",
+      "question": "How long does moving from Regina to Estevan take?",
+      "answer": "Our dedicated Regina to Estevan, SK route covers ~205 km along Highway 6 & Highway 39 South, with typical delivery in Same-Day Direct Delivery (~2.5 hrs drive). We provide confirmed loading and arrival windows for every booking.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-estevan-movers-2",
+      "route": "/regina-to-estevan-movers",
+      "question": "How much does it cost to move from Regina to Estevan?",
+      "answer": "Typical moves from Regina to Estevan range around $850 – $2,400 (by volume) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-estevan-movers-3",
+      "route": "/regina-to-estevan-movers",
+      "question": "Do you include packing, furniture disassembly, and insurance?",
+      "answer": "Yes. Every Regina to Estevan relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-indian-head-movers-1",
+      "route": "/regina-to-indian-head-movers",
+      "question": "How long does moving from Regina to Indian Head take?",
+      "answer": "Our dedicated Regina to Indian Head, SK route covers ~70 km along Trans-Canada Highway 1 East, with typical delivery in Same-Day Express Move (~45 mins drive). We provide confirmed loading and arrival windows for every booking.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-indian-head-movers-2",
+      "route": "/regina-to-indian-head-movers",
+      "question": "How much does it cost to move from Regina to Indian Head?",
+      "answer": "Typical moves from Regina to Indian Head range around $550 – $1,650 (hourly or flat) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-indian-head-movers-3",
+      "route": "/regina-to-indian-head-movers",
+      "question": "Do you include packing, furniture disassembly, and insurance?",
+      "answer": "Yes. Every Regina to Indian Head relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-katepwa-beach-movers-1",
+      "route": "/regina-to-katepwa-beach-movers",
+      "question": "How long does moving from Regina to Katepwa Beach take?",
+      "answer": "Our dedicated Regina to Katepwa Beach, SK route covers ~85 km along Highway 1 East & Highway 56 North, with typical delivery in Same-Day Valley & Lake Delivery (~1 hr). We provide confirmed loading and arrival windows for every booking.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-katepwa-beach-movers-2",
+      "route": "/regina-to-katepwa-beach-movers",
+      "question": "How much does it cost to move from Regina to Katepwa Beach?",
+      "answer": "Typical moves from Regina to Katepwa Beach range around $620 – $1,850 (by home size) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-katepwa-beach-movers-3",
+      "route": "/regina-to-katepwa-beach-movers",
+      "question": "Do you include packing, furniture disassembly, and insurance?",
+      "answer": "Yes. Every Regina to Katepwa Beach relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-kelowna-bc-movers-1",
+      "route": "/regina-to-kelowna-bc-movers",
+      "question": "How long does moving from Regina to Kelowna, BC take?",
+      "answer": "Our dedicated Regina to Kelowna, BC route covers ~1,340 km along Trans-Canada Hwy 1 & Highway 97A (Okanagan), with typical delivery in 2–3 Days Direct Okanagan Delivery. We provide confirmed loading and arrival windows for every booking.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-kelowna-bc-movers-2",
+      "route": "/regina-to-kelowna-bc-movers",
+      "question": "How much does it cost to move from Regina to Kelowna, BC?",
+      "answer": "Typical moves from Regina to Kelowna, BC range around $3,600 – $7,800 (flat-rate estimate) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-kelowna-bc-movers-3",
+      "route": "/regina-to-kelowna-bc-movers",
+      "question": "Do you include packing, furniture disassembly, and insurance?",
+      "answer": "Yes. Every Regina to Kelowna, BC relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-ontario-movers-1",
+      "route": "/regina-to-ontario-movers",
+      "question": "How long does moving from Regina to Ontario take?",
+      "answer": "Our dedicated Regina to All Ontario (GTA, Ottawa, London, Hamilton, Kitchener) route covers 2,550 – 2,850 km along Trans-Canada Hwy 17 & Hwy 401 Corridor, with typical delivery in 4–6 Days Coast-to-Central Delivery. We provide confirmed loading and arrival windows for every booking.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-ontario-movers-2",
+      "route": "/regina-to-ontario-movers",
+      "question": "How much does it cost to move from Regina to Ontario?",
+      "answer": "Typical moves from Regina to Ontario range around $5,200 – $10,900 (transparent flat rate) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-ontario-movers-3",
+      "route": "/regina-to-ontario-movers",
+      "question": "Do you include packing, furniture disassembly, and insurance?",
+      "answer": "Yes. Every Regina to Ontario relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-ottawa-on-movers-1",
+      "route": "/regina-to-ottawa-on-movers",
+      "question": "How long does moving from Regina to Ottawa, ON take?",
+      "answer": "Our dedicated Regina to Ottawa, ON route covers ~2,780 km along Trans-Canada Hwy 17 (Ottawa Valley), with typical delivery in 4–6 Days Direct Capital Corridor. We provide confirmed loading and arrival windows for every booking.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-ottawa-on-movers-2",
+      "route": "/regina-to-ottawa-on-movers",
+      "question": "How much does it cost to move from Regina to Ottawa, ON?",
+      "answer": "Typical moves from Regina to Ottawa, ON range around $5,500 – $11,000 (by shipment weight) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-ottawa-on-movers-3",
+      "route": "/regina-to-ottawa-on-movers",
+      "question": "Do you include packing, furniture disassembly, and insurance?",
+      "answer": "Yes. Every Regina to Ottawa, ON relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-rouleau-movers-1",
+      "route": "/regina-to-rouleau-movers",
+      "question": "How long does moving from Regina to Rouleau take?",
+      "answer": "Our dedicated Regina to Rouleau, SK route covers ~50 km along Highway 39 & Highway 714 Southwest, with typical delivery in Same-Day Local Regional Move (~35 mins). We provide confirmed loading and arrival windows for every booking.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-rouleau-movers-2",
+      "route": "/regina-to-rouleau-movers",
+      "question": "How much does it cost to move from Regina to Rouleau?",
+      "answer": "Typical moves from Regina to Rouleau range around $490 – $1,450 (flat or hourly) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-rouleau-movers-3",
+      "route": "/regina-to-rouleau-movers",
+      "question": "Do you include packing, furniture disassembly, and insurance?",
+      "answer": "Yes. Every Regina to Rouleau relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-saskatoon-movers-1",
+      "route": "/regina-to-saskatoon-movers",
+      "question": "How long does moving from Regina to Saskatoon take?",
+      "answer": "Our dedicated Regina to Saskatoon, SK route covers ~260 km along Highway 11 (Louis Riel Trail), with typical delivery in Same-Day Direct Delivery (3–5 hrs drive). We provide confirmed loading and arrival windows for every booking.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-saskatoon-movers-2",
+      "route": "/regina-to-saskatoon-movers",
+      "question": "How much does it cost to move from Regina to Saskatoon?",
+      "answer": "Typical moves from Regina to Saskatoon range around $950 – $2,800 (by home size) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-saskatoon-movers-3",
+      "route": "/regina-to-saskatoon-movers",
+      "question": "Do you include packing, furniture disassembly, and insurance?",
+      "answer": "Yes. Every Regina to Saskatoon relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-surrey-bc-movers-1",
+      "route": "/regina-to-surrey-bc-movers",
+      "question": "How long does moving from Regina to Surrey, BC take?",
+      "answer": "Our dedicated Regina to Surrey, BC route covers ~1,690 km along Trans-Canada Highway 1 into Metro Vancouver, with typical delivery in 2–3 Days Direct Delivery. We provide confirmed loading and arrival windows for every booking.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-surrey-bc-movers-2",
+      "route": "/regina-to-surrey-bc-movers",
+      "question": "How much does it cost to move from Regina to Surrey, BC?",
+      "answer": "Typical moves from Regina to Surrey, BC range around $4,100 – $8,600 (by inventory size) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-surrey-bc-movers-3",
+      "route": "/regina-to-surrey-bc-movers",
+      "question": "Do you include packing, furniture disassembly, and insurance?",
+      "answer": "Yes. Every Regina to Surrey, BC relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-toronto-on-movers-1",
+      "route": "/regina-to-toronto-on-movers",
+      "question": "How long does moving from Regina to Toronto, ON take?",
+      "answer": "Our dedicated Regina to Toronto, ON route covers ~2,700 km along Trans-Canada Hwy 1 / Hwy 17 / Hwy 401 Eastbound, with typical delivery in 4–6 Days Dedicated Cross-Canada. We provide confirmed loading and arrival windows for every booking.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-toronto-on-movers-2",
+      "route": "/regina-to-toronto-on-movers",
+      "question": "How much does it cost to move from Regina to Toronto, ON?",
+      "answer": "Typical moves from Regina to Toronto, ON range around $5,400 – $10,800 (custom flat quote) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-toronto-on-movers-3",
+      "route": "/regina-to-toronto-on-movers",
+      "question": "Do you include packing, furniture disassembly, and insurance?",
+      "answer": "Yes. Every Regina to Toronto, ON relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-vancouver-bc-movers-1",
+      "route": "/regina-to-vancouver-bc-movers",
+      "question": "How long does moving from Regina to Vancouver, BC take?",
+      "answer": "Our dedicated Regina to Vancouver, BC route covers ~1,720 km along Trans-Canada Highway 1 Westbound, with typical delivery in 2–3 Days Express West Coast Transit. We provide confirmed loading and arrival windows for every booking.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-vancouver-bc-movers-2",
+      "route": "/regina-to-vancouver-bc-movers",
+      "question": "How much does it cost to move from Regina to Vancouver, BC?",
+      "answer": "Typical moves from Regina to Vancouver, BC range around $4,200 – $8,900 (flat-rate estimate) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-vancouver-bc-movers-3",
+      "route": "/regina-to-vancouver-bc-movers",
+      "question": "Do you include packing, furniture disassembly, and insurance?",
+      "answer": "Yes. Every Regina to Vancouver, BC relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-victoria-bc-movers-1",
+      "route": "/regina-to-victoria-bc-movers",
+      "question": "How long does moving from Regina to Victoria, BC take?",
+      "answer": "Our dedicated Regina to Victoria, BC route covers ~1,830 km along Trans-Canada Hwy 1 & BC Ferries (Vancouver Island), with typical delivery in 3–4 Days Coordinated Island Delivery. We provide confirmed loading and arrival windows for every booking.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-victoria-bc-movers-2",
+      "route": "/regina-to-victoria-bc-movers",
+      "question": "How much does it cost to move from Regina to Victoria, BC?",
+      "answer": "Typical moves from Regina to Victoria, BC range around $4,600 – $9,500 (including ferry routing) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-victoria-bc-movers-3",
+      "route": "/regina-to-victoria-bc-movers",
+      "question": "Do you include packing, furniture disassembly, and insurance?",
+      "answer": "Yes. Every Regina to Victoria, BC relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-wilcox-movers-1",
+      "route": "/regina-to-wilcox-movers",
+      "question": "How long does moving from Regina to Wilcox take?",
+      "answer": "Our dedicated Regina to Wilcox, SK route covers ~42 km along Highway 6 & Highway 39 South, with typical delivery in Same-Day Quick Relocation (~30 mins). We provide confirmed loading and arrival windows for every booking.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-wilcox-movers-2",
+      "route": "/regina-to-wilcox-movers",
+      "question": "How much does it cost to move from Regina to Wilcox?",
+      "answer": "Typical moves from Regina to Wilcox range around $450 – $1,400 (flat or hourly) depending on home size, inventory weight, packing service, and stairs/elevator access. Request a free upfront flat-rate quote online or by calling (306) 450-0708.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "regina-to-wilcox-movers-3",
+      "route": "/regina-to-wilcox-movers",
+      "question": "Do you include packing, furniture disassembly, and insurance?",
+      "answer": "Yes. Every Regina to Wilcox relocation includes quilted moving blankets, shrink-wrap protection, standard furniture disassembly/reassembly, floor runners, and cargo transit insurance.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "seniors-moving-1",
+      "route": "/seniors-moving",
+      "question": "How does Galaxy Movers help seniors downsize their homes?",
+      "answer": "Our patient team assists in sorting belongings, carefully packing keepsakes, coordinating donations, and organizing furniture layout for smaller retirement suites.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "seniors-moving-2",
+      "route": "/seniors-moving",
+      "question": "Can you coordinate directly with retirement home management in Regina?",
+      "answer": "Yes! We coordinate move times, elevator bookings, and facility parking rules with staff at retirement residences and assisted living communities across Regina.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "seniors-moving-3",
+      "route": "/seniors-moving",
+      "question": "Do you offer full unpacking and bed setup for seniors?",
+      "answer": "Yes, our turnkey senior moving package includes full unpacking, furniture reassembly, making beds, and positioning essentials so the new home is ready to live in immediately.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "seniors-moving-4",
+      "route": "/seniors-moving",
+      "question": "Can family members be involved throughout the moving process?",
+      "answer": "Absolutely. We encourage family involvement and maintain clear communication with designated family members every step of the way.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "seniors-moving-5",
+      "route": "/seniors-moving",
+      "question": "Are your movers trained to work with older adults?",
+      "answer": "Yes, our movers are selected and trained for patience, clear communication, polite demeanor, and utmost respect for seniors and their sentimental belongings.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "storage-services-1",
+      "route": "/storage-services",
+      "question": "How do you secure your warehouses?",
+      "answer": "We maintain 24/7 CCTV surveillance, electronic access to gates, and an advanced fire protection system; we also offer climate monitoring to protect your valuable items.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "storage-services-2",
+      "route": "/storage-services",
+      "question": "What is your rental storage period?",
+      "answer": "There is no fixed rental period, as our company provides short-term monthly storage, and we provide long-term agreements with discounted rental rates for a couple of months' commitment.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "storage-services-3",
+      "route": "/storage-services",
+      "question": "Which items can you not store in your warehouses?",
+      "answer": "For safety and compliance with rules and regulations, we do not allow the storage of perishable food items, hazardous chemicals and illegal items in our storage.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "storage-services-4",
+      "route": "/storage-services",
+      "question": "What storage options are provided by Galaxy Mover in Regina?",
+      "answer": "We provide clean, pet-controlled areas and climate-controlled storage solutions that are suitable for all types of belongings.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "storage-services-5",
+      "route": "/storage-services",
+      "question": "Do you provide insurance coverage for goods?",
+      "answer": "Yes, if there is any accidental loss, damage or other unfortunate circumstances, you are compensated.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "storage-services-6",
+      "route": "/storage-services",
+      "question": "Before hiring packers and movers, what should I check?",
+      "answer": "You can check customer reviews, some legal documents such as a licence and clarify which service you want.",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "student-moving-in-regina-everything-you-need-for-a-dorm-or-apartment-1",
+      "route": "/student-moving-in-regina-everything-you-need-for-a-dorm-or-apartment",
+      "question": "What size of bedsheets should I carry for a college dorm room?",
+      "answer": "You will need a twin XXL sheet, not a regular twin size, that will pop off the corners of your mattress throughout the night.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "student-moving-in-regina-everything-you-need-for-a-dorm-or-apartment-2",
+      "route": "/student-moving-in-regina-everything-you-need-for-a-dorm-or-apartment",
+      "question": "Should I coordinate with my roommates about shared items?",
+      "answer": "Yes, before buying shared items, you should coordinate with your roommate, as it divides the costs of big purchases such as a mini fridge, TV, and vacuum. To avoid duplicate purchases, make sure to call or text your roommate before buying big shared items.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "student-moving-in-regina-everything-you-need-for-a-dorm-or-apartment-3",
+      "route": "/student-moving-in-regina-everything-you-need-for-a-dorm-or-apartment",
+      "question": "What tips should I follow for college move-out day?",
+      "answer": "Before your move-out date, start packing your essential items at least a week ahead; you can book any professional service when the rates are low.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "student-moving-in-regina-everything-you-need-for-a-dorm-or-apartment-4",
+      "route": "/student-moving-in-regina-everything-you-need-for-a-dorm-or-apartment",
+      "question": "How can I move into a dorm for the first time?",
+      "answer": "Before moving, you can contact your roommate to purchase shared items such as a mini fridge, TV, or microwave. Bring a basic toolkit, bring extra charger cables, and focus on the bed, desk and closet first; then think about decor items.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "student-moving-1",
+      "route": "/student-moving",
+      "question": "Do you offer student discounts for moves in Regina?",
+      "answer": "Yes, Galaxy Movers offers special discounted rates for students attending the University of Regina, Saskatchewan Polytechnic, and local colleges with valid student ID.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "student-moving-2",
+      "route": "/student-moving",
+      "question": "Can you move small loads like a mattress, desk, and a few boxes?",
+      "answer": "Yes! We specialize in small student moves and single-room relocations, ensuring you do not pay for a giant truck you do not need.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "student-moving-3",
+      "route": "/student-moving",
+      "question": "How far in advance should I book for campus move-in and move-out dates?",
+      "answer": "End of August, early September, and end of April are extremely busy. We recommend booking 2 to 3 weeks ahead to lock in your preferred time slot.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "student-moving-4",
+      "route": "/student-moving",
+      "question": "Can you pick up furniture bought on Facebook Marketplace or IKEA for my dorm?",
+      "answer": "Yes, we provide student store pickup and Marketplace delivery across Regina directly to your student apartment.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "student-moving-5",
+      "route": "/student-moving",
+      "question": "Can you split pickups between two roommates sharing a move?",
+      "answer": "Yes! We can do multi-stop pickups for roommates moving into a shared house or apartment in Regina.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "transportation-of-items-1",
+      "route": "/transportation-of-items",
+      "question": "What if any damage is caused during the transit of heavy transportation?",
+      "answer": "We are ready to compensate for that loss, as we are insured, providing you with peace of mind and ensuring that your items are safely in our care.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "transportation-of-items-2",
+      "route": "/transportation-of-items",
+      "question": "Does heavy machinery charge more for a move?",
+      "answer": "Yes, for the move of heavy industrial equipment, your charge would be higher than the light commercial move, as it apparently includes the use of specialized tools and trucks for handling processes.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "transportation-of-items-3",
+      "route": "/transportation-of-items",
+      "question": "What do you mean by custom quotes for heavy equipment transportation?",
+      "answer": "A custom quote for heavy transportation apparently means that this quote would not be like a fixed or standard moving quote, which you can discuss before beginning the moving process.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "transportation-of-items-4",
+      "route": "/transportation-of-items",
+      "question": "Does long-distance also affect the price of heavy equipment transportation?",
+      "answer": "Yes, the specific distance varies the pricing of the heavy transportation, which will be informed to you by our movers.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "transportation-of-items-5",
+      "route": "/transportation-of-items",
+      "question": "Do you provide storage solutions for heavy industrial machines or not?",
+      "answer": "We do provide storage solutions during your commercial or residential move; however, we do not provide any specific storage services for industrial equipment only.",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "transportation-of-items-6",
+      "route": "/transportation-of-items",
+      "question": "Do you accept moving orders during weekends or not?",
+      "answer": "Yes, you can access our moving services even at weekends, including Saturdays and Sundays, which is a great option for commercial moves.",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "faq-1798631131781-lrlqw",
+      "route": "/what-are-the-4-tips-that-should-be-known-when-planning-for-a-winter-move",
+      "question": "How do I move my plants in winter?",
+      "answer": "House plants are difficult to move due to freezing conditions. You have to water them the day before your move, wrap each plant with a newspaper or plastic bag and leave them in place for air circulation and transport them in your heated car.",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "faq-1798631148186-osymm",
+      "route": "/what-are-the-4-tips-that-should-be-known-when-planning-for-a-winter-move",
+      "question": "What should I do to protect my electronic devices when moving in cold weather?",
+      "answer": "You have to wrap them using a moving blanket; avoid putting them against outer walls of the truck where they are exposed to temperatures. After the move, let them sit at room temperature for 2-3 hours before turning them on.",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "faq-1798631159809-d499t",
+      "route": "/what-are-the-4-tips-that-should-be-known-when-planning-for-a-winter-move",
+      "question": "Should I cancel my moving day because of ice?",
+      "answer": "There is no need to cancel; you can reschedule if the road is unsafe and make sure to communicate with your moving partners not to move in situations like that.",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "faq-1798631172001-vnnfv",
+      "route": "/what-are-the-4-tips-that-should-be-known-when-planning-for-a-winter-move",
+      "question": "Do boxes get wet when moving in winter?",
+      "answer": "Moving boxes from a warm house into a cold truck can trigger condensation on cold surfaces that makes standard cardboard wet.",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "faq-1798631195665-l70wy",
+      "route": "/what-are-the-4-tips-that-should-be-known-when-planning-for-a-winter-move",
+      "question": "What time of the day is it recommended to move in winter?",
+      "answer": "Before you move, you have to check the weather forecast and road conditions, since the safest time depends on the temperature, snowfall and ice. The most recommended time to move is in the morning because it gives daylight for loading, traveling, and unloading.",
+      "sortOrder": 5,
+      "isActive": true
+    }
+  ],
+  "seededRoutes": [
+    "/",
+    "/about-us",
+    "/antique-and-art-moving",
+    "/appliances-moving",
+    "/condo-and-apartment-moving",
+    "/faqs",
+    "/furniture-transportation",
+    "/get-a-quote",
+    "/house-removal",
+    "/how-to-move-heavy-items-with-ease",
+    "/junk-removal",
+    "/long-distance-moving-and-packing",
+    "/manpower-only",
+    "/moving-from-regina-to-calgary-safety-tips-you-need-to-know-for-moving-heavy-machinery",
+    "/moving-from-regina-to-winnipeg-what-changes-in-the-plan",
+    "/packaging-materials",
+    "/piano-moving",
+    "/pre-move-floor-plan-furniture-measurement-for-senior-moving-will-your-furniture-actually-fit",
+    "/regina-to-alberta-movers",
+    "/regina-to-brampton-on-movers",
+    "/regina-to-carlyle-movers",
+    "/regina-to-edmonton-ab-movers",
+    "/regina-to-estevan-movers",
+    "/regina-to-indian-head-movers",
+    "/regina-to-katepwa-beach-movers",
+    "/regina-to-kelowna-bc-movers",
+    "/regina-to-ontario-movers",
+    "/regina-to-ottawa-on-movers",
+    "/regina-to-rouleau-movers",
+    "/regina-to-saskatoon-movers",
+    "/regina-to-surrey-bc-movers",
+    "/regina-to-toronto-on-movers",
+    "/regina-to-vancouver-bc-movers",
+    "/regina-to-victoria-bc-movers",
+    "/regina-to-wilcox-movers",
+    "/seniors-moving",
+    "/storage-services",
+    "/student-moving",
+    "/student-moving-in-regina-everything-you-need-for-a-dorm-or-apartment",
+    "/transportation-of-items",
+    "/what-are-the-4-tips-that-should-be-known-when-planning-for-a-winter-move"
+  ],
+  "updatedAt": "2026-12-30T11:46:35.667Z"
+}
